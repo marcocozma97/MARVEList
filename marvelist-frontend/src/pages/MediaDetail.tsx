@@ -337,7 +337,7 @@ const MediaDetail = () => {
               {progress?.watchLater && (
                 <label className="watch-later-seen">
                   <input type="checkbox" checked={!!progress.seenBefore} onChange={e => chooseWatchLater(e.target.checked)} />
-                  <span>L'ho già visto in passato <small>(conta per il grado)</small></span>
+                  <span>L'ho già visto in passato</span>
                 </label>
               )}
             </div>
