@@ -58,7 +58,9 @@ public class SocialService {
         if (visible) {
             Set<Long> seen = owner.getSeenMedia().stream().map(Media::getId).collect(Collectors.toSet());
             List<Media> catalog = mediaRepository.findAllBySortOrderIsNotNullOrderBySortOrderAsc();
-            rank = RankCalculator.compute(catalog, seen);
+            Set<Long> rankSeen = new java.util.HashSet<>(seen);
+            owner.getSeenBeforeMedia().forEach(m -> rankSeen.add(m.getId()));
+            rank = RankCalculator.compute(catalog, rankSeen);
             List<UserProgress> progresses = progressRepository.findAllByUser(owner);
             java.util.Map<Long, UserProgress> progressById = progresses.stream()
                     .collect(Collectors.toMap(p -> p.getMedia().getId(), p -> p, (x, y) -> x));

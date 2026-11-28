@@ -83,6 +83,7 @@ public class AccountDataService {
         Set<Long> seen = ids(user.getSeenMedia());
         Set<Long> favorite = ids(user.getFavoriteMedia());
         Set<Long> later = ids(user.getWatchLaterMedia());
+        Set<Long> seenBefore = ids(user.getSeenBeforeMedia());
 
         Set<Long> touched = new LinkedHashSet<>();
         touched.addAll(seen);
@@ -104,7 +105,8 @@ public class AccountDataService {
                     p == null ? null : p.getRating(),
                     p == null ? 0 : p.getMinutesWatched(),
                     episodes,
-                    episodeRatings.getOrDefault(id, Map.of())));
+                    episodeRatings.getOrDefault(id, Map.of()),
+                    seenBefore.contains(id)));
         }
 
         List<MarathonData> marathons = marathonRepository.findAllByUserOrderByStartDateAscIdAsc(user).stream()
@@ -212,6 +214,7 @@ public class AccountDataService {
     private void importTitle(User user, Media media, TitleData t) {
         if (t.favorite()) user.getFavoriteMedia().add(media);
         if (t.watchLater()) user.getWatchLaterMedia().add(media);
+        if (t.watchLater() && Boolean.TRUE.equals(t.seenBefore())) user.getSeenBeforeMedia().add(media);
 
         UserProgress progress = progressRepository.findByUserAndMedia(user, media)
                 .orElseGet(() -> UserProgress.builder().user(user).media(media).build());
@@ -363,7 +366,7 @@ public class AccountDataService {
         delete("follows", "delete from follows where follower_id = ? or followed_id = ?", id, id);
         delete("nickname_claims", "delete from nickname_claims where user_id = ?", id);
         delete("user_media", "delete from user_media where user_id = ?", id);
-        for (String table : List.of("user_seen_media", "user_favorite_media", "user_watch_later_media", "user_watchlist_media")) {
+        for (String table : List.of("user_seen_media", "user_favorite_media", "user_watch_later_media", "user_seen_before_media", "user_watchlist_media")) {
             delete(table, "delete from " + table + " where user_id = ?", id);
         }
         delete("users", "delete from users where id = ?", id);

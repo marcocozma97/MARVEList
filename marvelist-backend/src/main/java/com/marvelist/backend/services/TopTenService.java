@@ -125,6 +125,7 @@ public class TopTenService {
 
     private List<Rated> rated(User user) {
         Set<Long> seen = user.getSeenMedia().stream().map(Media::getId).collect(Collectors.toSet());
+        user.getSeenBeforeMedia().forEach(m -> seen.add(m.getId()));
         return progressRepository.findAllByUser(user).stream()
                 .filter(p -> p.getRating() != null)
                 .filter(p -> !"SERIE_TV".equals(p.getMedia().getType()) || seen.contains(p.getMedia().getId()))

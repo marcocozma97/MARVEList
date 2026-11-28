@@ -9,6 +9,7 @@ interface MediaCardProps {
   seen?: boolean;
   favorite?: boolean;
   watchLater?: boolean; // "Guarda dopo": bordo giallo attorno alla locandina
+  seenBefore?: boolean;
   rating?: number | null;
   progress?: number | null; // 0-100, per la watchlist
   onToggleSeen?: () => void;
@@ -16,7 +17,7 @@ interface MediaCardProps {
 }
 
 // Card locandina in stile "vetro": titolo sopra la sfumatura, cuore a sinistra, cerchio visto a destra
-const MediaCard = ({ media, seen = false, favorite = false, watchLater = false, rating, progress, onToggleSeen, onToggleFavorite }: MediaCardProps) => {
+const MediaCard = ({ media, seen = false, favorite = false, watchLater = false, seenBefore = false, rating, progress, onToggleSeen, onToggleFavorite }: MediaCardProps) => {
   const navigate = useNavigate();
   const open = () => navigate(`/media/${media.id}`);
   // Titolo non ancora uscito: fascia "IN ARRIVO" e niente cerchio visto/barra di avanzamento
@@ -36,7 +37,7 @@ const MediaCard = ({ media, seen = false, favorite = false, watchLater = false, 
         )}
         <span className="media-card-content">
           {rating != null && <span className="media-card-rating">🛡 {String(rating).replace('.', ',')}</span>}
-          {watchLater && <span className="media-card-later">Guarda dopo</span>}
+          {watchLater && <span className="media-card-later">{seenBefore ? 'Guarda dopo · già visto' : 'Guarda dopo'}</span>}
           <span className="media-card-title" data-clamp>{media.title}</span>
           <span className="media-card-meta">{media.type === 'FILM' ? 'Film' : 'Serie TV'} · {media.releaseYear}</span>
         </span>

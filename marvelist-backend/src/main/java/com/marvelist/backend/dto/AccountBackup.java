@@ -32,7 +32,8 @@ public record AccountBackup(
             Double rating,
             Integer minutesWatched,
             List<Integer> watchedEpisodes,
-            Map<Integer, Double> episodeRatings
+            Map<Integer, Double> episodeRatings,
+            Boolean seenBefore
     ) {}
 
     public record MarathonData(

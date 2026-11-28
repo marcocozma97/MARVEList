@@ -7,6 +7,7 @@ export const useWatchState = () => {
   const [seenItems, setSeenItems] = useState<number[]>([]);
   const [favoriteItems, setFavoriteItems] = useState<number[]>([]);
   const [watchLaterItems, setWatchLaterItems] = useState<number[]>([]);
+  const [seenBeforeItems, setSeenBeforeItems] = useState<number[]>([]);
   const [progressById, setProgressById] = useState<Record<number, MediaProgress>>({});
   const [bulkPhase, setBulkPhase] = useState<string | null>(null); // fase in aggiornamento
   const [isLoading, setIsLoading] = useState(true);
@@ -16,17 +17,19 @@ export const useWatchState = () => {
     const load = async () => {
       try {
         // I dati personali falliscono se non si è loggati
-        const [mediaData, seenData, favData, laterData, progressData] = await Promise.all([
+        const [mediaData, seenData, favData, laterData, progressData, seenBeforeData] = await Promise.all([
           mediaService.getAllMedia(),
           mediaService.getSeenIds().catch((): number[] => []),
           mediaService.getFavorites().catch((): number[] => []),
           mediaService.getWatchLater().catch((): number[] => []),
-          mediaService.getAllProgress().catch((): MediaProgress[] => [])
+          mediaService.getAllProgress().catch((): MediaProgress[] => []),
+          mediaService.getSeenBefore().catch((): number[] => [])
         ]);
         setMediaList(mediaData);
         setSeenItems(seenData);
         setFavoriteItems(favData);
         setWatchLaterItems(laterData);
+        setSeenBeforeItems(seenBeforeData);
         setProgressById(Object.fromEntries(progressData.map(p => [p.mediaId, p])));
       } catch (err) {
         console.error('Errore nel recupero del catalogo', err);
@@ -96,7 +99,7 @@ export const useWatchState = () => {
   // "Guarda dopo" non ancora visto: il titolo resta visibile ma non conta nel completamento della fase
   const isSkipped = (id: number) => watchLaterItems.includes(id) && !seenItems.includes(id);
 
-  return { mediaList, seenItems, favoriteItems, watchLaterItems, progressById, bulkPhase, isLoading, error, isSkipped, toggleSeen, toggleFavorite, toggleSeenPhase };
+  return { mediaList, seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isLoading, error, isSkipped, toggleSeen, toggleFavorite, toggleSeenPhase };
 };
 
 export type WatchState = ReturnType<typeof useWatchState>;

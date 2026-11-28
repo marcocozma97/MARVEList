@@ -109,6 +109,15 @@ public class User implements UserDetails {
     )
     private Set<Media> watchLaterMedia = new HashSet<>();
 
+    @Builder.Default
+    @ManyToMany
+    @JoinTable(
+            name = "user_seen_before_media",
+            joinColumns = @JoinColumn(name = "user_id"),
+            inverseJoinColumns = @JoinColumn(name = "media_id")
+    )
+    private Set<Media> seenBeforeMedia = new HashSet<>();
+
     // La watchlist si ricava dai progressi (vedi MediaService)
 
     public String displayName() {

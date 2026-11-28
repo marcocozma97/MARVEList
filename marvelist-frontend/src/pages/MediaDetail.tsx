@@ -36,6 +36,7 @@ const MediaDetail = () => {
   // Voto MARVEList: si ricarica quando cambia il tuo voto
   const marvelist = useMarvelistRatings(dbMedia?.id, progress?.rating);
   const [minutes, setMinutes] = useState(0);
+  const [askLater, setAskLater] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
   const minutesTimer = useRef<number | undefined>(undefined);
   const progressRequest = useRef(0); // Click veloci: applichiamo solo la risposta dell'ultima richiesta
@@ -179,8 +180,20 @@ const MediaDetail = () => {
   // "Guarda dopo": il titolo viene saltato nelle maratone e non conta nel completamento delle fasi
   const toggleWatchLater = async () => {
     if (!progress) return;
-    setProgress({ ...progress, watchLater: !progress.watchLater });
+    if (!progress.watchLater) {
+      setAskLater(v => !v);
+      return;
+    }
+    setProgress({ ...progress, watchLater: false, seenBefore: false });
     try { applyServer(await mediaService.toggleWatchLater(dbMedia.id)); }
+    catch { setProgress(progress); }
+  };
+
+  const chooseWatchLater = async (seenBefore: boolean) => {
+    if (!progress) return;
+    setAskLater(false);
+    setProgress({ ...progress, watchLater: true, seenBefore });
+    try { applyServer(await mediaService.setWatchLater(dbMedia.id, seenBefore)); }
     catch { setProgress(progress); }
   };
 
@@ -314,6 +327,19 @@ const MediaDetail = () => {
                   {progress.watchLater ? '✔ In "Guarda dopo"' : '⏱ Guarda dopo'}
                 </button>
               )}
+              {progress && !progress.watchLater && askLater && (
+                <div className="watch-later-choice" role="group" aria-label="Hai già visto questo titolo?">
+                  <span className="watch-later-question">Lo hai già visto?</span>
+                  <button type="button" className="btn-chip" onClick={() => chooseWatchLater(false)}>Non ancora</button>
+                  <button type="button" className="btn-chip" onClick={() => chooseWatchLater(true)}>Sì, lo riguarderò</button>
+                </div>
+              )}
+              {progress?.watchLater && (
+                <label className="watch-later-seen">
+                  <input type="checkbox" checked={!!progress.seenBefore} onChange={e => chooseWatchLater(e.target.checked)} />
+                  <span>L'ho già visto in passato <small>(conta per il grado)</small></span>
+                </label>
+              )}
             </div>
 
             <div className="detail-info">
@@ -345,7 +371,7 @@ const MediaDetail = () => {
                 {!upcoming && <MarvelistVote rating={marvelist?.rating} />}
                 {progress?.seen && <span className="chip chip-success">✔ Visto</span>}
                 {progress?.inWatchlist && <span className="chip chip-info">In corso</span>}
-                {progress?.watchLater && <span className="chip chip-later">Guarda dopo</span>}
+                {progress?.watchLater && <span className="chip chip-later">{progress.seenBefore ? 'Guarda dopo · già visto' : 'Guarda dopo'}</span>}
               </div>
 
               {hasOverview

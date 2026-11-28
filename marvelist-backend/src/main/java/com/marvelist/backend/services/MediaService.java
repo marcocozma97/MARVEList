@@ -119,11 +119,34 @@ public class MediaService {
         Media media = findMedia(mediaId);
         if (!user.getWatchLaterMedia().remove(media)) {
             user.getWatchLaterMedia().add(media);
+        } else {
+            user.getSeenBeforeMedia().remove(media);
         }
         userRepository.save(user);
+        topTenService.ratingChanged(user);
         UserProgress progress = progressRepository.findByUserAndMedia(user, media)
                 .orElseGet(() -> UserProgress.builder().user(user).media(media).build());
         return toResponse(user, media, progress);
+    }
+
+    @Transactional
+    public ProgressResponse setWatchLater(String userEmail, Long mediaId, boolean seenBefore) {
+        User user = findUser(userEmail);
+        Media media = findMedia(mediaId);
+        user.getWatchLaterMedia().add(media);
+        if (seenBefore) user.getSeenBeforeMedia().add(media);
+        else user.getSeenBeforeMedia().remove(media);
+        userRepository.save(user);
+        topTenService.ratingChanged(user);
+        UserProgress progress = progressRepository.findByUserAndMedia(user, media)
+                .orElseGet(() -> UserProgress.builder().user(user).media(media).build());
+        return toResponse(user, media, progress);
+    }
+
+    public List<Long> getSeenBeforeMediaIdsByUser(String userEmail) {
+        return findUser(userEmail).getSeenBeforeMedia().stream()
+                .map(Media::getId)
+                .toList();
     }
 
     public List<Long> getWatchLaterMediaIdsByUser(String userEmail) {
@@ -389,6 +412,7 @@ public class MediaService {
                 .favorite(user.getFavoriteMedia().contains(media))
                 .inWatchlist(!seen && progress.isStarted())
                 .watchLater(user.getWatchLaterMedia().contains(media))
+                .seenBefore(user.getSeenBeforeMedia().contains(media))
                 .rating(progress.getRating())
                 .minutesWatched(progress.getMinutesWatched() == null ? 0 : progress.getMinutesWatched())
                 .watchedEpisodes(progress.getWatchedEpisodes().stream().sorted().toList())

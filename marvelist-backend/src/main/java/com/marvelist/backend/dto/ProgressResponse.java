@@ -20,6 +20,7 @@ public class ProgressResponse {
     private boolean favorite;
     private boolean inWatchlist;
     private boolean watchLater; // "Guarda dopo": rimandato, saltato nelle maratone
+    private boolean seenBefore;
     private Double rating;
     private Integer minutesWatched;
     private List<Integer> watchedEpisodes;

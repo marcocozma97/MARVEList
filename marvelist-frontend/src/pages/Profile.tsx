@@ -31,6 +31,7 @@ const Profile = () => {
   const [watchlist, setWatchlist] = useState<MediaItem[]>([]);
   const [seenIds, setSeenIds] = useState<number[]>([]);
   const [watchLaterIds, setWatchLaterIds] = useState<number[]>([]);
+  const [seenBeforeIds, setSeenBeforeIds] = useState<number[]>([]);
   const [allMedia, setAllMedia] = useState<MediaItem[]>([]);
   const [progressById, setProgressById] = useState<Record<number, MediaProgress>>({});
   const [marathons, setMarathons] = useState<MarathonSummary[]>([]);
@@ -51,7 +52,7 @@ const Profile = () => {
       try {
         setIsLoading(true);
         // Ogni sezione è indipendente: se una chiamata fallisce le altre si vedono comunque
-        const [favData, watchData, seenData, laterData, allData, progressData, me, marathonData, topTenData] = await Promise.all([
+        const [favData, watchData, seenData, laterData, allData, progressData, me, marathonData, topTenData, seenBeforeData] = await Promise.all([
           mediaService.getFavorites().catch((): number[] => []),
           mediaService.getWatchlist().catch((): number[] => []),
           mediaService.getSeenIds().catch((): number[] => []),
@@ -60,7 +61,8 @@ const Profile = () => {
           mediaService.getAllProgress().catch((): MediaProgress[] => []),
           userService.getMe().catch(() => null),
           marathonService.list().catch((): MarathonSummary[] => []),
-          userService.getTopTen().catch(() => null)
+          userService.getTopTen().catch(() => null),
+          mediaService.getSeenBefore().catch((): number[] => [])
         ]);
 
         setFavorites(allData.filter(item => favData.includes(item.id)));
@@ -69,6 +71,7 @@ const Profile = () => {
         setWatchlist(watchData.flatMap(id => mediaById.get(id) ?? []));
         setSeenIds(seenData);
         setWatchLaterIds(laterData);
+        setSeenBeforeIds(seenBeforeData);
         setAllMedia(allData);
         setProgressById(Object.fromEntries(progressData.map(p => [p.mediaId, p])));
         setMarathons(marathonData);
@@ -144,7 +147,7 @@ const Profile = () => {
   const averageRating = ratingValues.length ? (ratingValues.reduce((a, b) => a + b, 0) / ratingValues.length).toFixed(1).replace('.', ',') : '–';
 
   // Grado: dipende da quanto MCU, MARVEL FAN e MARVEL GOD (già usciti) hai completato
-  const rank = computeRank(allMedia, seenIds);
+  const rank = computeRank(allMedia, [...seenIds, ...seenBeforeIds]);
 
   // Redirezione se non loggato (dopo gli hook, per rispettare le regole di React)
   if (!isAuthenticated) {
@@ -162,7 +165,7 @@ const Profile = () => {
   const topTenItems = (kind: TopTenKind) => {
     const series = kind === 'series';
     const entries = topTens?.[kind]?.items ?? Object.values(progressById)
-      .filter(p => p.rating != null && (mediaById.get(p.mediaId)?.type === 'SERIE_TV') === series && (!series || seenIds.includes(p.mediaId)))
+      .filter(p => p.rating != null && (mediaById.get(p.mediaId)?.type === 'SERIE_TV') === series && (!series || seenIds.includes(p.mediaId) || seenBeforeIds.includes(p.mediaId)))
       .map(p => ({ mediaId: p.mediaId, rating: p.rating as number }))
       .sort((a, b) => b.rating - a.rating)
       .slice(0, 10);
@@ -333,7 +336,7 @@ const Profile = () => {
         ) : (
           <div className="media-grid media-row" aria-label="Continua a guardare">
             {watchlist.map(item => (
-              <MediaCard key={item.id} media={item} watchLater={watchLaterIds.includes(item.id)} rating={progressById[item.id]?.rating} progress={getProgressPercent(item, progressById[item.id])} />
+              <MediaCard key={item.id} media={item} watchLater={watchLaterIds.includes(item.id)} seenBefore={seenBeforeIds.includes(item.id)} rating={progressById[item.id]?.rating} progress={getProgressPercent(item, progressById[item.id])} />
             ))}
           </div>
         )}
@@ -381,6 +384,7 @@ const Profile = () => {
                 favorite
                 seen={seenIds.includes(item.id)}
                 watchLater={watchLaterIds.includes(item.id)}
+                seenBefore={seenBeforeIds.includes(item.id)}
                 rating={progressById[item.id]?.rating}
                 progress={seenIds.includes(item.id) ? 100 : getProgressPercent(item, progressById[item.id]) || null}
                 onToggleFavorite={() => removeFavorite(item.id)}

@@ -80,7 +80,7 @@ export const FAQ_SECTIONS: FaqSection[] = [
       item('Cos\'è "Continua a guardare"?',
         <>È la watchlist automatica del profilo: contiene i film iniziati e le serie con almeno un episodio visto, ma non ancora finiti. Non serve aggiungere nulla a mano.</>),
       item('Cosa fa il pulsante "Guarda dopo"?',
-        <>Nella scheda di un film o di una serie, sotto la locandina, ti permette di rimandare quel titolo: la locandina prende un bordo giallo e il titolo viene saltato. Nella barra della fase (e nelle percentuali delle Road To) conta come fatto, con un tratto giallo: se manca solo lui la fase risulta completata. Nelle maratone esce dal calendario e dal totale. Non conta invece per il grado del profilo: per diventare <strong>Eroe</strong> devi vedere davvero tutto l'MCU. Premendolo di nuovo il titolo torna normale ovunque.</>),
+        <>Nella scheda di un film o di una serie, sotto la locandina, ti permette di rimandare quel titolo: la locandina prende un bordo giallo e il titolo viene saltato. Nella barra della fase (e nelle percentuali delle Road To) conta come fatto, con un tratto giallo: se manca solo lui la fase risulta completata. Nelle maratone esce dal calendario e dal totale. Quando lo premi ti chiediamo se l'hai già visto. Se rispondi <strong>"Non ancora"</strong>, non conta per il grado del profilo: per diventare <strong>Eroe</strong> devi vedere davvero tutto l'MCU. Se rispondi <strong>"Sì, lo riguarderò"</strong> (comodo per esempio durante un rewatch), la locandina diventa "Guarda dopo · già visto" e il titolo conta per il grado e per le tue Top 10, ma non per le statistiche del profilo (film visti, serie complete, ore di visione). Puoi cambiare la risposta in ogni momento dalla casella "L'ho già visto in passato" sotto la locandina. Premendo di nuovo "Guarda dopo" il titolo torna normale ovunque.</>),
       item('Cosa indica la barra sottile sotto le locandine?',
         <>Quanto hai visto di quel titolo: i minuti sulla durata per i film, gli episodi visti sul totale per le serie.</>),
       item('Come funziona il voto a scudi?',
@@ -95,6 +95,8 @@ export const FAQ_SECTIONS: FaqSection[] = [
     id: 'gradi', title: 'Gradi', items: [
       item('Come funziona il badge del grado?',
         <>Cresce con quello che hai completato: da <strong>Recluta S.H.I.E.L.D.</strong> fino a <strong>GOD OF MARVEL</strong>, passando per i gradi MCU (rossi), Marvel Fan (gialli) e Marvel GOD (celesti). Nel profilo passa il mouse sul badge, o toccalo, per vedere tutti i gradi e i loro colori.</>),
+      item('Sto facendo un rewatch: come non perdo il grado?',
+        <>Se durante il rewatch vuoi rimandare un titolo che avevi già visto, premi <strong>Guarda dopo</strong> nella sua scheda e rispondi <strong>"Sì, lo riguarderò"</strong>: il titolo resta in "Guarda dopo" ma conta per il grado come se fosse visto.</>),
       item('I titoli non ancora usciti contano?',
         <>No: i titoli "in arrivo" non contano come mancanti. Quando escono entrano nel conteggio e il grado si aggiorna da solo.</>),
     ],

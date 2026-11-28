@@ -70,6 +70,18 @@ public class MediaController {
         return ResponseEntity.ok(mediaService.getWatchLaterMediaIdsByUser(authentication.getName()));
     }
 
+    public record WatchLaterRequest(boolean seenBefore) {}
+
+    @GetMapping("/seen-before")
+    public ResponseEntity<List<Long>> getSeenBeforeMediaIds(Authentication authentication) {
+        return ResponseEntity.ok(mediaService.getSeenBeforeMediaIdsByUser(authentication.getName()));
+    }
+
+    @PutMapping("/{mediaId}/watch-later")
+    public ResponseEntity<ProgressResponse> setWatchLater(@PathVariable Long mediaId, @RequestBody WatchLaterRequest request, Authentication authentication) {
+        return ResponseEntity.ok(mediaService.setWatchLater(authentication.getName(), mediaId, request.seenBefore()));
+    }
+
     @PostMapping("/{mediaId}/watch-later")
     public ResponseEntity<ProgressResponse> toggleWatchLater(@PathVariable Long mediaId, Authentication authentication) {
         return ResponseEntity.ok(mediaService.toggleWatchLater(authentication.getName(), mediaId));

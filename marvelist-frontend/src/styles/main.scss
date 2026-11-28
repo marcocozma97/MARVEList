@@ -2039,6 +2039,31 @@ $stop-dot: 14px;
   box-shadow: 0 0 18px -4px rgba(var(--later-rgb), 0.55), 0 20px 40px -14px rgba(0, 0, 0, 0.7);
 }
 
+.watch-later-choice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(var(--later-rgb), 0.45);
+  background: rgba(var(--later-rgb), 0.08);
+}
+.watch-later-question { width: 100%; text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--later); }
+.watch-later-seen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  cursor: pointer;
+  input { width: 17px; height: 17px; accent-color: var(--later); cursor: pointer; }
+  small { color: var(--text-muted); }
+}
 .btn-watch-later {
   width: 100%;
   margin-top: 12px;

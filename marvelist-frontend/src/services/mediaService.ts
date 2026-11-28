@@ -35,6 +35,7 @@ export interface MediaProgress {
   favorite: boolean;
   inWatchlist: boolean;
   watchLater: boolean; // "Guarda dopo": saltato nelle maratone e nel completamento delle fasi
+  seenBefore?: boolean;
   rating: number | null;
   minutesWatched: number;
   watchedEpisodes: number[];
@@ -86,6 +87,11 @@ export const mediaService = {
     const response = await api.get('/media/watch-later');
     return response.data;
   },
+
+  getSeenBefore: async (): Promise<number[]> => (await api.get('/media/seen-before')).data,
+
+  setWatchLater: async (mediaId: number, seenBefore: boolean): Promise<MediaProgress> =>
+    (await api.put(`/media/${mediaId}/watch-later`, { seenBefore })).data,
 
   toggleWatchLater: async (mediaId: number): Promise<MediaProgress> => {
     const response = await api.post(`/media/${mediaId}/watch-later`);
