@@ -18,6 +18,7 @@ import { AVATARS, AVATAR_GROUPS } from '../utils/avatars';
 import PeopleModal, { type PeopleTab } from '../components/PeopleModal';
 import SlowLoader from '../components/SlowLoader';
 import EditProfileModal from '../components/EditProfileModal';
+import PendingUsers from '../components/PendingUsers';
 import TopList from '../components/TopList';
 import TopTenConfirm from '../components/TopTenConfirm';
 
@@ -160,7 +161,7 @@ const Profile = () => {
   const mediaById = new Map(allMedia.map(m => [m.id, m]));
   const topTenItems = (kind: TopTenKind) => {
     const series = kind === 'series';
-    const entries = topTens?.[kind].items ?? Object.values(progressById)
+    const entries = topTens?.[kind]?.items ?? Object.values(progressById)
       .filter(p => p.rating != null && (mediaById.get(p.mediaId)?.type === 'SERIE_TV') === series && (!series || seenIds.includes(p.mediaId)))
       .map(p => ({ mediaId: p.mediaId, rating: p.rating as number }))
       .sort((a, b) => b.rating - a.rating)
@@ -271,6 +272,7 @@ const Profile = () => {
             <div className="stat-tile"><span className="stat-value text-gold">{userStats.watching}</span><span className="stat-label">Hanno segnato almeno un titolo</span></div>
             <div className="stat-tile"><span className="stat-value text-info-soft">{userStats.pending}</span><span className="stat-label">In attesa di conferma</span></div>
           </div>
+          <PendingUsers onActivated={() => setUserStats(s => s && { ...s, active: s.active + 1, pending: Math.max(0, s.pending - 1) })} />
         </section>
       )}
 

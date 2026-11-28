@@ -6754,3 +6754,25 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   font-weight: 700;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
 }
+
+.pending-users { margin-top: 18px; padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background: rgba(255, 255, 255, 0.02); }
+.pending-title { margin: 0 0 10px; font-size: 1.05rem; }
+.pending-hint, .pending-empty { margin: 0 0 12px; color: var(--text-muted); font-size: 0.86rem; line-height: 1.45; }
+.pending-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pending-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+}
+.pending-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pending-name { font-weight: 700; }
+.pending-email { color: var(--text-light); font-size: 0.9rem; overflow-wrap: anywhere; }
+.pending-warning { color: #ffd479; font-size: 0.8rem; }
+.pending-sent { color: var(--text-muted); font-size: 0.78rem; }
+.pending-actions { display: flex; gap: 8px; flex-wrap: wrap; }

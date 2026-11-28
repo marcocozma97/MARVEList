@@ -62,6 +62,8 @@ public interface UserRepository extends JpaRepository<User, Long> {
 
     long countByEnabled(Boolean enabled);
 
+    List<User> findByEnabledOrderByIdDesc(Boolean enabled);
+
     // Attivi che hanno segnato almeno un titolo come visto
     @Query("select count(distinct u) from User u join u.seenMedia m where u.enabled is null or u.enabled = true")
     long countActiveWithSeenMedia();

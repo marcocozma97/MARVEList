@@ -48,6 +48,17 @@ public class UserController {
                 authentication.getName(), request.currentPassword(), request.newPassword()));
     }
 
+    @GetMapping("/me/pending-users")
+    public ResponseEntity<java.util.List<UserService.PendingUser>> getPendingUsers(Authentication authentication) {
+        return ResponseEntity.ok(userService.getPendingUsers(authentication.getName()));
+    }
+
+    @PostMapping("/me/pending-users/{id}/activate")
+    public ResponseEntity<Void> activatePendingUser(@PathVariable Long id, Authentication authentication) {
+        userService.activatePendingUser(authentication.getName(), id);
+        return ResponseEntity.noContent().build();
+    }
+
     @GetMapping("/me/top-ten")
     public ResponseEntity<TopTenService.TopTens> getTopTen(Authentication authentication) {
         return ResponseEntity.ok(topTenService.get(authentication.getName()));

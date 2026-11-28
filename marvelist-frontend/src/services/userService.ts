@@ -65,6 +65,8 @@ export interface FollowState {
   followers: number;
 }
 
+export interface PendingUser { id: number; name: string; surname: string; email: string; knownDomain: boolean; lastMailAt: string | null }
+
 export interface TopTenEntry { mediaId: number; rating: number }
 export interface TopTenTie { rating: number; slots: number; mediaIds: number[]; confirmed: boolean }
 export interface TopTen { items: TopTenEntry[]; needsConfirmation: boolean; ties: TopTenTie[] }
@@ -72,6 +74,10 @@ export interface TopTens { films: TopTen; series: TopTen; needsConfirmation: boo
 export type TopTenKind = 'films' | 'series';
 
 export const userService = {
+  getPendingUsers: async (): Promise<PendingUser[]> => (await api.get('/users/me/pending-users')).data,
+
+  activatePendingUser: async (id: number): Promise<void> => { await api.post(`/users/me/pending-users/${id}/activate`); },
+
   getTopTen: async (): Promise<TopTens> => (await api.get('/users/me/top-ten')).data,
 
   confirmTopTen: async (order: number[]): Promise<TopTens> => (await api.put('/users/me/top-ten', { order })).data,

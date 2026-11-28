@@ -57,7 +57,7 @@ public class AuthenticationService {
     private static final String QUOTA_MESSAGE = "Grazie per esserti registrato! Ora puoi accedere";
 
     // Senza mail di conferma si accettano solo i provider più diffusi, per evitare indirizzi inventati
-    static final Set<String> TRUSTED_DOMAINS = Set.of(
+    public static final Set<String> TRUSTED_DOMAINS = Set.of(
             "gmail.com", "outlook.com", "outlook.it", "hotmail.com", "hotmail.it",
             "alice.it", "tiscali.it", "fastwebnet.it", "libero.it", "icloud.com", "yahoo.com", "virgilio.it");
 

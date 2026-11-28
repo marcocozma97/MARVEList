@@ -1,5 +1,6 @@
 package com.marvelist.backend.services;
 
+import com.marvelist.backend.auth.AuthenticationService;
 import com.marvelist.backend.auth.PrivacyPolicy;
 import com.marvelist.backend.dto.UserProfileRequest;
 import com.marvelist.backend.dto.UserProfileResponse;
@@ -9,6 +10,7 @@ import com.marvelist.backend.repositories.FollowRepository;
 import com.marvelist.backend.repositories.NicknameClaimRepository;
 import com.marvelist.backend.repositories.UserRepository;
 import lombok.RequiredArgsConstructor;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -16,8 +18,10 @@ import org.springframework.web.server.ResponseStatusException;
 
 import java.time.Duration;
 import java.time.Instant;
+import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
+import java.util.List;
 import java.util.Locale;
 
 @Service
@@ -52,6 +56,43 @@ public class UserService {
     }
 
     public record UserStats(long active, long pending, long watching) {}
+
+    public record PendingUser(Long id, String name, String surname, String email, boolean knownDomain, LocalDateTime lastMailAt) {}
+
+    @Value("${application.verification.expiration-hours}")
+    private long verificationExpirationHours;
+
+    @Transactional(readOnly = true)
+    public List<PendingUser> getPendingUsers(String email) {
+        requireOfficial(email);
+        return userRepository.findByEnabledOrderByIdDesc(false).stream()
+                .map(u -> new PendingUser(
+                        u.getId(),
+                        u.getName(),
+                        u.getSurname(),
+                        u.getEmail(),
+                        AuthenticationService.TRUSTED_DOMAINS.contains(u.getEmail().substring(u.getEmail().indexOf('@') + 1).toLowerCase(Locale.ROOT)),
+                        u.getVerificationTokenExpiresAt() != null ? u.getVerificationTokenExpiresAt().minusHours(verificationExpirationHours) : null))
+                .toList();
+    }
+
+    @Transactional
+    public void activatePendingUser(String email, Long id) {
+        requireOfficial(email);
+        User user = userRepository.findById(id)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Utente non trovato"));
+        if (!Boolean.FALSE.equals(user.getEnabled())) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "L'account è già attivo");
+        }
+        user.setEnabled(true);
+        userRepository.save(user);
+    }
+
+    private void requireOfficial(String email) {
+        if (!isOfficial(findUser(email))) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Riservato all'account di MARVEList");
+        }
+    }
 
     // Numeri sugli iscritti, visibili solo all'account ufficiale
     @Transactional(readOnly = true)
