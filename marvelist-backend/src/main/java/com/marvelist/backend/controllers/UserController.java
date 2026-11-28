@@ -6,6 +6,7 @@ import com.marvelist.backend.auth.PasswordRequests;
 import com.marvelist.backend.dto.UserProfileRequest;
 import jakarta.validation.Valid;
 import com.marvelist.backend.dto.UserProfileResponse;
+import com.marvelist.backend.services.AccountDataService;
 import com.marvelist.backend.services.TopTenService;
 import com.marvelist.backend.services.UserService;
 import lombok.RequiredArgsConstructor;
@@ -21,6 +22,7 @@ public class UserController {
     private final UserService userService;
     private final AuthenticationService authenticationService;
     private final TopTenService topTenService;
+    private final AccountDataService accountDataService;
 
     // Profilo dell'utente loggato (nickname e avatar)
     @GetMapping("/me")
@@ -56,6 +58,12 @@ public class UserController {
     @PostMapping("/me/pending-users/{id}/activate")
     public ResponseEntity<Void> activatePendingUser(@PathVariable Long id, Authentication authentication) {
         userService.activatePendingUser(authentication.getName(), id);
+        return ResponseEntity.noContent().build();
+    }
+
+    @DeleteMapping("/me/pending-users/{id}")
+    public ResponseEntity<Void> deletePendingUser(@PathVariable Long id, Authentication authentication) {
+        accountDataService.deletePendingUser(authentication.getName(), id);
         return ResponseEntity.noContent().build();
     }
 

@@ -323,7 +323,23 @@ public class AccountDataService {
         if (UserService.isOfficial(user)) {
             throw new ResponseStatusException(HttpStatus.FORBIDDEN, "L'account ufficiale di MARVEList non si può eliminare");
         }
-        long id = user.getId();
+        purge(user.getId());
+    }
+
+    @Transactional
+    public void deletePendingUser(String officialEmail, Long id) {
+        if (!UserService.isOfficial(findUser(officialEmail))) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Riservato all'account di MARVEList");
+        }
+        User user = userRepository.findById(id)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Utente non trovato"));
+        if (!Boolean.FALSE.equals(user.getEnabled())) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "L'account è già attivo: non è più una richiesta in attesa");
+        }
+        purge(user.getId());
+    }
+
+    private void purge(long id) {
         entityManager.flush();
         entityManager.clear();
 

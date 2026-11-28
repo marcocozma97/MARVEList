@@ -272,7 +272,10 @@ const Profile = () => {
             <div className="stat-tile"><span className="stat-value text-gold">{userStats.watching}</span><span className="stat-label">Hanno segnato almeno un titolo</span></div>
             <div className="stat-tile"><span className="stat-value text-info-soft">{userStats.pending}</span><span className="stat-label">In attesa di conferma</span></div>
           </div>
-          <PendingUsers onActivated={() => setUserStats(s => s && { ...s, active: s.active + 1, pending: Math.max(0, s.pending - 1) })} />
+          <PendingUsers
+            onActivated={() => setUserStats(s => s && { ...s, active: s.active + 1, pending: Math.max(0, s.pending - 1) })}
+            onDeleted={() => setUserStats(s => s && { ...s, pending: Math.max(0, s.pending - 1) })}
+          />
         </section>
       )}
 

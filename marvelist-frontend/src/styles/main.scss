@@ -6775,4 +6775,7 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 .pending-email { color: var(--text-light); font-size: 0.9rem; overflow-wrap: anywhere; }
 .pending-warning { color: #ffd479; font-size: 0.8rem; }
 .pending-sent { color: var(--text-muted); font-size: 0.78rem; }
-.pending-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.pending-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pending-question { font-size: 0.85rem; color: var(--text-muted); }
+.pending-trash { padding-inline: 10px; &:hover, &:focus-visible { border-color: rgba(var(--accent-rgb), 0.6); } }
+.btn-marvel.is-danger { background: #b3121a; }

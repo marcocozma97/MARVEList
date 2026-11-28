@@ -9,9 +9,9 @@ const sentLabel = (iso: string | null) => {
   return `Ultima mail: ${date.toLocaleString('it-IT', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`;
 };
 
-const PendingUsers = ({ onActivated }: { onActivated: () => void }) => {
+const PendingUsers = ({ onActivated, onDeleted }: { onActivated: () => void; onDeleted: () => void }) => {
   const [users, setUsers] = useState<PendingUser[] | null>(null);
-  const [confirming, setConfirming] = useState<number | null>(null);
+  const [confirming, setConfirming] = useState<{ id: number; action: 'activate' | 'delete' } | null>(null);
   const [busy, setBusy] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
@@ -37,6 +37,29 @@ const PendingUsers = ({ onActivated }: { onActivated: () => void }) => {
     }
   };
 
+  const remove = async (user: PendingUser) => {
+    setBusy(user.id);
+    setError(null);
+    setDone(null);
+    try {
+      await userService.deletePendingUser(user.id);
+      setUsers(list => (list ?? []).filter(u => u.id !== user.id));
+      setDone(`La richiesta di ${user.email} è stata cancellata: con quell'indirizzo ci si può registrare di nuovo.`);
+      onDeleted();
+    } catch (e) {
+      setError(errorMessage(e, 'Cancellazione non riuscita. Riprova.'));
+    } finally {
+      setBusy(null);
+      setConfirming(null);
+    }
+  };
+
+  const ask = (id: number, action: 'activate' | 'delete') => {
+    setConfirming({ id, action });
+    setDone(null);
+    setError(null);
+  };
+
   if (users === null) return null;
 
   return (
@@ -59,15 +82,31 @@ const PendingUsers = ({ onActivated }: { onActivated: () => void }) => {
                   <span className="pending-sent">{sentLabel(u.lastMailAt)}</span>
                 </div>
                 <div className="pending-actions">
-                  {confirming === u.id ? (
+                  {confirming?.id === u.id ? (
                     <>
-                      <button type="button" className="btn-marvel btn-inline" onClick={() => activate(u)} disabled={busy !== null}>
-                        {busy === u.id ? 'Attivo…' : 'Conferma'}
+                      <span className="pending-question">{confirming.action === 'delete' ? 'Cancellare la richiesta?' : 'Attivare questo account?'}</span>
+                      <button
+                        type="button"
+                        className={`btn-marvel btn-inline ${confirming.action === 'delete' ? 'is-danger' : ''}`}
+                        onClick={() => (confirming.action === 'delete' ? remove(u) : activate(u))}
+                        disabled={busy !== null}
+                      >
+                        {busy === u.id ? (confirming.action === 'delete' ? 'Cancello…' : 'Attivo…') : (confirming.action === 'delete' ? 'Sì, cancella' : 'Sì, attiva')}
                       </button>
                       <button type="button" className="btn-chip" onClick={() => setConfirming(null)} disabled={busy !== null}>Annulla</button>
                     </>
                   ) : (
-                    <button type="button" className="btn-chip" onClick={() => { setConfirming(u.id); setDone(null); setError(null); }} disabled={busy !== null}>Attiva</button>
+                    <>
+                      <button type="button" className="btn-chip" onClick={() => ask(u.id, 'activate')} disabled={busy !== null}>Attiva</button>
+                      <button
+                        type="button"
+                        className="btn-chip pending-trash"
+                        onClick={() => ask(u.id, 'delete')}
+                        disabled={busy !== null}
+                        aria-label={`Cancella la richiesta di ${u.email}`}
+                        title="Cancella la richiesta"
+                      ><span aria-hidden="true">🗑️</span></button>
+                    </>
                   )}
                 </div>
               </li>
