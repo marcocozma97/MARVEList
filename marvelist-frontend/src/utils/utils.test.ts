@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { MediaItem } from '../services/mediaService';
 import { formatWatchTime, speakWatchTime } from './watchTime';
+import { formatDuration } from './duration';
 import { isValidEmail, isValidPassword } from './validation';
 import { groupByChrono, groupByPhase, matchesVisionOrder, phaseRank } from './ordering';
 import { computeRank } from './rank';
@@ -199,5 +200,17 @@ describe('ordine cronologico della Timeline MCU', () => {
     ]);
     expect([...groups.keys()]).toEqual(['Le origini', "L'ascesa degli Avengers", 'Altri universi']);
     expect(groups.get('Le origini')!.map(m => m.title)).toEqual(['Captain America', 'Captain Marvel']);
+  });
+});
+
+describe('formatDuration', () => {
+  it('resta in minuti fino a 59 e poi passa a ore e minuti', () => {
+    expect(formatDuration(0)).toBe('0 min');
+    expect(formatDuration(45)).toBe('45 min');
+    expect(formatDuration(59)).toBe('59 min');
+    expect(formatDuration(60)).toBe('1h0m');
+    expect(formatDuration(73)).toBe('1h13m');
+    expect(formatDuration(105)).toBe('1h45m');
+    expect(formatDuration(181)).toBe('3h1m');
   });
 });

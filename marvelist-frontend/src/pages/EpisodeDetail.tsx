@@ -13,6 +13,7 @@ import SlowLoader from '../components/SlowLoader';
 import { MissingOverview } from '../components/SnapGauntlet';
 import MarvelistVote from '../components/MarvelistVote';
 import { useMarvelistRatings } from '../hooks/useMarvelistRatings';
+import { formatDuration } from '../utils/duration';
 
 const isEditable = (target: EventTarget | null) =>
   target instanceof HTMLElement && (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName));
@@ -216,7 +217,7 @@ const EpisodeDetail = () => {
                 {airDate && <span className="chip chip-accent">{airDate}</span>}
                 {upcoming && <span className="chip chip-upcoming">In arrivo · {releaseLabel(media)}</span>}
                 {!upcoming && !episodeOut && <span className="chip chip-upcoming">In arrivo{plannedDate ? ` · ${formatDay(plannedDate)}` : ''}</span>}
-                {details?.runtime ? <span className="chip">{details.runtime} min</span> : null}
+                {details?.runtime ? <span className="chip">{formatDuration(details.runtime)}</span> : null}
                 {tmdbVote && <span className="chip chip-gold">★ {tmdbVote} TMDB</span>}
                 {episodeOut && <MarvelistVote rating={marvelist ? (marvelist.episodes[episode] ?? { average: null, count: 0 }) : null} />}
                 {watched && <span className="chip chip-success">✔ Visto</span>}
@@ -258,7 +259,7 @@ const EpisodeDetail = () => {
                 <div className="detail-block">
                   <div className="section-label-row">
                     <h2 className="section-label">Minuti visti</h2>
-                    <span className="minutes-readout"><strong>{shownMinutes}</strong>{runtime ? ` / ${runtime} min` : ' min'}</span>
+                    <span className="minutes-readout"><strong>{formatDuration(shownMinutes)}</strong>{runtime ? ` / ${formatDuration(runtime)}` : ''}</span>
                   </div>
                   {runtime ? (
                     <>

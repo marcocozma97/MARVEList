@@ -9,6 +9,7 @@ import { dayLabel, errorMessage, formatDay, getBackgroundUrl } from '../utils/ma
 import { getPosterUrl } from '../utils/poster';
 import PosterFallback from '../components/PosterFallback';
 import SlowLoader from '../components/SlowLoader';
+import { formatDuration } from '../utils/duration';
 
 const unitKey = (u: Pick<MarathonUnit, 'mediaId' | 'episode'>) => `${u.mediaId}-${u.episode ?? 'film'}`;
 
@@ -198,7 +199,7 @@ const MarathonDetail = () => {
                           <Link to={`/media/${unit.mediaId}`} className="day-unit-title">{unit.title}</Link>
                           <span className="day-unit-meta">
                             {unit.type === 'FILM'
-                              ? `Film${unit.runtime ? ` · ${unit.runtime} min` : ''}`
+                              ? `Film${unit.runtime ? ` · ${formatDuration(unit.runtime)}` : ''}`
                               : `Episodio ${unit.episode}`}
                           </span>
                         </div>

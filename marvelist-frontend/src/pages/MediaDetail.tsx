@@ -20,6 +20,7 @@ import WatchProviders from '../components/WatchProviders';
 import MarvelistVote from '../components/MarvelistVote';
 import { useMarvelistRatings } from '../hooks/useMarvelistRatings';
 import { seasonNumber } from '../utils/community';
+import { formatDuration } from '../utils/duration';
 
 const EMPTY_PROGRESS = (mediaId: number): MediaProgress => ({
   mediaId, seen: false, favorite: false, inWatchlist: false, watchLater: false, rating: null, minutesWatched: 0, watchedEpisodes: []
@@ -364,7 +365,7 @@ const MediaDetail = () => {
               <div className="detail-chips">
                 <span className="chip chip-accent">{year}</span>
                 {upcoming && <span className="chip chip-upcoming">In arrivo · {releaseLabel(dbMedia)}</span>}
-                {isFilm && runtime ? <span className="chip">{runtime} min</span> : null}
+                {isFilm && runtime ? <span className="chip">{formatDuration(runtime)}</span> : null}
                 {!isFilm && totalEpisodes > 0 ? <span className="chip">{totalEpisodes} episodi</span> : null}
                 <span className="chip">{dbMedia.visionOrder}</span>
                 {tmdbVote && <span className="chip chip-gold">★ {tmdbVote} TMDB</span>}
@@ -403,7 +404,7 @@ const MediaDetail = () => {
                     <div className="detail-block">
                       <div className="section-label-row">
                         <h2 className="section-label">Minuti visti</h2>
-                        <span className="minutes-readout"><strong>{minutes}</strong>{runtime ? ` / ${runtime} min` : ' min'}</span>
+                        <span className="minutes-readout"><strong>{formatDuration(minutes)}</strong>{runtime ? ` / ${formatDuration(runtime)}` : ''}</span>
                       </div>
                       {runtime ? (
                         <input
