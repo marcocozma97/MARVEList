@@ -420,15 +420,29 @@ const MediaDetail = () => {
                         />
                       ) : null}
                       <div className="minutes-actions">
-                        <input
-                          type="number"
-                          className="minutes-input"
-                          min={0}
-                          max={runtime ?? undefined}
-                          value={minutes}
-                          onChange={(e) => changeMinutes(Number(e.target.value))}
-                          aria-label="Minuti visti (numero)"
-                        />
+                        {runtime ? (
+                          <span className="minutes-percent">
+                            <input
+                              type="number"
+                              className="minutes-input"
+                              min={0}
+                              max={100}
+                              value={Math.round((minutes / runtime) * 100)}
+                              onChange={(e) => changeMinutes((Number(e.target.value) / 100) * runtime)}
+                              aria-label="Percentuale vista"
+                            />
+                            <span aria-hidden="true">%</span>
+                          </span>
+                        ) : (
+                          <input
+                            type="number"
+                            className="minutes-input"
+                            min={0}
+                            value={minutes}
+                            onChange={(e) => changeMinutes(Number(e.target.value))}
+                            aria-label="Minuti visti (numero)"
+                          />
+                        )}
                         <button type="button" className="btn-chip" onClick={() => saveMinutes(0)}>Azzera</button>
                         {runtime ? <button type="button" className="btn-chip" onClick={() => saveMinutes(runtime)}>Visto tutto</button> : null}
                         {minutesDirty && (

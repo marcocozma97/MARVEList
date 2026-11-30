@@ -2303,6 +2303,14 @@ $stop-dot: 14px;
 .btn-save-minutes { padding: 7px 20px; font-size: 0.95rem; border-radius: var(--radius-pill); animation: panel-in 0.3s var(--ease-spring); }
 .save-note { margin: 8px 0 0; font-size: 0.88rem; color: #6ee7a1; animation: panel-in 0.3s var(--ease-spring); }
 
+.minutes-percent {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-weight: 700;
+  .minutes-input { width: 84px; }
+}
 .minutes-input {
   width: 96px;
   padding: 7px 12px;

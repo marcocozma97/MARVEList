@@ -275,15 +275,18 @@ const EpisodeDetail = () => {
                         aria-label="Minuti visti dell'episodio"
                       />
                       <div className="minutes-actions">
-                        <input
-                          type="number"
-                          className="minutes-input"
-                          min={0}
-                          max={runtime}
-                          value={shownMinutes}
-                          onChange={(e) => changeMinutes(Number(e.target.value))}
-                          aria-label="Minuti visti dell'episodio (numero)"
-                        />
+                        <span className="minutes-percent">
+                          <input
+                            type="number"
+                            className="minutes-input"
+                            min={0}
+                            max={100}
+                            value={Math.round((shownMinutes / runtime) * 100)}
+                            onChange={(e) => changeMinutes((Number(e.target.value) / 100) * runtime)}
+                            aria-label="Percentuale vista dell'episodio"
+                          />
+                          <span aria-hidden="true">%</span>
+                        </span>
                         <button type="button" className="btn-chip" onClick={() => saveMinutes(0)} disabled={isSavingMinutes}>Azzera</button>
                         <button type="button" className="btn-chip" onClick={() => saveMinutes(runtime)} disabled={isSavingMinutes}>Visto tutto</button>
                         {minutesDirty && (
