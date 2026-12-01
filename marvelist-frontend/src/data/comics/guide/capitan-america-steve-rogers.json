@@ -1,126 +1,160 @@
 {
+  "id_card": "capitan-america-steve-rogers",
+  "categoria": "Avengers",
+  "sottocategoria": "Capitan America (Steve Rogers)",
   "personaggio": "Capitan America",
-  "nome_reale": "Steve Rogers (con approfondimento finale su Sam Wilson)",
+  "nome_reale": "Steve Rogers",
+  "numero_consigli": 10,
+  "descrizione_breve_card": "Il soldato fuori dal tempo che crede negli ideali più che nelle bandiere.",
+  "cosa_leggere_prima": [],
   "guida_lettura": [
     {
       "posizione": 1,
-      "fase": "Fase 1: Zero barriere — Origini, valori e impatto con il mondo moderno",
       "titolo_italiano": "Capitan America: Bianco",
       "titolo_originale": "Captain America: White",
-      "autori": ["Jeph Loeb", "Tim Sale"],
+      "autori": [
+        "Jeph Loeb",
+        "Tim Sale"
+      ],
       "formato_consigliato": "Cartonato / Marvel Must-Have",
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Racconta in modo emozionante e diretto l'amicizia tra Steve Rogers e Bucky Barnes durante la Seconda Guerra Mondiale. Zero continuity, dialoghi naturali e cuore purissimo.",
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "L'amicizia tra Steve Rogers e Bucky durante la Seconda Guerra Mondiale, raccontata in modo emozionante e diretto. Zero continuity.",
       "copertina": "/comics/capitan-america-steve-rogers/1.jpg"
     },
     {
       "posizione": 2,
-      "fase": "Fase 1: Zero barriere — Origini, valori e impatto con il mondo moderno",
       "titolo_italiano": "Capitan America: Fuori dal Tempo",
       "titolo_originale": "Captain America: Man Out of Time",
-      "autori": ["Mark Waid", "Jorge Molina"],
-      "formato_consigliato": "Cartonato / Brossurato",
+      "autori": [
+        "Mark Waid",
+        "Jorge Molina"
+      ],
+      "formato_consigliato": "Cartonato",
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Perfetto per chi arriva dai film: mostra lo shock culturale ed emotivo di Steve Rogers appena risvegliato dal ghiaccio in un mondo moderno che non riconosce più.",
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Perfetto per chi arriva dai film: lo shock di Steve appena risvegliato dal ghiaccio in un mondo che non riconosce più.",
       "copertina": "/comics/capitan-america-steve-rogers/2.jpg"
     },
     {
       "posizione": 3,
-      "fase": "Fase 1: Zero barriere — Origini, valori e impatto con il mondo moderno",
-      "titolo_italiano": "Capitan America: Le Origini / Il Mito (Captain America #1 e Avengers #4)",
+      "titolo_italiano": "Capitan America: Le Origini",
       "titolo_originale": "Captain America Comics #1 / Avengers #4",
-      "autori": ["Joe Simon", "Jack Kirby", "Stan Lee"],
-      "formato_consigliato": "Marvel Masterworks / Omnibus / Antologie storiche",
+      "autori": [
+        "Joe Simon",
+        "Jack Kirby",
+        "Stan Lee"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Serve a fissare le due pietre miliari storiche del personaggio: la nascita come simbolo antifascista nel 1941 e il celebre ritrovamento nei ghiacci da parte degli Avengers.",
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Le due pietre miliari: la nascita come simbolo antifascista nel 1941 e il ritrovamento nei ghiacci da parte degli Avengers.",
       "copertina": "/comics/capitan-america-steve-rogers/3.jpg"
     },
     {
       "posizione": 4,
-      "fase": "Fase 2: Spionaggio, nemici iconici e il codice morale dello scudo",
-      "titolo_italiano": "Capitan America: Il Soldato d'Inverno",
-      "titolo_originale": "Captain America: The Winter Soldier",
-      "autori": ["Ed Brubaker", "Steve Epting"],
-      "formato_consigliato": "Cartonato / Marvel Must-Have / Omnibus",
-      "livello_difficolta": "Intermedio",
+      "titolo_italiano": "Capitan America: Operazione Rinascita",
+      "titolo_originale": "Captain America: Operation Rebirth",
+      "autori": [
+        "Mark Waid",
+        "Ron Garney"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Il capolavoro moderno che ha ridefinito Cap come thriller spionistico ad altissima tensione e da cui è nato il secondo film cinematografico. Introduce Bucky come Soldato d'Inverno.",
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Lo scontro archetipico con il Teschio Rosso, con un ritmo avventuroso, limpido e pieno di ottimismo eroico.",
       "copertina": "/comics/capitan-america-steve-rogers/4.jpg"
     },
     {
       "posizione": 5,
-      "fase": "Fase 2: Spionaggio, nemici iconici e il codice morale dello scudo",
-      "titolo_italiano": "Capitan America: L'Impero Segreto (Ciclo classico di Steve Englehart)",
-      "titolo_originale": "Captain America and the Falcon: Secret Empire",
-      "autori": ["Steve Englehart", "Sal Buscema"],
-      "formato_consigliato": "Marvel Masterworks / Omnibus / Raccolta classica",
+      "titolo_italiano": "Capitan America: Il Nuovo Patto",
+      "titolo_originale": "Captain America: The New Deal",
+      "autori": [
+        "John Ney Rieber",
+        "John Cassaday"
+      ],
+      "formato_consigliato": "Cartonato",
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Fondamentale per capire che Cap non è mai un soldato cieco: quando scopre la corruzione ai vertici del potere, arriva a mettere in discussione persino il proprio costume.",
-      "copertina": "/comics/capitan-america-steve-rogers/5.jpg"
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Steve davanti alle paure dell'America dopo l'11 settembre: un racconto adulto e autoconclusivo su cosa significhi davvero lo scudo."
     },
     {
       "posizione": 6,
-      "fase": "Fase 2: Spionaggio, nemici iconici e il codice morale dello scudo",
-      "titolo_italiano": "Capitan America di Mark Waid e Ron Garney – Operazione Rinascita",
-      "titolo_originale": "Captain America: Operation Rebirth",
-      "autori": ["Mark Waid", "Ron Garney"],
-      "formato_consigliato": "Cartonato / Raccolta run",
+      "titolo_italiano": "Capitan America: Il Soldato d'Inverno",
+      "titolo_originale": "Captain America: The Winter Soldier",
+      "autori": [
+        "Ed Brubaker",
+        "Steve Epting"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Mostra lo scontro archetipico tra Steve Rogers e il Teschio Rosso con un ritmo avventuroso, limpido e pieno di ottimismo eroico.",
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il thriller spionistico che ha ispirato il secondo film: tensione altissima e il ritorno di Bucky. Si legge senza conoscere nulla.",
       "copertina": "/comics/capitan-america-steve-rogers/6.jpg"
     },
     {
       "posizione": 7,
-      "fase": "Fase 3: Crisi dello scudo, eredità e il Capitan America di Sam Wilson",
-      "titolo_italiano": "Capitan America: La Morte di Capitan America",
-      "titolo_originale": "The Death of Captain America",
-      "autori": ["Ed Brubaker", "Steve Epting", "Mike Perkins"],
-      "formato_consigliato": "Cartonato / Omnibus / Raccolta run",
-      "livello_difficolta": "Intermedio-Avanzato",
-      "conoscenze_pregresse_richieste": true,
-      "perche_leggerlo": "Dopo gli eventi di Civil War, esplora il vuoto lasciato da Steve Rogers e dimostra che lo scudo è un simbolo più grande del singolo uomo che lo porta.",
+      "titolo_italiano": "Capitan America: L'Impero Segreto",
+      "titolo_originale": "Captain America and the Falcon: Secret Empire",
+      "autori": [
+        "Steve Englehart",
+        "Sal Buscema"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Cap scopre la corruzione ai vertici del potere e arriva a mettere in discussione il proprio costume: mai un soldato cieco.",
       "copertina": "/comics/capitan-america-steve-rogers/7.jpg"
     },
     {
       "posizione": 8,
-      "fase": "Fase 3: Crisi dello scudo, eredità e il Capitan America di Sam Wilson",
       "titolo_italiano": "Capitan America: Dimensione Z",
       "titolo_originale": "Captain America: Castaway in Dimension Z",
-      "autori": ["Rick Remender", "John Romita Jr."],
-      "formato_consigliato": "Cartonato / Raccolta run",
+      "autori": [
+        "Rick Remender",
+        "John Romita Jr."
+      ],
+      "formato_consigliato": "Cartonato",
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Una parentesi fantascientifica e umana che mette alla prova la tempra fisica e morale di Steve senza alcun superpotere extra, solo forza di volontà.",
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Avventura fantascientifica e umana che mette alla prova Steve senza superpoteri extra, solo forza di volontà.",
       "copertina": "/comics/capitan-america-steve-rogers/8.jpg"
     },
     {
       "posizione": 9,
-      "fase": "Fase 3: Crisi dello scudo, eredità e il Capitan America di Sam Wilson",
-      "titolo_italiano": "Capitan America: Sam Wilson – Vol. 1: Non è il mio Capitan America",
-      "titolo_originale": "Captain America: Sam Wilson – Not My Captain America",
-      "autori": ["Nick Spencer", "Daniel Acuña"],
-      "formato_consigliato": "Cartonato / Brossurato",
-      "livello_difficolta": "Intermedio",
+      "titolo_italiano": "La Verità: Rosso, Bianco e Nero",
+      "titolo_originale": "Truth: Red, White & Black",
+      "autori": [
+        "Robert Morales",
+        "Kyle Baker"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": false,
-      "perche_leggerlo": "Il miglior punto d'ingresso per scoprire Sam Wilson con lo scudo: affronta con intelligenza, ironia e impegno sociale il peso di raccogliere l'eredità di Steve Rogers in un'America divisa.",
-      "copertina": "/comics/capitan-america-steve-rogers/9.jpg"
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La storia dimenticata dei soldati afroamericani usati come cavie per il siero del supersoldato: forte, autoconclusiva e fondamentale."
     },
     {
       "posizione": 10,
-      "fase": "Fase 3: Crisi dello scudo, eredità e il Capitan America di Sam Wilson",
-      "titolo_italiano": "Capitan America: Simbolo di Verità (Sam Wilson)",
-      "titolo_originale": "Captain America: Symbol of Truth",
-      "autori": ["Tochi Onyebuchi", "R.B. Silva"],
-      "formato_consigliato": "Brossurato / Cartonato",
-      "livello_difficolta": "Intermedio-Avanzato",
-      "conoscenze_pregresse_richieste": true,
-      "perche_leggerlo": "Consolida definitivamente Sam Wilson nel ruolo di Capitan America moderno tra intrighi internazionali, azione spettacolare e riflessione sulla responsabilità del simbolo.",
-      "copertina": "/comics/capitan-america-steve-rogers/10.jpg"
+      "titolo_italiano": "Capitan America: Il Prescelto",
+      "titolo_originale": "Captain America: The Chosen",
+      "autori": [
+        "David Morrell",
+        "Mitch Breitweiser"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un racconto autoconclusivo su cosa rende Cap un simbolo: il suo esempio ispira un giovane soldato in guerra."
     }
   ]
 }

@@ -9,7 +9,7 @@ import { NOTIFICATIONS_READ_EVENT, notificationService } from '../services/notif
 import { HIDDEN_NAVBAR_PATHS } from '../utils/navigation';
 import Avatar from './Avatar';
 import Brand from './Brand';
-import { canSeeComics } from '../data/comics';
+import { canSeeComics } from '../utils/comicsAccess';
 
 const Navbar = () => {
   const isAuthenticated = useSelector((state: RootState) => state.auth.isAuthenticated);

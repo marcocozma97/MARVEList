@@ -1,0 +1,82 @@
+{
+  "id_card": "jessica-jones",
+  "categoria": "Eroi Urbani",
+  "sottocategoria": "Jessica Jones",
+  "personaggio": "Jessica Jones",
+  "nome_reale": "Jessica Jones",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Ex supereroina, oggi investigatrice privata con molti problemi e poca pazienza.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Alias – Vol. 1",
+      "titolo_originale": "Alias Vol. 1",
+      "autori": [
+        "Brian Michael Bendis",
+        "Michael Gaydos"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Jessica apre un'agenzia investigativa e si ritrova in un caso enorme: la serie da cui è nato lo show TV."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Alias – Vol. 2: Torna a Casa",
+      "titolo_originale": "Alias Vol. 2: Come Home",
+      "autori": [
+        "Brian Michael Bendis",
+        "Michael Gaydos"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con un caso in una piccola città."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Alias – Vol. 4: Le Origini Segrete di Jessica Jones",
+      "titolo_originale": "Alias Vol. 4: The Secret Origins of Jessica Jones",
+      "autori": [
+        "Brian Michael Bendis",
+        "Michael Gaydos"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Il passato di Jessica e lo scontro con Purple Man: il cuore della serie TV."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Jessica Jones – Vol. 1: Libera",
+      "titolo_originale": "Jessica Jones Vol. 1: Uncaged!",
+      "autori": [
+        "Brian Michael Bendis",
+        "Michael Gaydos"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Jessica torna in azione con un nuovo caso: si legge da solo."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Jessica Jones: Punto Cieco",
+      "titolo_originale": "Jessica Jones: Blind Spot",
+      "autori": [
+        "Kelly Thompson",
+        "Mattia De Iulis"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un omicidio impossibile nel suo ufficio: un giallo moderno e autoconclusivo."
+    }
+  ]
+}

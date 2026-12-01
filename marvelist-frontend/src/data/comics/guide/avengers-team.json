@@ -1,0 +1,154 @@
+{
+  "id_card": "avengers-team",
+  "categoria": "Avengers",
+  "sottocategoria": "Avengers (Il Team)",
+  "personaggio": "Avengers",
+  "nome_reale": "Il team",
+  "numero_consigli": 10,
+  "descrizione_breve_card": "Gli eroi più potenti della Terra, insieme contro le minacce che nessuno può affrontare da solo.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Avengers: Le Origini",
+      "titolo_originale": "The Avengers #1-#4 (1963)",
+      "autori": [
+        "Stan Lee",
+        "Jack Kirby"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Come nasce il gruppo e come Capitan America si unisce agli Avengers: le basi di tutto, in storie brevi e lineari."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Ultimates – Vol. 1: Super-Umani",
+      "titolo_originale": "The Ultimates: Super-Human",
+      "autori": [
+        "Mark Millar",
+        "Bryan Hitch"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Gli Avengers riscritti in chiave moderna e cinematografica: il fumetto che ha ispirato il tono dei film. Si legge senza conoscere nulla."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Avengers di Kurt Busiek e George Pérez – Vol. 1",
+      "titolo_originale": "Avengers by Kurt Busiek & George Pérez Vol. 1",
+      "autori": [
+        "Kurt Busiek",
+        "George Pérez"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il gruppo si riforma e ogni personaggio viene presentato con chiarezza: la porta d'ingresso classica al team."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Avengers: Ultron Illimitato",
+      "titolo_originale": "Avengers: Ultron Unlimited",
+      "autori": [
+        "Kurt Busiek",
+        "George Pérez"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "La più grande storia di Ultron: prosegue il ciclo precedente ed è il modo migliore per capire il nemico del secondo film."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Avengers: Sotto Assedio",
+      "titolo_originale": "Avengers: Under Siege",
+      "autori": [
+        "Roger Stern",
+        "John Buscema"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "I Signori del Male invadono la villa degli Avengers: una storia compatta e tesissima, leggibile da sola."
+    },
+    {
+      "posizione": 6,
+      "titolo_italiano": "Avengers: La Guerra Kree-Skrull",
+      "titolo_originale": "Avengers: The Kree-Skrull War",
+      "autori": [
+        "Roy Thomas",
+        "Neal Adams",
+        "John Buscema"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La prima grande saga cosmica degli Avengers, tra due imperi alieni in guerra: un classico che spiega Kree e Skrull."
+    },
+    {
+      "posizione": 7,
+      "titolo_italiano": "Avengers: La Saga di Korvac",
+      "titolo_originale": "Avengers: The Korvac Saga",
+      "autori": [
+        "Jim Shooter",
+        "George Pérez",
+        "David Wenzel"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il team al completo contro una minaccia cosmica imprevedibile: una saga corale con un finale sorprendente."
+    },
+    {
+      "posizione": 8,
+      "titolo_italiano": "New Avengers – Vol. 1: Fuga",
+      "titolo_originale": "New Avengers: Breakout",
+      "autori": [
+        "Brian Michael Bendis",
+        "David Finch"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un nuovo gruppo che si forma durante una maxi evasione: entrano Spider-Man e Wolverine. Ritmo moderno e dialoghi brillanti."
+    },
+    {
+      "posizione": 9,
+      "titolo_italiano": "Avengers di Jason Aaron – Vol. 1: L'Ultima Schiera",
+      "titolo_originale": "Avengers by Jason Aaron Vol. 1: The Final Host",
+      "autori": [
+        "Jason Aaron",
+        "Ed McGuinness"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un rilancio spettacolare con la formazione classica dei film: Thor, Cap, Iron Man e compagni contro i Celestiali."
+    },
+    {
+      "posizione": 10,
+      "titolo_italiano": "Avengers di Jed MacKay – Vol. 1: La Città Impossibile",
+      "titolo_originale": "Avengers (2023) Vol. 1: The Impossible City",
+      "autori": [
+        "Jed MacKay",
+        "C.F. Villa"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La versione più recente del team, guidata da Capitan Marvel: un nuovo inizio pensato anche per chi arriva adesso."
+    }
+  ]
+}

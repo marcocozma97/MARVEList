@@ -1,0 +1,81 @@
+{
+  "id_card": "nemici-spider-man",
+  "categoria": "Spider-Verse",
+  "sottocategoria": "I Nemici di Spider-Man",
+  "personaggio": "I Nemici di Spider-Man",
+  "nome_reale": "Goblin, Dottor Octopus, Lizard e gli altri",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Le storie migliori viste dalla parte dei cattivi.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "I Superiori Nemici di Spider-Man – Vol. 1",
+      "titolo_originale": "The Superior Foes of Spider-Man Vol. 1: Getting the Band Back Together",
+      "autori": [
+        "Nick Spencer",
+        "Steve Lieber"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Una banda di criminali di serie B prova a fare il colpo della vita: comico, brillante e leggibile da solo."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "I Superiori Nemici di Spider-Man – Vol. 2",
+      "titolo_originale": "The Superior Foes of Spider-Man Vol. 2: The Crime of the Century",
+      "autori": [
+        "Nick Spencer",
+        "Steve Lieber"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con il furto più assurdo di sempre."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Dottor Octopus: Anno Uno",
+      "titolo_originale": "Spider-Man: Doctor Octopus – Year One",
+      "autori": [
+        "Zeb Wells",
+        "Kaare Andrews"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Come Otto Octavius diventa il Dottor Octopus: un'origine autoconclusiva e tragica."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Spider-Man: Tormento",
+      "titolo_originale": "Spider-Man: Torment",
+      "autori": [
+        "Todd McFarlane"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Lizard come non l'avete mai visto, in una storia cupa e autoconclusiva."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Il Goblin: Come fu Verde il mio Goblin",
+      "titolo_originale": "The Amazing Spider-Man #39-#40",
+      "autori": [
+        "Stan Lee",
+        "John Romita Sr."
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il Green Goblin scopre l'identità di Spider-Man: il classico che definisce la loro rivalità."
+    }
+  ]
+}

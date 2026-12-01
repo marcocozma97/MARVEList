@@ -1,0 +1,80 @@
+{
+  "id_card": "house-of-m",
+  "categoria": "Grandi Eventi",
+  "sottocategoria": "House of M",
+  "personaggio": "House of M",
+  "nome_reale": "House of M",
+  "numero_consigli": 3,
+  "descrizione_breve_card": "Scarlet Witch riscrive la realtà: un mondo dove i mutanti governano.",
+  "cosa_leggere_prima": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Avengers: Disassembled",
+      "titolo_originale": "Avengers Disassembled",
+      "autori": [
+        "Brian Michael Bendis",
+        "David Finch"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "perche_serve": "Spiega cosa è successo a Wanda e perché tutti hanno paura del suo potere."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "New Avengers – Vol. 1: Fuga",
+      "titolo_originale": "New Avengers: Breakout",
+      "autori": [
+        "Brian Michael Bendis",
+        "David Finch"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "perche_serve": "Presenta la squadra protagonista dell'evento."
+    }
+  ],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "House of M",
+      "titolo_originale": "House of M",
+      "autori": [
+        "Brian Michael Bendis",
+        "Olivier Coipel"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un mondo perfetto in cui ognuno ha ciò che desidera, finché qualcuno ricorda la verità. Ha ispirato WandaVision."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Spider-Man: House of M",
+      "titolo_originale": "Spider-Man: House of M",
+      "autori": [
+        "Mark Waid",
+        "Tom Peyer",
+        "Salvador Larroca"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Peter Parker in una vita da sogno con Gwen viva: il lato più emotivo dell'evento."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Figlio di M",
+      "titolo_originale": "Son of M",
+      "autori": [
+        "Greg Pak",
+        "Ryan Sook"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Quicksilver dopo l'evento: le conseguenze sui mutanti."
+    }
+  ]
+}

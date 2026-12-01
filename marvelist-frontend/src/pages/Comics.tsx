@@ -4,12 +4,13 @@ import { useSelector } from 'react-redux';
 import type { RootState } from '../store/store';
 import { comicService, type ComicProgressEntry, type ComicState } from '../services/comicService';
 import {
-  COMIC_CARDS, COMIC_CATEGORIES, canSeeComics, hexToRgb, trackedComics,
+  COMIC_CARDS, COMIC_CATEGORIES, hexToRgb, trackedComics,
   type ComicCard, type ComicEmblem, type ComicEntry, type TrackedComic,
 } from '../data/comics';
 import { errorMessage } from '../utils/marathon';
 import { showFullTitle } from '../utils/fullTitle';
 import SlowLoader from '../components/SlowLoader';
+import { canSeeComics } from '../utils/comicsAccess';
 
 type ProgressMap = Record<string, ComicProgressEntry>;
 type Change = { percent?: number; readLater?: boolean };

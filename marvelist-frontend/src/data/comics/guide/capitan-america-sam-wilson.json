@@ -1,0 +1,84 @@
+{
+  "id_card": "capitan-america-sam-wilson",
+  "categoria": "Avengers",
+  "sottocategoria": "Capitan America (Sam Wilson)",
+  "personaggio": "Capitan America",
+  "nome_reale": "Sam Wilson",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Falcon raccoglie lo scudo e porta un nuovo punto di vista sull'eredità di Steve.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Falcon: Le Origini",
+      "titolo_originale": "Captain America #117-119",
+      "autori": [
+        "Stan Lee",
+        "Gene Colan"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La prima apparizione di Sam Wilson al fianco di Steve Rogers: si capisce subito perché diventa il suo partner più fidato."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Capitan America: Sam Wilson – Vol. 1: Non è il mio Capitan America",
+      "titolo_originale": "Captain America: Sam Wilson – Not My Captain America",
+      "autori": [
+        "Nick Spencer",
+        "Daniel Acuña"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il miglior punto d'ingresso per Sam con lo scudo: ironia, impegno sociale e il peso di un'eredità in un'America divisa.",
+      "copertina": "/comics/capitan-america-sam-wilson/2.jpg"
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Capitan America: Simbolo di Verità – Vol. 1",
+      "titolo_originale": "Captain America: Symbol of Truth Vol. 1: Homeland",
+      "autori": [
+        "Tochi Onyebuchi",
+        "R.B. Silva"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Sam ormai nel ruolo di Capitan America moderno, tra intrighi internazionali e azione spettacolare.",
+      "copertina": "/comics/capitan-america-sam-wilson/3.jpg"
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Falcon & Il Soldato d'Inverno",
+      "titolo_originale": "Falcon & Winter Soldier (2020)",
+      "autori": [
+        "Derek Landy",
+        "Federico Vicentini"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Una buddy story divertente con Sam e Bucky: perfetta per chi ha amato la serie TV."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Capitan America e Falcon: Due Americhe",
+      "titolo_originale": "Captain America and the Falcon (2004)",
+      "autori": [
+        "Christopher Priest",
+        "Bart Sears"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il rapporto tra Steve e Sam messo alla prova da una storia politica e intensa, che mostra perché Sam è all'altezza dello scudo."
+    }
+  ]
+}

@@ -158,7 +158,3 @@ export const hexToRgb = (hex: string) => {
   const n = parseInt(full, 16);
   return `${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}`;
 };
-
-const COMICS_PREVIEW_EMAILS = ['marvelist.app@gmail.com'];
-
-export const canSeeComics = (email?: string | null) => !!email && COMICS_PREVIEW_EMAILS.includes(email.toLowerCase());

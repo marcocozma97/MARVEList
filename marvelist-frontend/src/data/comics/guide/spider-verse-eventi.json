@@ -1,0 +1,83 @@
+{
+  "id_card": "spider-verse-eventi",
+  "categoria": "Spider-Verse",
+  "sottocategoria": "Spider-Verse (Gli Eventi Ragneschi)",
+  "personaggio": "Spider-Verse",
+  "nome_reale": "Gli eventi ragneschi",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Quando tutti gli Spider-Man del multiverso si incontrano.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Spider-Men",
+      "titolo_originale": "Spider-Men",
+      "autori": [
+        "Brian Michael Bendis",
+        "Sara Pichelli"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il primo incontro tra Peter Parker e Miles Morales: il punto d'ingresso perfetto al multiverso ragnesco."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Edge of Spider-Verse",
+      "titolo_originale": "Edge of Spider-Verse (2014)",
+      "autori": [
+        "AA.VV.",
+        "Jason Latour",
+        "Robbi Rodriguez"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Storie brevi che presentano gli Spider di altri mondi, compresa Spider-Gwen: si leggono una per una."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Spider-Verse",
+      "titolo_originale": "Spider-Verse (2014)",
+      "autori": [
+        "Dan Slott",
+        "Olivier Coipel"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il grande evento: tutti i ragni del multiverso uniti contro chi li sta cacciando. Aiuta aver letto i due titoli precedenti."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Spider-Geddon",
+      "titolo_originale": "Spider-Geddon",
+      "autori": [
+        "Christos Gage",
+        "Jorge Molina"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il seguito di Spider-Verse, con una nuova minaccia per tutti i ragni."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "La Fine dello Spider-Verse",
+      "titolo_originale": "End of the Spider-Verse",
+      "autori": [
+        "Dan Slott",
+        "Mark Bagley"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La conclusione della saga ragnesca nata con Spider-Verse."
+    }
+  ]
+}

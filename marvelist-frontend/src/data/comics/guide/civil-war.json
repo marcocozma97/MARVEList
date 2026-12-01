@@ -1,0 +1,80 @@
+{
+  "id_card": "civil-war",
+  "categoria": "Grandi Eventi",
+  "sottocategoria": "Civil War",
+  "personaggio": "Civil War",
+  "nome_reale": "Civil War",
+  "numero_consigli": 3,
+  "descrizione_breve_card": "Una legge divide gli eroi: Capitan America contro Iron Man.",
+  "cosa_leggere_prima": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "New Avengers – Vol. 1: Fuga",
+      "titolo_originale": "New Avengers: Breakout",
+      "autori": [
+        "Brian Michael Bendis",
+        "David Finch"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "perche_serve": "Presenta la squadra e i rapporti tra gli eroi che poi si divideranno."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "La Strada per Civil War",
+      "titolo_originale": "Road to Civil War",
+      "autori": [
+        "J. Michael Straczynski",
+        "Brian Michael Bendis",
+        "Ron Garney"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "perche_serve": "Mostra la tensione e le scelte di Iron Man e degli Illuminati che portano allo scontro."
+    }
+  ],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Civil War",
+      "titolo_originale": "Civil War",
+      "autori": [
+        "Mark Millar",
+        "Steve McNiven"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "L'evento che ha ispirato Captain America: Civil War: due visioni opposte di libertà e sicurezza."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Civil War: Amazing Spider-Man",
+      "titolo_originale": "Civil War: The Amazing Spider-Man",
+      "autori": [
+        "J. Michael Straczynski",
+        "Ron Garney"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La scelta più difficile di Peter Parker, vista da vicino durante l'evento."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Civil War: Front Line",
+      "titolo_originale": "Civil War: Front Line",
+      "autori": [
+        "Paul Jenkins",
+        "Ramón Bachs"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "L'evento raccontato dai giornalisti Ben Urich e Sally Floyd: lo sguardo della gente comune."
+    }
+  ]
+}

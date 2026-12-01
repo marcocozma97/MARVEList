@@ -1,0 +1,83 @@
+{
+  "id_card": "punisher",
+  "categoria": "Eroi Urbani",
+  "sottocategoria": "The Punisher (Frank Castle)",
+  "personaggio": "The Punisher",
+  "nome_reale": "Frank Castle",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Un ex marine in guerra con il crimine, senza regole né pietà.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Punisher: Bentornato Frank",
+      "titolo_originale": "The Punisher: Welcome Back, Frank",
+      "autori": [
+        "Garth Ennis",
+        "Steve Dillon"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Frank contro una famiglia mafiosa di New York: violento, ironico e perfetto per cominciare."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Punisher: Anno Uno",
+      "titolo_originale": "Punisher: Year One",
+      "autori": [
+        "Dan Abnett",
+        "Andy Lanning",
+        "Dale Eaglesham"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La tragedia che trasforma Frank Castle nel Punitore: un'origine chiara e autoconclusiva."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Punisher MAX – Vol. 1: In Principio",
+      "titolo_originale": "Punisher MAX: In the Beginning",
+      "autori": [
+        "Garth Ennis",
+        "Lewis Larosa"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La versione più adulta e realistica del personaggio: un noir crudo pensato per lettori maturi."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Punisher MAX: Madre Russia",
+      "titolo_originale": "Punisher MAX: Mother Russia",
+      "autori": [
+        "Garth Ennis",
+        "Doug Braithwaite"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Frank in missione in Russia per salvare una bambina: thriller teso e autoconclusivo."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Punisher di Greg Rucka – Vol. 1",
+      "titolo_originale": "The Punisher by Greg Rucka Vol. 1",
+      "autori": [
+        "Greg Rucka",
+        "Marco Checchetto"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Frank visto da chi gli dà la caccia: un poliziesco moderno e silenzioso."
+    }
+  ]
+}

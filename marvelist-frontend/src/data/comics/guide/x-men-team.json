@@ -1,0 +1,153 @@
+{
+  "id_card": "x-men-team",
+  "categoria": "Mutanti",
+  "sottocategoria": "X-Men (Il Team)",
+  "personaggio": "X-Men",
+  "nome_reale": "Il team",
+  "numero_consigli": 10,
+  "descrizione_breve_card": "Mutanti temuti e odiati dal mondo che hanno giurato di proteggere.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Ultimate X-Men – Vol. 1: Il Popolo del Domani",
+      "titolo_originale": "Ultimate X-Men Vol. 1: The Tomorrow People",
+      "autori": [
+        "Mark Millar",
+        "Adam Kubert"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Gli X-Men raccontati da zero con un ritmo moderno: perfetto per chi conosce solo i film."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Astonishing X-Men di Joss Whedon – Vol. 1: Dotati",
+      "titolo_originale": "Astonishing X-Men Vol. 1: Gifted",
+      "autori": [
+        "Joss Whedon",
+        "John Cassaday"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Una cura per i mutanti divide il mondo: dialoghi brillanti e personaggi presentati con chiarezza."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Astonishing X-Men di Joss Whedon – Vol. 2: Pericoloso",
+      "titolo_originale": "Astonishing X-Men Vol. 2: Dangerous",
+      "autori": [
+        "Joss Whedon",
+        "John Cassaday"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente: la Stanza del Pericolo si ribella."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "X-Men: Seconda Genesi",
+      "titolo_originale": "Giant-Size X-Men #1",
+      "autori": [
+        "Len Wein",
+        "Dave Cockrum"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La nascita del gruppo con Wolverine, Tempesta e Nightcrawler: l'inizio della formazione più amata."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "X-Men: La Saga di Fenice Nera",
+      "titolo_originale": "The Dark Phoenix Saga",
+      "autori": [
+        "Chris Claremont",
+        "John Byrne"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La saga più famosa degli X-Men: Jean Grey e un potere che non riesce a controllare."
+    },
+    {
+      "posizione": 6,
+      "titolo_italiano": "X-Men: Giorni di un Futuro Passato",
+      "titolo_originale": "Days of Future Past",
+      "autori": [
+        "Chris Claremont",
+        "John Byrne"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un futuro distopico da evitare a tutti i costi: breve, compatta e leggendaria."
+    },
+    {
+      "posizione": 7,
+      "titolo_italiano": "X-Men: Dio Ama, l'Uomo Uccide",
+      "titolo_originale": "X-Men: God Loves, Man Kills",
+      "autori": [
+        "Chris Claremont",
+        "Brent Anderson"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Xavier e Magneto contro un predicatore che odia i mutanti: il cuore politico degli X-Men in una sola storia."
+    },
+    {
+      "posizione": 8,
+      "titolo_italiano": "New X-Men di Grant Morrison – Vol. 1: E come Estinzione",
+      "titolo_originale": "New X-Men Vol. 1: E Is for Extinction",
+      "autori": [
+        "Grant Morrison",
+        "Frank Quitely"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un rilancio visionario che ripensa la scuola di Xavier: moderno e leggibile da solo."
+    },
+    {
+      "posizione": 9,
+      "titolo_italiano": "House of X / Powers of X",
+      "titolo_originale": "House of X / Powers of X",
+      "autori": [
+        "Jonathan Hickman",
+        "Pepe Larraz",
+        "R.B. Silva"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "I mutanti fondano una nazione tutta loro: un nuovo inizio ambizioso che spiega tutto da capo."
+    },
+    {
+      "posizione": 10,
+      "titolo_italiano": "X-Men di Jed MacKay – Vol. 1",
+      "titolo_originale": "X-Men (2024) Vol. 1",
+      "autori": [
+        "Jed MacKay",
+        "Ryan Stegman"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Ciclope guida una nuova squadra in Alaska: il punto di partenza più recente per i nuovi lettori."
+    }
+  ]
+}

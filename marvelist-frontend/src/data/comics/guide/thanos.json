@@ -1,0 +1,80 @@
+{
+  "id_card": "thanos",
+  "categoria": "I Grandi Villain",
+  "sottocategoria": "Thanos",
+  "personaggio": "Thanos",
+  "nome_reale": "Thanos di Titano",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Il Titano Folle, innamorato della Morte e disposto a tutto per conquistare l'universo.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "L'Ascesa di Thanos",
+      "titolo_originale": "Thanos Rising",
+      "autori": [
+        "Jason Aaron",
+        "Simone Bianchi"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Le origini di Thanos dall'infanzia su Titano: oscuro, chiaro e senza barriere."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Thanos Vince",
+      "titolo_originale": "Thanos Wins",
+      "autori": [
+        "Donny Cates",
+        "Geoff Shaw"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Thanos incontra il sé stesso del futuro che ha vinto tutto: spettacolare e autoconclusivo."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "La Prima Guerra di Thanos",
+      "titolo_originale": "Captain Marvel #25-#33 / Iron Man #55 (1973)",
+      "autori": [
+        "Jim Starlin"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il debutto di Thanos e la sua prima ricerca del potere assoluto: il classico che ha creato il mito."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "La Ricerca di Thanos",
+      "titolo_originale": "Thanos Quest",
+      "autori": [
+        "Jim Starlin",
+        "Ron Lim"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Thanos raccoglie le Gemme dell'Infinito: il preludio diretto al Guanto dell'Infinito."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Thanos: La Rivelazione dell'Infinito",
+      "titolo_originale": "Thanos: The Infinity Revelation",
+      "autori": [
+        "Jim Starlin"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Una graphic novel filosofica su Thanos e il senso dell'esistenza: più godibile conoscendo già il personaggio."
+    }
+  ]
+}

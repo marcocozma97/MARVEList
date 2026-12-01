@@ -1,0 +1,151 @@
+{
+  "id_card": "thor",
+  "categoria": "Avengers",
+  "sottocategoria": "Thor",
+  "personaggio": "Thor",
+  "nome_reale": "Thor Odinson",
+  "numero_consigli": 10,
+  "descrizione_breve_card": "Il dio del tuono tra Asgard e la Terra, diviso tra potere, dovere e dignità.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Thor di Jason Aaron – Vol. 1: Il Macellaio degli Dei",
+      "titolo_originale": "Thor: God of Thunder Vol. 1: The God Butcher",
+      "autori": [
+        "Jason Aaron",
+        "Esad Ribic"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Tre Thor in tre epoche diverse contro un assassino di dei: epico, visivamente splendido e leggibile senza conoscere nulla."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Thor di Jason Aaron – Vol. 2: La Bomba degli Dei",
+      "titolo_originale": "Thor: God of Thunder Vol. 2: Godbomb",
+      "autori": [
+        "Jason Aaron",
+        "Esad Ribic"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "La conclusione della storia precedente: uno dei finali più potenti del personaggio."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Thor di Walt Simonson – Vol. 1",
+      "titolo_originale": "Thor by Walt Simonson Vol. 1",
+      "autori": [
+        "Walt Simonson"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il ciclo leggendario che introduce Beta Ray Bill, l'alieno degno di Mjolnir: avventura, mitologia e grandezza."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Thor di Walt Simonson – Vol. 2: La Saga di Surtur",
+      "titolo_originale": "Thor by Walt Simonson Vol. 2: The Surtur Saga",
+      "autori": [
+        "Walt Simonson"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con l'assalto di Surtur: la battaglia più epica tra Asgard e la Terra."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Thor: Le Origini",
+      "titolo_originale": "Journey into Mystery #83",
+      "autori": [
+        "Stan Lee",
+        "Larry Lieber",
+        "Jack Kirby"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il medico Donald Blake e il martello trovato in una grotta: il punto di partenza classico, semplice e diretto."
+    },
+    {
+      "posizione": 6,
+      "titolo_italiano": "Thor di J. Michael Straczynski – Vol. 1",
+      "titolo_originale": "Thor by J. Michael Straczynski Vol. 1",
+      "autori": [
+        "J. Michael Straczynski",
+        "Olivier Coipel"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Thor ricostruisce Asgard nel cuore dell'Oklahoma: un rilancio elegante che riparte da zero."
+    },
+    {
+      "posizione": 7,
+      "titolo_italiano": "Thor: Vichinghi",
+      "titolo_originale": "Thor: Vikings",
+      "autori": [
+        "Garth Ennis",
+        "Glenn Fabry"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un'orda di vichinghi non morti invade New York: storia autoconclusiva, violenta e ironica."
+    },
+    {
+      "posizione": 8,
+      "titolo_italiano": "Thor: La Dea del Tuono",
+      "titolo_originale": "Thor Vol. 1: The Goddess of Thunder",
+      "autori": [
+        "Jason Aaron",
+        "Russell Dauterman"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un nuovo Thor solleva il martello: la storia che ha ispirato Love and Thunder, chiara anche per chi arriva dai film."
+    },
+    {
+      "posizione": 9,
+      "titolo_italiano": "Thor di Donny Cates – Vol. 1: Il Re Divoratore",
+      "titolo_originale": "Thor by Donny Cates Vol. 1: The Devourer King",
+      "autori": [
+        "Donny Cates",
+        "Nic Klein"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Thor, ormai re di Asgard, affronta una minaccia cosmica legata a Galactus: un rilancio esplosivo."
+    },
+    {
+      "posizione": 10,
+      "titolo_italiano": "Immortal Thor – Vol. 1",
+      "titolo_originale": "Immortal Thor Vol. 1: All Weather Turns to Storm",
+      "autori": [
+        "Al Ewing",
+        "Martín Cóccolo"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un nuovo inizio mitologico e moderno che riparte dalle radici del personaggio: si legge da solo."
+    }
+  ]
+}

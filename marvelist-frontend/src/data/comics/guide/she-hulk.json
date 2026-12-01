@@ -1,0 +1,81 @@
+{
+  "id_card": "she-hulk",
+  "categoria": "Avengers",
+  "sottocategoria": "She-Hulk",
+  "personaggio": "She-Hulk",
+  "nome_reale": "Jennifer Walters",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "L'avvocata che diventa gigante verde: ironia, tribunali e supereroi.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "She-Hulk di Dan Slott – Vol. 1: Single Green Female",
+      "titolo_originale": "She-Hulk Vol. 1: Single Green Female",
+      "autori": [
+        "Dan Slott",
+        "Juan Bobillo"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Jennifer lavora in uno studio legale specializzato in casi di supereroi: comico, brillante e senza barriere."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "She-Hulk di Dan Slott – Vol. 2: Superhuman Law",
+      "titolo_originale": "She-Hulk Vol. 2: Superhuman Law",
+      "autori": [
+        "Dan Slott",
+        "Juan Bobillo"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con casi sempre più assurdi."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "She-Hulk di Charles Soule – Legge e Disordine",
+      "titolo_originale": "She-Hulk: Law and Disorder",
+      "autori": [
+        "Charles Soule",
+        "Javier Pulido"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Jennifer apre il suo studio: casi legali, ironia e un mistero che attraversa tutta la serie."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "La Sensazionale She-Hulk di John Byrne",
+      "titolo_originale": "The Sensational She-Hulk by John Byrne",
+      "autori": [
+        "John Byrne"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La serie che rompe la quarta parete: She-Hulk parla con il lettore e scherza con le regole del fumetto."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "She-Hulk di Rainbow Rowell – Vol. 1: Di Nuovo Jen",
+      "titolo_originale": "She-Hulk Vol. 1: Jen, Again",
+      "autori": [
+        "Rainbow Rowell",
+        "Rogê Antônio"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un nuovo inizio leggero e moderno su lavoro, amicizie e vita da supereroina."
+    }
+  ]
+}

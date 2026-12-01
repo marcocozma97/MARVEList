@@ -1,0 +1,84 @@
+{
+  "id_card": "deadpool",
+  "categoria": "Mutanti",
+  "sottocategoria": "Deadpool",
+  "personaggio": "Deadpool",
+  "nome_reale": "Wade Wilson",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Il mercenario chiacchierone che sa di essere in un fumetto.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Deadpool di Gerry Duggan e Brian Posehn – Vol. 1: Presidenti Morti",
+      "titolo_originale": "Deadpool Vol. 1: Dead Presidents",
+      "autori": [
+        "Gerry Duggan",
+        "Brian Posehn",
+        "Tony Moore"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Deadpool deve fermare i presidenti americani tornati dalla morte: assurdo, comico e perfetto per iniziare."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Deadpool di Gerry Duggan e Brian Posehn – Vol. 2: Cacciatore di Anime",
+      "titolo_originale": "Deadpool Vol. 2: Soul Hunter",
+      "autori": [
+        "Gerry Duggan",
+        "Brian Posehn",
+        "Declan Shalvey"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con un affare demoniaco."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Deadpool Classic di Joe Kelly",
+      "titolo_originale": "Deadpool by Joe Kelly",
+      "autori": [
+        "Joe Kelly",
+        "Ed McGuinness"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La serie che ha creato il Deadpool che conosciamo: umorismo, quarta parete e un cuore nascosto."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Cable & Deadpool – Vol. 1",
+      "titolo_originale": "Cable & Deadpool Vol. 1: If Looks Could Kill",
+      "autori": [
+        "Fabian Nicieza",
+        "Patrick Zircher"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La coppia del secondo film in una buddy comedy esplosiva."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Deadpool Uccide l'Universo Marvel",
+      "titolo_originale": "Deadpool Kills the Marvel Universe",
+      "autori": [
+        "Cullen Bunn",
+        "Dalibor Talajić"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Una storia fuori continuity, folle e violenta: da leggere quando lo si conosce già un po'."
+    }
+  ]
+}

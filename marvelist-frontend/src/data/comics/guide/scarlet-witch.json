@@ -1,0 +1,83 @@
+{
+  "id_card": "scarlet-witch",
+  "categoria": "Avengers",
+  "sottocategoria": "Scarlet Witch",
+  "personaggio": "Scarlet Witch",
+  "nome_reale": "Wanda Maximoff",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Una delle maghe più potenti dell'universo, sempre in bilico tra controllo e caos.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Scarlet Witch di James Robinson – Vol. 1: La Via delle Streghe",
+      "titolo_originale": "Scarlet Witch Vol. 1: Witches' Road",
+      "autori": [
+        "James Robinson",
+        "Vanesa Del Rey"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Wanda indaga sulla magia malata del mondo, una città alla volta: storie quasi autoconclusive e d'atmosfera."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Scarlet Witch di Steve Orlando – Vol. 1: L'Ultima Porta",
+      "titolo_originale": "Scarlet Witch Vol. 1: The Last Door",
+      "autori": [
+        "Steve Orlando",
+        "Sara Pichelli"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Wanda apre una bottega magica per chi ha bisogno di aiuto: un nuovo inizio luminoso e accessibile."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Scarlet Witch di Steve Orlando – Vol. 2",
+      "titolo_originale": "Scarlet Witch by Steve Orlando Vol. 2",
+      "autori": [
+        "Steve Orlando",
+        "Lorenzo Tammetta"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente, allargando il mondo magico di Wanda."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Visione e Scarlet Witch",
+      "titolo_originale": "The Vision and the Scarlet Witch (1985)",
+      "autori": [
+        "Steve Englehart",
+        "Richard Howell"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La vita di coppia di Wanda e Visione in una tranquilla cittadina: la radice di WandaVision."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Scarlet Witch e Quicksilver: Le Origini",
+      "titolo_originale": "X-Men #4 / Avengers #16 (1964-1965)",
+      "autori": [
+        "Stan Lee",
+        "Jack Kirby",
+        "Don Heck"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il debutto con la Confraternita dei Mutanti Malvagi e l'ingresso negli Avengers: le basi del personaggio."
+    }
+  ]
+}

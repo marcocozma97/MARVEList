@@ -1,0 +1,82 @@
+{
+  "id_card": "venom",
+  "categoria": "Spider-Verse",
+  "sottocategoria": "Venom (Eddie Brock & Simbionti)",
+  "personaggio": "Venom",
+  "nome_reale": "Eddie Brock e i simbionti",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Il simbionte alieno e il suo ospite: da nemico di Spider-Man a protettore letale.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Venom: Le Origini",
+      "titolo_originale": "The Amazing Spider-Man #298-#300",
+      "autori": [
+        "David Michelinie",
+        "Todd McFarlane"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il debutto di Venom e il suo legame con Eddie Brock: il punto di partenza classico."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Venom: Protettore Letale",
+      "titolo_originale": "Venom: Lethal Protector",
+      "autori": [
+        "David Michelinie",
+        "Mark Bagley"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Venom diventa un antieroe a San Francisco: la storia che ha ispirato il primo film."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Venom di Rick Remender – Vol. 1",
+      "titolo_originale": "Venom by Rick Remender Vol. 1",
+      "autori": [
+        "Rick Remender",
+        "Tony Moore"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Il simbionte diventa un'arma militare in mano a Flash Thompson: una versione diversa e accessibile."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Venom di Donny Cates – Vol. 1: Rex",
+      "titolo_originale": "Venom Vol. 1: Rex",
+      "autori": [
+        "Donny Cates",
+        "Ryan Stegman"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Eddie scopre la vera origine dei simbionti: la serie che ha riportato Venom al centro della scena."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Venom di Donny Cates – Vol. 2: L'Abisso",
+      "titolo_originale": "Venom Vol. 2: The Abyss",
+      "autori": [
+        "Donny Cates",
+        "Ryan Stegman"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con i segreti della famiglia di Eddie."
+    }
+  ]
+}

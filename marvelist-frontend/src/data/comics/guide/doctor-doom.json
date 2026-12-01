@@ -1,0 +1,82 @@
+{
+  "id_card": "doctor-doom",
+  "categoria": "I Grandi Villain",
+  "sottocategoria": "Doctor Doom (Dottor Destino)",
+  "personaggio": "Doctor Doom",
+  "nome_reale": "Victor von Doom",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Il sovrano di Latveria, genio e stregone, convinto di essere l'unico in grado di salvare il mondo.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "I Libri di Destino",
+      "titolo_originale": "Books of Doom",
+      "autori": [
+        "Ed Brubaker",
+        "Pablo Raimondi"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Le origini di Victor von Doom raccontate da lui stesso: il punto di partenza perfetto."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Doctor Strange e Dottor Destino: Trionfo e Tormento",
+      "titolo_originale": "Doctor Strange and Doctor Doom: Triumph and Torment",
+      "autori": [
+        "Roger Stern",
+        "Mike Mignola"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Destino scende all'inferno per salvare l'anima della madre: il suo lato più umano."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Fantastici Quattro di Mark Waid: Impensabile",
+      "titolo_originale": "Fantastic Four by Mark Waid: Unthinkable",
+      "autori": [
+        "Mark Waid",
+        "Mike Wieringo"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Destino sceglie la magia e diventa più pericoloso che mai: il suo volto più spietato."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Doctor Doom (2019) – Vol. 1: Pottersville",
+      "titolo_originale": "Doctor Doom Vol. 1: Pottersville",
+      "autori": [
+        "Christopher Cantwell",
+        "Salvador Larroca"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Destino accusato di un crimine e costretto alla fuga: un ritratto moderno e sorprendente."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Infamous Iron Man",
+      "titolo_originale": "Infamous Iron Man",
+      "autori": [
+        "Brian Michael Bendis",
+        "Alex Maleev"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Destino prova a fare l'eroe indossando l'armatura di Iron Man: più godibile se si conosce già il personaggio."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id_card": "luke-cage-iron-fist",
+  "categoria": "Eroi Urbani",
+  "sottocategoria": "Luke Cage & Iron Fist (Eroi in Vendita)",
+  "personaggio": "Luke Cage & Iron Fist",
+  "nome_reale": "Eroi in Vendita",
+  "numero_consigli": 5,
+  "descrizione_breve_card": "Due amici, un pugno di ferro e una pelle indistruttibile al servizio di chi paga.",
+  "cosa_leggere_prima": [],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Power Man e Iron Fist – Vol. 1: I Ragazzi sono Tornati",
+      "titolo_originale": "Power Man and Iron Fist Vol. 1: The Boys Are Back in Town",
+      "autori": [
+        "David F. Walker",
+        "Sanford Greene"
+      ],
+      "formato_consigliato": "Brossurato",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Luke e Danny tornano insieme: un'avventura divertente sull'amicizia, leggibile da sola."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Immortal Iron Fist – Vol. 1: L'Ultima Storia di Iron Fist",
+      "titolo_originale": "The Immortal Iron Fist Vol. 1: The Last Iron Fist Story",
+      "autori": [
+        "Ed Brubaker",
+        "Matt Fraction",
+        "David Aja"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Danny scopre la storia dei suoi predecessori: arti marziali, mistero e grande ritmo."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "Immortal Iron Fist – Vol. 2: Le Sette Capitali del Paradiso",
+      "titolo_originale": "The Immortal Iron Fist Vol. 2: The Seven Capital Cities of Heaven",
+      "autori": [
+        "Ed Brubaker",
+        "Matt Fraction",
+        "David Aja"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Prosegue il volume precedente con un torneo tra campioni mistici."
+    },
+    {
+      "posizione": 4,
+      "titolo_italiano": "Luke Cage: Le Origini",
+      "titolo_originale": "Luke Cage, Hero for Hire #1 (1972)",
+      "autori": [
+        "Archie Goodwin",
+        "George Tuska"
+      ],
+      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "Un uomo innocente in prigione diventa indistruttibile: l'origine classica di Luke Cage."
+    },
+    {
+      "posizione": 5,
+      "titolo_italiano": "Power Man e Iron Fist: Eroi in Vendita",
+      "titolo_originale": "Power Man and Iron Fist (1978)",
+      "autori": [
+        "Chris Claremont",
+        "John Byrne"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "La nascita della coppia: azione, amicizia e lo spirito dei film d'azione anni Settanta."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id_card": "guanto-dell-infinito",
+  "categoria": "Grandi Eventi",
+  "sottocategoria": "Il Guanto dell'Infinito (Infinity Gauntlet)",
+  "personaggio": "Il Guanto dell'Infinito",
+  "nome_reale": "Infinity Gauntlet",
+  "numero_consigli": 3,
+  "descrizione_breve_card": "Thanos riunisce le Gemme dell'Infinito e cancella metà dell'universo.",
+  "cosa_leggere_prima": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "La Ricerca di Thanos",
+      "titolo_originale": "Thanos Quest",
+      "autori": [
+        "Jim Starlin",
+        "Ron Lim"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "perche_serve": "Mostra come Thanos ottiene le sei Gemme: senza questo volume il guanto sembra comparire dal nulla."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "Silver Surfer: La Rinascita di Thanos",
+      "titolo_originale": "Silver Surfer: Rebirth of Thanos",
+      "autori": [
+        "Jim Starlin",
+        "Ron Lim"
+      ],
+      "formato_consigliato": "Cartonato",
+      "livello_difficolta": "Principiante",
+      "perche_serve": "Spiega perché Thanos torna in vita e il suo rapporto con la Morte, cuore dell'evento."
+    }
+  ],
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "titolo_italiano": "Il Guanto dell'Infinito",
+      "titolo_originale": "The Infinity Gauntlet",
+      "autori": [
+        "Jim Starlin",
+        "George Pérez",
+        "Ron Lim"
+      ],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "dipende_da_precedente": false,
+      "perche_leggerlo": "L'evento che ha ispirato Infinity War ed Endgame: gli eroi superstiti contro un Thanos onnipotente."
+    },
+    {
+      "posizione": 2,
+      "titolo_italiano": "La Guerra dell'Infinito",
+      "titolo_originale": "The Infinity War",
+      "autori": [
+        "Jim Starlin",
+        "Ron Lim"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Il seguito diretto: una nuova minaccia nata dalle Gemme."
+    },
+    {
+      "posizione": 3,
+      "titolo_italiano": "La Crociata dell'Infinito",
+      "titolo_originale": "The Infinity Crusade",
+      "autori": [
+        "Jim Starlin",
+        "Ron Lim"
+      ],
+      "formato_consigliato": "Omnibus",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "dipende_da_precedente": true,
+      "perche_leggerlo": "Chiude la trilogia dell'Infinito di Starlin."
+    }
+  ]
+}
