@@ -16,6 +16,7 @@ import News from './pages/News';
 import Timeline from './pages/Timeline';
 import RoadTo from './pages/RoadTo';
 import CommunityPage from './pages/CommunityPage';
+import Comics from './pages/Comics';
 import Profile from './pages/Profile';
 import ScrollTopButton from './components/ScrollTopButton';
 import Jairvis from './pages/Jairvis';
@@ -64,6 +65,7 @@ const Shell = () => {
           <Route path="/timeline" element={<Timeline />} />
           <Route path="/road-to" element={<RoadTo />} />
           <Route path="/community" element={<CommunityPage />} />
+          <Route path="/fumetti" element={<Comics />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/news" element={<News />} />

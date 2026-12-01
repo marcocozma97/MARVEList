@@ -354,6 +354,7 @@ public class AccountDataService {
         delete("comments", "delete from comments where parent_id in (" + ownComments + ")", id);
         delete("comments", "delete from comments where user_id = ?", id);
         delete("episode_ratings", "delete from episode_ratings where user_id = ?", id);
+        delete("comic_progress", "delete from comic_progress where user_id = ?", id);
         delete("watch_events", "delete from watch_events where user_id = ?", id);
         delete("user_progress_episodes", "delete from user_progress_episodes where progress_id in (select id from user_progress where user_id = ?)", id);
         delete("user_progress_partial_episodes", "delete from user_progress_partial_episodes where progress_id in (select id from user_progress where user_id = ?)", id);

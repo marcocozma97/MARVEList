@@ -9,6 +9,7 @@ import { NOTIFICATIONS_READ_EVENT, notificationService } from '../services/notif
 import { HIDDEN_NAVBAR_PATHS } from '../utils/navigation';
 import Avatar from './Avatar';
 import Brand from './Brand';
+import { canSeeComics } from '../data/comics';
 
 const Navbar = () => {
   const isAuthenticated = useSelector((state: RootState) => state.auth.isAuthenticated);
@@ -117,6 +118,7 @@ const Navbar = () => {
           <NavLink className={linkClass} to="/timeline">Timeline</NavLink>
           <NavLink className={linkClass} to="/road-to">Road To</NavLink>
           <NavLink className={linkClass} to="/community">Community</NavLink>
+          {canSeeComics(profile?.email) && <NavLink className={linkClass} to="/fumetti">Fumetti</NavLink>}
           <NavLink className={linkClass} to="/news">News</NavLink>
           <NavLink className={linkClass} to="/faq">FAQ</NavLink>
           <NavLink className={({ isActive }) => `site-nav-jairvis ${isActive ? 'active' : ''}`} to="/jairvis">J.A.I.R.V.I.S.</NavLink>

@@ -79,6 +79,8 @@ public class User implements UserDetails {
 
     private Boolean topTenPending;
 
+    private String comicBadge;
+
     // Film visti dall'utente
     @Builder.Default
     @ManyToMany

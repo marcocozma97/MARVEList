@@ -1,0 +1,126 @@
+{
+  "personaggio": "Spider-Man",
+  "nome_reale": "Peter Parker",
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "fase": "Fase 1: Zero barriere — Origini, ritmo moderno e cuore del personaggio",
+      "titolo_italiano": "Spider-Man: Stagioni",
+      "titolo_originale": "Spider-Man: Blue",
+      "autori": ["Jeph Loeb", "Tim Sale"],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Non è una storia d'azione caotica, ma un racconto intimo e accessibilissimo che mette a fuoco chi è Peter Parker, zia May, Gwen Stacy e Mary Jane. Ritmo naturale e linguaggio diretto senza bisogno di conoscenze pregresse.",
+      "copertina": "/comics/spider-man/1.png"
+    },
+    {
+      "posizione": 2,
+      "fase": "Fase 1: Zero barriere — Origini, ritmo moderno e cuore del personaggio",
+      "titolo_italiano": "Ultimate Spider-Man (2000) – Vol. 1: Potere e Responsabilità",
+      "titolo_originale": "Ultimate Spider-Man: Power and Responsibility",
+      "autori": ["Brian Michael Bendis", "Mark Bagley"],
+      "formato_consigliato": "Volume brossurato / Omnibus / Raccolta moderna",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Il miglior reset moderno delle origini mai scritto. Riparte da zero in un universo parallelo pensato per chi arriva dai film, con dialoghi brillanti e zero zavorre di continuity.",
+      "copertina": "/comics/spider-man/2.jpg"
+    },
+    {
+      "posizione": 3,
+      "fase": "Fase 1: Zero barriere — Origini, ritmo moderno e cuore del personaggio",
+      "titolo_italiano": "Spider-Man: Le Origini Classiche / Il Primo Anno",
+      "titolo_originale": "Amazing Fantasy #15 / The Amazing Spider-Man (1963) / Spider-Man: Chapter One",
+      "autori": ["Stan Lee", "Steve Ditko", "John Byrne"],
+      "formato_consigliato": "Marvel Masterworks / Omnibus / Edizioni celebrative",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Serve a fissare la formula base originale: un ragazzo con problemi reali (soldi, studio, relazioni, sensi di colpa) che deve conciliare la vita quotidiana con i superpoteri.",
+      "copertina": "/comics/spider-man/3.jpg"
+    },
+    {
+      "posizione": 4,
+      "fase": "Fase 2: Il mondo, i nemici e la grammatica Marvel",
+      "titolo_italiano": "L'Uomo Ragno: L'Ultima Caccia di Kraven",
+      "titolo_originale": "Kraven's Last Hunt",
+      "autori": ["J.M. DeMatteis", "Mike Zeck"],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Storia autoconclusiva e compatta che mostra quanto può essere profondo e psicologico il rapporto tra eroe e villain senza dover conoscere decenni di storie precedenti.",
+      "copertina": "/comics/spider-man/4.jpg"
+    },
+    {
+      "posizione": 5,
+      "fase": "Fase 2: Il mondo, i nemici e la grammatica Marvel",
+      "titolo_italiano": "The Amazing Spider-Man: Un Nuovo Giorno",
+      "titolo_originale": "Brand New Day",
+      "autori": ["Dan Slott", "Marc Guggenheim", "Bob Gale", "AA.VV."],
+      "formato_consigliato": "Raccolta in volumi / Omnibus",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Punto di ripartenza moderno dentro l'universo principale Marvel: reinventa nemici storici, introduce nuovi comprimari e mostra una New York viva e corale.",
+      "copertina": "/comics/spider-man/5.jpg"
+    },
+    {
+      "posizione": 6,
+      "fase": "Fase 2: Il mondo, i nemici e la grammatica Marvel",
+      "titolo_italiano": "Spider-Man contro i Sinistri Sei (Antologia Nemici Storici)",
+      "titolo_originale": "The Sinister Six / Classic Villains",
+      "autori": ["Stan Lee", "Steve Ditko", "AA.VV."],
+      "formato_consigliato": "Volume antologico / Marvel-Verse",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Permette di conoscere la galleria dei nemici iconici e capire la posta in gioco morale di Spider-Man, che rifiuta di uccidere anche quando vengono colpiti i suoi affetti.",
+      "copertina": "/comics/spider-man/6.jpg"
+    },
+    {
+      "posizione": 7,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "La Notte in cui Gwen Stacy Morì",
+      "titolo_originale": "The Night Gwen Stacy Died",
+      "autori": ["Gerry Conway", "Gil Kane"],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Spartiacque storico del fumetto supereroistico che mostra il peso tragico della responsabilità e cosa succede quando l'eroe non riesce ad arrivare in tempo.",
+      "copertina": "/comics/spider-man/7.jpg"
+    },
+    {
+      "posizione": 8,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "The Amazing Spider-Man di J. Michael Straczynski (Tornando a Casa)",
+      "titolo_originale": "The Amazing Spider-Man: Coming Home",
+      "autori": ["J. Michael Straczynski", "John Romita Jr."],
+      "formato_consigliato": "Cartonato / Omnibus / Marvel Must-Have",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Dialoghi maturi, un legame profondissimo con zia May e un forte senso di meraviglia e responsabilità che risuona molto con il pubblico cinematografico.",
+      "copertina": "/comics/spider-man/8.jpg"
+    },
+    {
+      "posizione": 9,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "Superior Spider-Man",
+      "titolo_originale": "The Superior Spider-Man",
+      "autori": ["Dan Slott", "Ryan Stegman", "Humberto Ramos"],
+      "formato_consigliato": "Raccolta in volumi / Omnibus",
+      "livello_difficolta": "Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Una volta compresa l'essenza di Peter Parker, vedere la sua vita e il suo ruolo affrontati con una mentalità opposta rende la lettura avvincente e rivelatrice.",
+      "copertina": "/comics/spider-man/9.jpg"
+    },
+    {
+      "posizione": 10,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "Ultimate Spider-Man (2024) / Le grandi run moderne",
+      "titolo_originale": "Ultimate Spider-Man (2024) / Modern Runs",
+      "autori": ["Jonathan Hickman", "Marco Checchetto", "Nick Spencer"],
+      "formato_consigliato": "Brossurato / Cartonato",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Chiude il cerchio mostrando l'evoluzione contemporanea del mito tra eredità classica e nuove riletture adulte.",
+      "copertina": "/comics/spider-man/10.jpg"
+    }
+  ]
+}
