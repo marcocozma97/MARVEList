@@ -14,8 +14,8 @@ import java.util.List;
 public interface WatchEventRepository extends JpaRepository<WatchEvent, Long> {
 
     // Titoli visti da più utenti diversi dopo "since": [mediaId, utenti]
-    @Query("select e.media.id, count(distinct e.user.id) from WatchEvent e "
+    @Query("select e.media.id, count(distinct e.user.id), e.media.type from WatchEvent e "
             + "where e.watchedAt >= :since and e.media.sortOrder is not null "
-            + "group by e.media.id order by count(distinct e.user.id) desc, max(e.watchedAt) desc")
+            + "group by e.media.id, e.media.type order by count(distinct e.user.id) desc, max(e.watchedAt) desc")
     List<Object[]> topWatchedSince(@Param("since") Instant since, Pageable pageable);
 }

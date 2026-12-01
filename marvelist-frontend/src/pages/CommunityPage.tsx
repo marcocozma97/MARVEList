@@ -124,6 +124,16 @@ const CommunityPage = () => {
     }] : [];
   });
 
+  const ofType = <T extends { media: MediaItem }>(items: T[], type: MediaItem['type']) => items.filter(i => i.media.type === type).slice(0, 10);
+  const watchedHint = 'Persone che negli ultimi 7 giorni hanno segnato il titolo come visto';
+  const ratedHint = 'Voto MARVEList di ogni titolo, solo con almeno 5 voti';
+  const TOP_SECTIONS = [
+    { key: 'watched-films', title: 'Top 10 film più visti della settimana', hint: watchedHint, items: ofType(watchedItems, 'FILM'), empty: 'Ancora nessun film visto questa settimana: segna qualcosa come visto e apri la classifica!' },
+    { key: 'watched-series', title: 'Top 10 serie TV più viste della settimana', hint: watchedHint, items: ofType(watchedItems, 'SERIE_TV'), empty: 'Ancora nessuna serie vista questa settimana: segna qualche episodio e apri la classifica!' },
+    { key: 'rated-films', title: 'Top 10 film più votati', hint: ratedHint, items: ofType(ratedItems, 'FILM'), empty: 'Ancora nessun film con almeno 5 voti: vota con gli scudi i film che hai visto!' },
+    { key: 'rated-series', title: 'Top 10 serie TV più votate', hint: ratedHint, items: ofType(ratedItems, 'SERIE_TV'), empty: 'Ancora nessuna serie con almeno 5 voti: vota con gli scudi le serie che hai visto!' },
+  ];
+
   return (
     <div className="container page community-page">
       <h1 className="page-title">Community</h1>
@@ -147,21 +157,15 @@ const CommunityPage = () => {
       <p className="rankings-updated">
         Classifiche aggiornate ogni 24 ore{rankings.updatedAt ? ` · ultimo aggiornamento il ${new Date(rankings.updatedAt).toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}` : ''}
       </p>
-      <section className="profile-section">
-        <div className="section-heading">
-          <h2 className="section-title">Top 10 visti della settimana</h2>
-          <span className="section-hint">Persone che negli ultimi 7 giorni hanno segnato il titolo come visto</span>
-        </div>
-        <TopList items={watchedItems} label="Top 10 visti della settimana" empty="Ancora nessuna visione questa settimana: segna qualcosa come visto e apri la classifica!" />
-      </section>
-
-      <section className="profile-section">
-        <div className="section-heading">
-          <h2 className="section-title">Top 10 più votati</h2>
-          <span className="section-hint">Voto MARVEList di ogni titolo, solo con almeno 5 voti</span>
-        </div>
-        <TopList items={ratedItems} label="Top 10 più votati" empty="Ancora nessun titolo con almeno 5 voti: vota con gli scudi i titoli che hai visto!" />
-      </section>
+      {TOP_SECTIONS.map(({ key, title, hint, empty, items }) => (
+        <section key={key} className="profile-section">
+          <div className="section-heading">
+            <h2 className="section-title">{title}</h2>
+            <span className="section-hint">{hint}</span>
+          </div>
+          <TopList items={items} label={title} empty={empty} />
+        </section>
+      ))}
     </div>
   );
 };

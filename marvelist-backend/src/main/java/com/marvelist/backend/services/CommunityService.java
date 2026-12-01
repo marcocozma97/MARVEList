@@ -34,9 +34,9 @@ public class CommunityService {
 
     public record MediaRatings(Rating rating, Map<Integer, Rating> episodes) {}
 
-    public record TopWatched(Long mediaId, long users) {}
+    public record TopWatched(Long mediaId, long users, String type) {}
 
-    public record TopRated(Long mediaId, double average, long count) {}
+    public record TopRated(Long mediaId, double average, long count, String type) {}
 
     // Classifiche ricalcolate ogni 24 ore: tutti vedono la stessa versione fino al prossimo aggiornamento
     public record Rankings(List<TopWatched> topWatched, List<TopRated> topRated, Instant updatedAt) {}
@@ -81,8 +81,11 @@ public class CommunityService {
 
     // Persone diverse che negli ultimi 7 giorni hanno segnato il titolo come visto (per le serie anche nuovi episodi)
     List<TopWatched> topWatchedThisWeek() {
-        return watchEventRepository.topWatchedSince(Instant.now().minus(WEEK), PageRequest.of(0, TOP_SIZE)).stream()
-                .map(r -> new TopWatched((Long) r[0], ((Number) r[1]).longValue()))
+        List<TopWatched> all = watchEventRepository.topWatchedSince(Instant.now().minus(WEEK), PageRequest.of(0, 500)).stream()
+                .map(r -> new TopWatched((Long) r[0], ((Number) r[1]).longValue(), (String) r[2]))
+                .toList();
+        return java.util.stream.Stream.of("FILM", "SERIE_TV")
+                .flatMap(type -> all.stream().filter(t -> type.equals(t.type())).limit(TOP_SIZE))
                 .toList();
     }
 
@@ -90,9 +93,12 @@ public class CommunityService {
     // A parità di voto mostrato (es. 8,3 e 8,3) passa sopra chi ha ricevuto più voti, anche se la media esatta è un po' più bassa.
     // Entrano solo i titoli con almeno MIN_VOTES voti, così un singolo 10 non scavalca titoli votati da tanti
     List<TopRated> topRated() {
-        return sortTopRated(progressRepository.ratedTitles(MIN_VOTES).stream()
-                .map(r -> new TopRated((Long) r[0], round(r[1]), ((Number) r[2]).longValue()))
-                .toList());
+        List<TopRated> all = progressRepository.ratedTitles(MIN_VOTES).stream()
+                .map(r -> new TopRated((Long) r[0], round(r[1]), ((Number) r[2]).longValue(), (String) r[3]))
+                .toList();
+        return java.util.stream.Stream.of("FILM", "SERIE_TV")
+                .flatMap(type -> sortTopRated(all.stream().filter(t -> type.equals(t.type())).toList()).stream())
+                .toList();
     }
 
     static List<TopRated> sortTopRated(List<TopRated> titles) {

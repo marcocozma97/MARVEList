@@ -8,8 +8,8 @@ export interface MediaRatings {
   episodes: Record<number, CommunityRating>;
 }
 
-export interface TopWatched { mediaId: number; users: number }
-export interface TopRated { mediaId: number; average: number; count: number }
+export interface TopWatched { mediaId: number; users: number; type?: string }
+export interface TopRated { mediaId: number; average: number; count: number; type?: string }
 
 // Classifiche ricalcolate dal server ogni 24 ore
 export interface Rankings { topWatched: TopWatched[]; topRated: TopRated[]; updatedAt: string | null }
