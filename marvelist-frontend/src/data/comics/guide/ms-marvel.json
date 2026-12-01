@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Kamala ottiene i poteri e deve conciliarli con famiglia, scuola e identità: fresco, ironico e senza barriere."
+      "perche_leggerlo": "Kamala ottiene i poteri e deve conciliarli con famiglia, scuola e identità: fresco, ironico e senza barriere.",
+      "copertina": "/comics/ms-marvel/1.jpg"
     },
     {
       "posizione": 2,
@@ -35,7 +36,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente: Kamala incontra Wolverine e affronta il suo primo vero nemico."
+      "perche_leggerlo": "Prosegue il volume precedente: Kamala incontra Wolverine e affronta il suo primo vero nemico.",
+      "copertina": "/comics/ms-marvel/2.jpg"
     },
     {
       "posizione": 3,

@@ -62,7 +62,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Qualcuno sta smontando la vita di Natasha pezzo per pezzo: spy story tesa e personale."
+      "perche_leggerlo": "Qualcuno sta smontando la vita di Natasha pezzo per pezzo: spy story tesa e personale.",
+      "copertina": "/comics/black-widow/4.jpg"
     },
     {
       "posizione": 5,
@@ -77,7 +78,8 @@
       "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Natasha scopre la verità sul programma che l'ha creata: duro, adulto e autoconclusivo."
+      "perche_leggerlo": "Natasha scopre la verità sul programma che l'ha creata: duro, adulto e autoconclusivo.",
+      "copertina": "/comics/black-widow/5.jpg"
     }
   ]
 }

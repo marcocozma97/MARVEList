@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "L'infanzia di Max nei campi di concentramento: la chiave per capire Magneto, senza conoscenze pregresse."
+      "perche_leggerlo": "L'infanzia di Max nei campi di concentramento: la chiave per capire Magneto, senza conoscenze pregresse.",
+      "copertina": "/comics/magneto/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il primo scontro con gli X-Men: il Magneto classico, semplice e diretto."
+      "perche_leggerlo": "Il primo scontro con gli X-Men: il Magneto classico, semplice e diretto.",
+      "copertina": "/comics/magneto/2.jpg"
     },
     {
       "posizione": 3,

@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Le origini di Victor von Doom raccontate da lui stesso: il punto di partenza perfetto."
+      "perche_leggerlo": "Le origini di Victor von Doom raccontate da lui stesso: il punto di partenza perfetto.",
+      "copertina": "/comics/doctor-doom/1.jpg"
     },
     {
       "posizione": 2,
@@ -62,7 +63,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Destino accusato di un crimine e costretto alla fuga: un ritratto moderno e sorprendente."
+      "perche_leggerlo": "Destino accusato di un crimine e costretto alla fuga: un ritratto moderno e sorprendente.",
+      "copertina": "/comics/doctor-doom/4.jpg"
     },
     {
       "posizione": 5,
@@ -76,7 +78,8 @@
       "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Destino prova a fare l'eroe indossando l'armatura di Iron Man: più godibile se si conosce già il personaggio."
+      "perche_leggerlo": "Destino prova a fare l'eroe indossando l'armatura di Iron Man: più godibile se si conosce già il personaggio.",
+      "copertina": "/comics/doctor-doom/5.jpg"
     }
   ]
 }

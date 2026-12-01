@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Logan in Giappone tra onore, samurai e amore: la miniserie che ha definito il personaggio."
+      "perche_leggerlo": "Logan in Giappone tra onore, samurai e amore: la miniserie che ha definito il personaggio.",
+      "copertina": "/comics/wolverine/1.jpg"
     },
     {
       "posizione": 2,
@@ -33,7 +34,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Come Logan ha ottenuto lo scheletro di adamantio: brutale, autoconclusivo e indimenticabile."
+      "perche_leggerlo": "Come Logan ha ottenuto lo scheletro di adamantio: brutale, autoconclusivo e indimenticabile.",
+      "copertina": "/comics/wolverine/2.jpg"
     },
     {
       "posizione": 3,
@@ -117,7 +119,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un ricordo di guerra a Hiroshima torna a tormentare Logan: breve, adulto e autoconclusivo."
+      "perche_leggerlo": "Un ricordo di guerra a Hiroshima torna a tormentare Logan: breve, adulto e autoconclusivo.",
+      "copertina": "/comics/wolverine/8.jpg"
     },
     {
       "posizione": 9,
@@ -131,7 +134,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un futuro in cui i cattivi hanno vinto e Logan ha smesso di combattere: la storia che ha ispirato il film Logan."
+      "perche_leggerlo": "Un futuro in cui i cattivi hanno vinto e Logan ha smesso di combattere: la storia che ha ispirato il film Logan.",
+      "copertina": "/comics/wolverine/9.jpg"
     },
     {
       "posizione": 10,

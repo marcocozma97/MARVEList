@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Le origini di Matt raccontate con delicatezza: il primo costume, Foggy e Karen. Zero barriere."
+      "perche_leggerlo": "Le origini di Matt raccontate con delicatezza: il primo costume, Foggy e Karen. Zero barriere.",
+      "copertina": "/comics/daredevil/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Infanzia, addestramento ed Elektra: le origini definitive, alla base della serie TV."
+      "perche_leggerlo": "Infanzia, addestramento ed Elektra: le origini definitive, alla base della serie TV.",
+      "copertina": "/comics/daredevil/2.jpg"
     },
     {
       "posizione": 3,
@@ -49,7 +51,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Matt riparte con ottimismo e ironia: un rilancio luminoso e accessibile."
+      "perche_leggerlo": "Matt riparte con ottimismo e ironia: un rilancio luminoso e accessibile.",
+      "copertina": "/comics/daredevil/3.jpg"
     },
     {
       "posizione": 4,
@@ -64,7 +67,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente."
+      "perche_leggerlo": "Prosegue il volume precedente.",
+      "copertina": "/comics/daredevil/4.jpg"
     },
     {
       "posizione": 5,
@@ -78,7 +82,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Elektra, Bullseye e Kingpin: il ciclo che ha reso Daredevil un fumetto noir."
+      "perche_leggerlo": "Elektra, Bullseye e Kingpin: il ciclo che ha reso Daredevil un fumetto noir.",
+      "copertina": "/comics/daredevil/5.jpg"
     },
     {
       "posizione": 6,
@@ -92,7 +97,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Kingpin scopre l'identità di Matt e gli toglie tutto: uno dei più grandi fumetti di sempre, leggibile da solo."
+      "perche_leggerlo": "Kingpin scopre l'identità di Matt e gli toglie tutto: uno dei più grandi fumetti di sempre, leggibile da solo.",
+      "copertina": "/comics/daredevil/6.jpg"
     },
     {
       "posizione": 7,
@@ -106,7 +112,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Una prova di fede e un neonato da proteggere: una storia autoconclusiva intensa."
+      "perche_leggerlo": "Una prova di fede e un neonato da proteggere: una storia autoconclusiva intensa.",
+      "copertina": "/comics/daredevil/7.jpg"
     },
     {
       "posizione": 8,

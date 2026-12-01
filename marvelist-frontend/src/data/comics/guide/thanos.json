@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Le origini di Thanos dall'infanzia su Titano: oscuro, chiaro e senza barriere."
+      "perche_leggerlo": "Le origini di Thanos dall'infanzia su Titano: oscuro, chiaro e senza barriere.",
+      "copertina": "/comics/thanos/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Thanos incontra il sé stesso del futuro che ha vinto tutto: spettacolare e autoconclusivo."
+      "perche_leggerlo": "Thanos incontra il sé stesso del futuro che ha vinto tutto: spettacolare e autoconclusivo.",
+      "copertina": "/comics/thanos/2.jpg"
     },
     {
       "posizione": 3,
@@ -61,7 +63,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Thanos raccoglie le Gemme dell'Infinito: il preludio diretto al Guanto dell'Infinito."
+      "perche_leggerlo": "Thanos raccoglie le Gemme dell'Infinito: il preludio diretto al Guanto dell'Infinito.",
+      "copertina": "/comics/thanos/4.jpg"
     },
     {
       "posizione": 5,

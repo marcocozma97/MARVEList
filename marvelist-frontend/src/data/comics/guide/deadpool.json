@@ -50,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La serie che ha creato il Deadpool che conosciamo: umorismo, quarta parete e un cuore nascosto."
+      "perche_leggerlo": "La serie che ha creato il Deadpool che conosciamo: umorismo, quarta parete e un cuore nascosto.",
+      "copertina": "/comics/deadpool/3.jpg"
     },
     {
       "posizione": 4,
@@ -64,7 +65,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La coppia del secondo film in una buddy comedy esplosiva."
+      "perche_leggerlo": "La coppia del secondo film in una buddy comedy esplosiva.",
+      "copertina": "/comics/deadpool/4.jpg"
     },
     {
       "posizione": 5,
@@ -78,7 +80,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Una storia fuori continuity, folle e violenta: da leggere quando lo si conosce già un po'."
+      "perche_leggerlo": "Una storia fuori continuity, folle e violenta: da leggere quando lo si conosce già un po'.",
+      "copertina": "/comics/deadpool/5.jpg"
     }
   ]
 }

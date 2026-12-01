@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Loki ha finalmente conquistato Asgard e scopre che vincere non basta: breve, elegante e autoconclusivo."
+      "perche_leggerlo": "Loki ha finalmente conquistato Asgard e scopre che vincere non basta: breve, elegante e autoconclusivo.",
+      "copertina": "/comics/loki/1.jpg"
     },
     {
       "posizione": 2,
@@ -48,7 +49,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Loki si candida alla presidenza degli Stati Uniti: satira divertente e autoconclusiva."
+      "perche_leggerlo": "Loki si candida alla presidenza degli Stati Uniti: satira divertente e autoconclusiva.",
+      "copertina": "/comics/loki/3.jpg"
     },
     {
       "posizione": 4,

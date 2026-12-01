@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Le prime notti di Hulk raccontate da Banner: malinconico, chiaro e senza bisogno di conoscenze."
+      "perche_leggerlo": "Le prime notti di Hulk raccontate da Banner: malinconico, chiaro e senza bisogno di conoscenze.",
+      "copertina": "/comics/hulk/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il test della bomba gamma e la nascita del mostro: il racconto classico, breve e diretto."
+      "perche_leggerlo": "Il test della bomba gamma e la nascita del mostro: il racconto classico, breve e diretto.",
+      "copertina": "/comics/hulk/2.jpg"
     },
     {
       "posizione": 3,
@@ -48,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Banner in fuga, solo e braccato: un thriller on the road molto vicino al tono dei film e della serie classica."
+      "perche_leggerlo": "Banner in fuga, solo e braccato: un thriller on the road molto vicino al tono dei film e della serie classica.",
+      "copertina": "/comics/hulk/3.jpg"
     },
     {
       "posizione": 4,
@@ -62,7 +65,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Hulk diventa un racconto horror: inquietante, geniale e pensato per essere letto da zero."
+      "perche_leggerlo": "Hulk diventa un racconto horror: inquietante, geniale e pensato per essere letto da zero.",
+      "copertina": "/comics/hulk/4.jpg"
     },
     {
       "posizione": 5,
@@ -76,7 +80,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente e allarga il mistero sulla natura di Hulk."
+      "perche_leggerlo": "Prosegue il volume precedente e allarga il mistero sulla natura di Hulk.",
+      "copertina": "/comics/hulk/5.jpg"
     },
     {
       "posizione": 6,
@@ -90,7 +95,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Banner fa un patto con lo S.H.I.E.L.D.: scienziato di giorno, arma su richiesta. Divertente e accessibile."
+      "perche_leggerlo": "Banner fa un patto con lo S.H.I.E.L.D.: scienziato di giorno, arma su richiesta. Divertente e accessibile.",
+      "copertina": "/comics/hulk/6.jpg"
     },
     {
       "posizione": 7,
@@ -104,7 +110,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un'isola misteriosa e i traumi di Banner: una storia psicologica autoconclusiva e molto intensa."
+      "perche_leggerlo": "Un'isola misteriosa e i traumi di Banner: una storia psicologica autoconclusiva e molto intensa.",
+      "copertina": "/comics/hulk/7.jpg"
     },
     {
       "posizione": 8,
@@ -118,7 +125,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Hulk scaraventato in un futuro dominato da un suo io tiranno, il Maestro: autoconclusivo e spettacolare."
+      "perche_leggerlo": "Hulk scaraventato in un futuro dominato da un suo io tiranno, il Maestro: autoconclusivo e spettacolare.",
+      "copertina": "/comics/hulk/8.jpg"
     },
     {
       "posizione": 9,
@@ -146,7 +154,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo inizio horror e on the road: Banner prigioniero nel corpo di Hulk tra creature soprannaturali."
+      "perche_leggerlo": "Un nuovo inizio horror e on the road: Banner prigioniero nel corpo di Hulk tra creature soprannaturali.",
+      "copertina": "/comics/hulk/10.jpg"
     }
   ]
 }

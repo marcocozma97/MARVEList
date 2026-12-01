@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Clint nei giorni in cui non è un Avenger, con Kate Bishop: la serie che ha ispirato lo show TV. Pura gioia."
+      "perche_leggerlo": "Clint nei giorni in cui non è un Avenger, con Kate Bishop: la serie che ha ispirato lo show TV. Pura gioia.",
+      "copertina": "/comics/hawkeye/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente, con alcuni degli episodi più originali della serie."
+      "perche_leggerlo": "Prosegue il volume precedente, con alcuni degli episodi più originali della serie.",
+      "copertina": "/comics/hawkeye/2.jpg"
     },
     {
       "posizione": 3,
@@ -48,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Kate Bishop si trasferisce a Los Angeles: il suo lato della storia, in parallelo ai volumi precedenti."
+      "perche_leggerlo": "Kate Bishop si trasferisce a Los Angeles: il suo lato della storia, in parallelo ai volumi precedenti.",
+      "copertina": "/comics/hawkeye/3.jpg"
     },
     {
       "posizione": 4,

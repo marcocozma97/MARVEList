@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Jennifer lavora in uno studio legale specializzato in casi di supereroi: comico, brillante e senza barriere."
+      "perche_leggerlo": "Jennifer lavora in uno studio legale specializzato in casi di supereroi: comico, brillante e senza barriere.",
+      "copertina": "/comics/she-hulk/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con casi sempre più assurdi."
+      "perche_leggerlo": "Prosegue il volume precedente con casi sempre più assurdi.",
+      "copertina": "/comics/she-hulk/2.jpg"
     },
     {
       "posizione": 3,
@@ -61,7 +63,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La serie che rompe la quarta parete: She-Hulk parla con il lettore e scherza con le regole del fumetto."
+      "perche_leggerlo": "La serie che rompe la quarta parete: She-Hulk parla con il lettore e scherza con le regole del fumetto.",
+      "copertina": "/comics/she-hulk/4.jpg"
     },
     {
       "posizione": 5,

@@ -17,7 +17,8 @@
       ],
       "formato_consigliato": "Cartonato",
       "livello_difficolta": "Intermedio",
-      "perche_serve": "Mostra l'inizio dell'attacco e prepara il campo all'evento."
+      "perche_serve": "Mostra l'inizio dell'attacco e prepara il campo all'evento.",
+      "copertina": "/comics/annihilation/prima-1.jpg"
     },
     {
       "posizione": 2,
@@ -29,7 +30,8 @@
       ],
       "formato_consigliato": "Brossurato",
       "livello_difficolta": "Principiante",
-      "perche_serve": "Rilancia Drax e lo porta al centro della saga cosmica, verso i futuri Guardiani."
+      "perche_serve": "Rilancia Drax e lo porta al centro della saga cosmica, verso i futuri Guardiani.",
+      "copertina": "/comics/annihilation/prima-2.jpg"
     }
   ],
   "guida_lettura": [
@@ -45,7 +47,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La guerra cosmica che ha riportato in auge l'universo spaziale Marvel e portato ai Guardiani della Galassia moderni."
+      "perche_leggerlo": "La guerra cosmica che ha riportato in auge l'universo spaziale Marvel e portato ai Guardiani della Galassia moderni.",
+      "copertina": "/comics/annihilation/1.jpg"
     },
     {
       "posizione": 2,
@@ -60,7 +63,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Richard Rider, ultimo Nova, diventa il cuore della resistenza."
+      "perche_leggerlo": "Richard Rider, ultimo Nova, diventa il cuore della resistenza.",
+      "copertina": "/comics/annihilation/2.jpg"
     },
     {
       "posizione": 3,
@@ -75,7 +79,8 @@
       "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Il seguito diretto, da cui nasce la squadra dei Guardiani della Galassia."
+      "perche_leggerlo": "Il seguito diretto, da cui nasce la squadra dei Guardiani della Galassia.",
+      "copertina": "/comics/annihilation/3.jpg"
     }
   ]
 }

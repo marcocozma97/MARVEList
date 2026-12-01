@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il volo spaziale che cambia tutto e i primi nemici: le basi della famiglia Marvel."
+      "perche_leggerlo": "Il volo spaziale che cambia tutto e i primi nemici: le basi della famiglia Marvel.",
+      "copertina": "/comics/fantastici-quattro/1.jpg"
     },
     {
       "posizione": 2,
@@ -75,7 +76,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il ciclo classico che ha rinnovato il gruppo negli anni Ottanta: avventura pura."
+      "perche_leggerlo": "Il ciclo classico che ha rinnovato il gruppo negli anni Ottanta: avventura pura.",
+      "copertina": "/comics/fantastici-quattro/5.jpg"
     },
     {
       "posizione": 6,
@@ -131,7 +133,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La famiglia si riunisce dopo anni: un rilancio pensato per i nuovi lettori."
+      "perche_leggerlo": "La famiglia si riunisce dopo anni: un rilancio pensato per i nuovi lettori.",
+      "copertina": "/comics/fantastici-quattro/9.jpg"
     },
     {
       "posizione": 10,

@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Le origini di T'Challa e del Wakanda raccontate da zero: perfetto per chi arriva dal film."
+      "perche_leggerlo": "Le origini di T'Challa e del Wakanda raccontate da zero: perfetto per chi arriva dal film.",
+      "copertina": "/comics/black-panther/1.jpg"
     },
     {
       "posizione": 2,
@@ -49,7 +50,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La prima grande saga ambientata in Wakanda, con Killmonger: un classico che ha ispirato il film."
+      "perche_leggerlo": "La prima grande saga ambientata in Wakanda, con Killmonger: un classico che ha ispirato il film.",
+      "copertina": "/comics/black-panther/3.jpg"
     },
     {
       "posizione": 4,
@@ -63,7 +65,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il Wakanda in rivolta e un re che deve ripensare il suo ruolo: profondo e leggibile da solo."
+      "perche_leggerlo": "Il Wakanda in rivolta e un re che deve ripensare il suo ruolo: profondo e leggibile da solo.",
+      "copertina": "/comics/black-panther/4.jpg"
     },
     {
       "posizione": 5,
@@ -77,7 +80,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "T'Challa ricomincia tra le strade di una città wakandiana: un nuovo inizio diretto e attuale."
+      "perche_leggerlo": "T'Challa ricomincia tra le strade di una città wakandiana: un nuovo inizio diretto e attuale.",
+      "copertina": "/comics/black-panther/5.jpg"
     }
   ]
 }

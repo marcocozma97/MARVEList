@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un'avventura autoconclusiva che spiega chi è Strange, Wong e il suo giuramento da medico: semplicemente perfetta."
+      "perche_leggerlo": "Un'avventura autoconclusiva che spiega chi è Strange, Wong e il suo giuramento da medico: semplicemente perfetta.",
+      "copertina": "/comics/doctor-strange/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La magia ha un prezzo e qualcuno vuole riscuoterlo: folle, visionario e pensato per i nuovi lettori."
+      "perche_leggerlo": "La magia ha un prezzo e qualcuno vuole riscuoterlo: folle, visionario e pensato per i nuovi lettori.",
+      "copertina": "/comics/doctor-strange/2.jpg"
     },
     {
       "posizione": 3,
@@ -48,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con la guerra contro chi vuole cancellare la magia."
+      "perche_leggerlo": "Prosegue il volume precedente con la guerra contro chi vuole cancellare la magia.",
+      "copertina": "/comics/doctor-strange/3.jpg"
     },
     {
       "posizione": 4,

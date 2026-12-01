@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Jessica apre un'agenzia investigativa e si ritrova in un caso enorme: la serie da cui è nato lo show TV."
+      "perche_leggerlo": "Jessica apre un'agenzia investigativa e si ritrova in un caso enorme: la serie da cui è nato lo show TV.",
+      "copertina": "/comics/jessica-jones/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con un caso in una piccola città."
+      "perche_leggerlo": "Prosegue il volume precedente con un caso in una piccola città.",
+      "copertina": "/comics/jessica-jones/2.jpg"
     },
     {
       "posizione": 3,
@@ -48,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Il passato di Jessica e lo scontro con Purple Man: il cuore della serie TV."
+      "perche_leggerlo": "Il passato di Jessica e lo scontro con Purple Man: il cuore della serie TV.",
+      "copertina": "/comics/jessica-jones/3.jpg"
     },
     {
       "posizione": 4,

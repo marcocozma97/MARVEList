@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Frank contro una famiglia mafiosa di New York: violento, ironico e perfetto per cominciare."
+      "perche_leggerlo": "Frank contro una famiglia mafiosa di New York: violento, ironico e perfetto per cominciare.",
+      "copertina": "/comics/punisher/1.jpg"
     },
     {
       "posizione": 2,
@@ -35,7 +36,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La tragedia che trasforma Frank Castle nel Punitore: un'origine chiara e autoconclusiva."
+      "perche_leggerlo": "La tragedia che trasforma Frank Castle nel Punitore: un'origine chiara e autoconclusiva.",
+      "copertina": "/comics/punisher/2.jpg"
     },
     {
       "posizione": 3,
@@ -49,7 +51,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La versione più adulta e realistica del personaggio: un noir crudo pensato per lettori maturi."
+      "perche_leggerlo": "La versione più adulta e realistica del personaggio: un noir crudo pensato per lettori maturi.",
+      "copertina": "/comics/punisher/3.jpg"
     },
     {
       "posizione": 4,
@@ -63,7 +66,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Frank in missione in Russia per salvare una bambina: thriller teso e autoconclusivo."
+      "perche_leggerlo": "Frank in missione in Russia per salvare una bambina: thriller teso e autoconclusivo.",
+      "copertina": "/comics/punisher/4.jpg"
     },
     {
       "posizione": 5,

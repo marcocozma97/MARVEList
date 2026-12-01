@@ -34,7 +34,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Gli Avengers riscritti in chiave moderna e cinematografica: il fumetto che ha ispirato il tono dei film. Si legge senza conoscere nulla."
+      "perche_leggerlo": "Gli Avengers riscritti in chiave moderna e cinematografica: il fumetto che ha ispirato il tono dei film. Si legge senza conoscere nulla.",
+      "copertina": "/comics/avengers-team/2.jpg"
     },
     {
       "posizione": 3,
@@ -62,7 +63,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "La più grande storia di Ultron: prosegue il ciclo precedente ed è il modo migliore per capire il nemico del secondo film."
+      "perche_leggerlo": "La più grande storia di Ultron: prosegue il ciclo precedente ed è il modo migliore per capire il nemico del secondo film.",
+      "copertina": "/comics/avengers-team/4.jpg"
     },
     {
       "posizione": 5,
@@ -76,7 +78,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "I Signori del Male invadono la villa degli Avengers: una storia compatta e tesissima, leggibile da sola."
+      "perche_leggerlo": "I Signori del Male invadono la villa degli Avengers: una storia compatta e tesissima, leggibile da sola.",
+      "copertina": "/comics/avengers-team/5.jpg"
     },
     {
       "posizione": 6,
@@ -91,7 +94,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La prima grande saga cosmica degli Avengers, tra due imperi alieni in guerra: un classico che spiega Kree e Skrull."
+      "perche_leggerlo": "La prima grande saga cosmica degli Avengers, tra due imperi alieni in guerra: un classico che spiega Kree e Skrull.",
+      "copertina": "/comics/avengers-team/6.jpg"
     },
     {
       "posizione": 7,
@@ -106,7 +110,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il team al completo contro una minaccia cosmica imprevedibile: una saga corale con un finale sorprendente."
+      "perche_leggerlo": "Il team al completo contro una minaccia cosmica imprevedibile: una saga corale con un finale sorprendente.",
+      "copertina": "/comics/avengers-team/7.jpg"
     },
     {
       "posizione": 8,
@@ -120,7 +125,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo gruppo che si forma durante una maxi evasione: entrano Spider-Man e Wolverine. Ritmo moderno e dialoghi brillanti."
+      "perche_leggerlo": "Un nuovo gruppo che si forma durante una maxi evasione: entrano Spider-Man e Wolverine. Ritmo moderno e dialoghi brillanti.",
+      "copertina": "/comics/avengers-team/8.jpg"
     },
     {
       "posizione": 9,
@@ -134,7 +140,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un rilancio spettacolare con la formazione classica dei film: Thor, Cap, Iron Man e compagni contro i Celestiali."
+      "perche_leggerlo": "Un rilancio spettacolare con la formazione classica dei film: Thor, Cap, Iron Man e compagni contro i Celestiali.",
+      "copertina": "/comics/avengers-team/9.jpg"
     },
     {
       "posizione": 10,

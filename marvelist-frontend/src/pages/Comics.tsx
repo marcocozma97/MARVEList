@@ -83,7 +83,7 @@ const ComicCardButton = ({ card, read, total, selected, dimmed, onSelect }: {
       <span className="road-card-inner">
         <span className="road-card-bg" aria-hidden="true" />
         {card.image
-          ? <img src={card.image} alt="" className="comic-card-cover" draggable={false} />
+          ? <img src={card.image} alt="" className="comic-card-cover" loading="lazy" draggable={false} />
           : <span className="comic-card-art"><span className="comic-card-halftone" aria-hidden="true" /><EmblemArt emblem={card.emblem} /></span>}
         <span className="road-card-particles" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
         <span className="road-card-shine" aria-hidden="true" />

@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il primo incontro tra Peter Parker e Miles Morales: il punto d'ingresso perfetto al multiverso ragnesco."
+      "perche_leggerlo": "Il primo incontro tra Peter Parker e Miles Morales: il punto d'ingresso perfetto al multiverso ragnesco.",
+      "copertina": "/comics/spider-verse-eventi/1.jpg"
     },
     {
       "posizione": 2,
@@ -49,7 +50,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il grande evento: tutti i ragni del multiverso uniti contro chi li sta cacciando. Aiuta aver letto i due titoli precedenti."
+      "perche_leggerlo": "Il grande evento: tutti i ragni del multiverso uniti contro chi li sta cacciando. Aiuta aver letto i due titoli precedenti.",
+      "copertina": "/comics/spider-verse-eventi/3.jpg"
     },
     {
       "posizione": 4,
@@ -63,7 +65,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il seguito di Spider-Verse, con una nuova minaccia per tutti i ragni."
+      "perche_leggerlo": "Il seguito di Spider-Verse, con una nuova minaccia per tutti i ragni.",
+      "copertina": "/comics/spider-verse-eventi/4.jpg"
     },
     {
       "posizione": 5,

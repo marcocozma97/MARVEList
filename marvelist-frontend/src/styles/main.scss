@@ -7205,3 +7205,22 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   .comic-item-title { font-size: 1.4rem; }
   @media (max-width: 575.98px) { grid-template-columns: 110px 1fr; .comic-item-title { font-size: 1.15rem; } }
 }
+
+.comic-badge {
+  width: 270px;
+  max-width: 100%;
+  min-height: 64px;
+  box-sizing: border-box;
+}
+.comic-badge-text { flex: 1; min-width: 0; }
+.comic-badge-name {
+  font-size: 1.05rem;
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.comic-badge-menu { width: 290px; max-width: calc(100vw - 48px); }
+.comic-badge-option { display: block; width: 100%; .comic-badge { width: 100%; } }

@@ -18,7 +18,8 @@
       ],
       "formato_consigliato": "Cartonato",
       "livello_difficolta": "Intermedio",
-      "perche_serve": "Mostra chi ha deciso di esiliare Hulk e perché: è la causa di tutto."
+      "perche_serve": "Mostra chi ha deciso di esiliare Hulk e perché: è la causa di tutto.",
+      "copertina": "/comics/planet-world-war-hulk/prima-1.jpg"
     },
     {
       "posizione": 2,
@@ -30,7 +31,8 @@
       ],
       "formato_consigliato": "Cartonato",
       "livello_difficolta": "Intermedio",
-      "perche_serve": "Ultima grande storia di Banner prima dell'esilio: aiuta a capire il suo stato d'animo."
+      "perche_serve": "Ultima grande storia di Banner prima dell'esilio: aiuta a capire il suo stato d'animo.",
+      "copertina": "/comics/planet-world-war-hulk/prima-2.jpg"
     }
   ],
   "guida_lettura": [
@@ -47,7 +49,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Hulk schiavo e gladiatore sul pianeta Sakaar: la storia che ha ispirato Thor: Ragnarok."
+      "perche_leggerlo": "Hulk schiavo e gladiatore sul pianeta Sakaar: la storia che ha ispirato Thor: Ragnarok.",
+      "copertina": "/comics/planet-world-war-hulk/1.jpg"
     },
     {
       "posizione": 2,
@@ -61,7 +64,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Hulk torna sulla Terra per punire chi lo ha esiliato."
+      "perche_leggerlo": "Hulk torna sulla Terra per punire chi lo ha esiliato.",
+      "copertina": "/comics/planet-world-war-hulk/2.jpg"
     },
     {
       "posizione": 3,
@@ -76,7 +80,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il seguito ironico di World War Hulk, con Ercole e il giovane genio Amadeus Cho."
+      "perche_leggerlo": "Il seguito ironico di World War Hulk, con Ercole e il giovane genio Amadeus Cho.",
+      "copertina": "/comics/planet-world-war-hulk/3.jpg"
     }
   ]
 }

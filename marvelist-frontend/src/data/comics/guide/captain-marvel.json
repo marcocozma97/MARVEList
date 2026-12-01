@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Carol diventa Captain Marvel e fa i conti con il passato da pilota: il punto di partenza moderno del personaggio."
+      "perche_leggerlo": "Carol diventa Captain Marvel e fa i conti con il passato da pilota: il punto di partenza moderno del personaggio.",
+      "copertina": "/comics/captain-marvel/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Carol parte per lo spazio: avventura cosmica leggera e divertente, leggibile da sola."
+      "perche_leggerlo": "Carol parte per lo spazio: avventura cosmica leggera e divertente, leggibile da sola.",
+      "copertina": "/comics/captain-marvel/2.jpg"
     },
     {
       "posizione": 3,
@@ -48,7 +50,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Le origini di Carol raccontate da zero, tra famiglia e segreti: perfetto per chi ha visto il film."
+      "perche_leggerlo": "Le origini di Carol raccontate da zero, tra famiglia e segreti: perfetto per chi ha visto il film.",
+      "copertina": "/comics/captain-marvel/3.jpg"
     },
     {
       "posizione": 4,
@@ -62,7 +65,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un rilancio ricco di azione e umorismo: Carol torna a New York e si ritrova contro tutti."
+      "perche_leggerlo": "Un rilancio ricco di azione e umorismo: Carol torna a New York e si ritrova contro tutti.",
+      "copertina": "/comics/captain-marvel/4.jpg"
     },
     {
       "posizione": 5,
@@ -76,7 +80,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con una minaccia che mette alla prova i poteri di Carol."
+      "perche_leggerlo": "Prosegue il volume precedente con una minaccia che mette alla prova i poteri di Carol.",
+      "copertina": "/comics/captain-marvel/5.jpg"
     }
   ]
 }

@@ -17,7 +17,8 @@
       ],
       "formato_consigliato": "Cartonato",
       "livello_difficolta": "Principiante",
-      "perche_serve": "Mostra come Thanos ottiene le sei Gemme: senza questo volume il guanto sembra comparire dal nulla."
+      "perche_serve": "Mostra come Thanos ottiene le sei Gemme: senza questo volume il guanto sembra comparire dal nulla.",
+      "copertina": "/comics/guanto-dell-infinito/prima-1.jpg"
     },
     {
       "posizione": 2,
@@ -29,7 +30,8 @@
       ],
       "formato_consigliato": "Cartonato",
       "livello_difficolta": "Principiante",
-      "perche_serve": "Spiega perché Thanos torna in vita e il suo rapporto con la Morte, cuore dell'evento."
+      "perche_serve": "Spiega perché Thanos torna in vita e il suo rapporto con la Morte, cuore dell'evento.",
+      "copertina": "/comics/guanto-dell-infinito/prima-2.jpg"
     }
   ],
   "guida_lettura": [
@@ -46,7 +48,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "L'evento che ha ispirato Infinity War ed Endgame: gli eroi superstiti contro un Thanos onnipotente."
+      "perche_leggerlo": "L'evento che ha ispirato Infinity War ed Endgame: gli eroi superstiti contro un Thanos onnipotente.",
+      "copertina": "/comics/guanto-dell-infinito/1.jpg"
     },
     {
       "posizione": 2,

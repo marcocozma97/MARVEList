@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La formazione dei film presentata da zero: il punto d'ingresso più semplice."
+      "perche_leggerlo": "La formazione dei film presentata da zero: il punto d'ingresso più semplice.",
+      "copertina": "/comics/guardiani-della-galassia/1.jpg"
     },
     {
       "posizione": 2,
@@ -35,7 +36,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La serie che ha creato il gruppo moderno, poi ripreso dal cinema."
+      "perche_leggerlo": "La serie che ha creato il gruppo moderno, poi ripreso dal cinema.",
+      "copertina": "/comics/guardiani-della-galassia/2.jpg"
     },
     {
       "posizione": 3,

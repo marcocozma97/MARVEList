@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La prima apparizione di Sam Wilson al fianco di Steve Rogers: si capisce subito perché diventa il suo partner più fidato."
+      "perche_leggerlo": "La prima apparizione di Sam Wilson al fianco di Steve Rogers: si capisce subito perché diventa il suo partner più fidato.",
+      "copertina": "/comics/capitan-america-sam-wilson/1.jpg"
     },
     {
       "posizione": 2,
@@ -64,7 +65,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Una buddy story divertente con Sam e Bucky: perfetta per chi ha amato la serie TV."
+      "perche_leggerlo": "Una buddy story divertente con Sam e Bucky: perfetta per chi ha amato la serie TV.",
+      "copertina": "/comics/capitan-america-sam-wilson/4.jpg"
     },
     {
       "posizione": 5,
@@ -78,7 +80,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il rapporto tra Steve e Sam messo alla prova da una storia politica e intensa, che mostra perché Sam è all'altezza dello scudo."
+      "perche_leggerlo": "Il rapporto tra Steve e Sam messo alla prova da una storia politica e intensa, che mostra perché Sam è all'altezza dello scudo.",
+      "copertina": "/comics/capitan-america-sam-wilson/5.jpg"
     }
   ]
 }

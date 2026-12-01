@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il debutto di Venom e il suo legame con Eddie Brock: il punto di partenza classico."
+      "perche_leggerlo": "Il debutto di Venom e il suo legame con Eddie Brock: il punto di partenza classico.",
+      "copertina": "/comics/venom/1.jpg"
     },
     {
       "posizione": 2,
@@ -62,7 +63,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Eddie scopre la vera origine dei simbionti: la serie che ha riportato Venom al centro della scena."
+      "perche_leggerlo": "Eddie scopre la vera origine dei simbionti: la serie che ha riportato Venom al centro della scena.",
+      "copertina": "/comics/venom/4.jpg"
     },
     {
       "posizione": 5,
@@ -76,7 +78,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con i segreti della famiglia di Eddie."
+      "perche_leggerlo": "Prosegue il volume precedente con i segreti della famiglia di Eddie.",
+      "copertina": "/comics/venom/5.jpg"
     }
   ]
 }

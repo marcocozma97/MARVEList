@@ -35,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Danny scopre la storia dei suoi predecessori: arti marziali, mistero e grande ritmo."
+      "perche_leggerlo": "Danny scopre la storia dei suoi predecessori: arti marziali, mistero e grande ritmo.",
+      "copertina": "/comics/luke-cage-iron-fist/2.jpg"
     },
     {
       "posizione": 3,
@@ -78,7 +79,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La nascita della coppia: azione, amicizia e lo spirito dei film d'azione anni Settanta."
+      "perche_leggerlo": "La nascita della coppia: azione, amicizia e lo spirito dei film d'azione anni Settanta.",
+      "copertina": "/comics/luke-cage-iron-fist/5.jpg"
     }
   ]
 }
