@@ -1,0 +1,96 @@
+{
+  "progetto": "Guida alla Lettura Fumetti Marvel",
+  "versione_schema": "1.0",
+  "categorie": [
+    {
+      "id_categoria": "avengers",
+      "nome_categoria": "Avengers",
+      "descrizione": "Gli eroi più potenti della Terra, dalle origini corali ai singoli vendicatori.",
+      "sottocategorie": [
+        { "id_card": "avengers-team", "nome": "Avengers (Il Team)", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "capitan-america-steve-rogers", "nome": "Capitan America (Steve Rogers)", "numero_consigli_previsti": 10, "stato": "generato" },
+        { "id_card": "capitan-america-sam-wilson", "nome": "Capitan America (Sam Wilson)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "iron-man", "nome": "Iron Man (Tony Stark)", "numero_consigli_previsti": 10, "stato": "generato" },
+        { "id_card": "thor", "nome": "Thor", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "hulk", "nome": "Hulk", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "she-hulk", "nome": "She-Hulk", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "captain-marvel", "nome": "Captain Marvel (Carol Danvers)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "ms-marvel", "nome": "Ms. Marvel (Kamala Khan)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "moon-knight", "nome": "Moon Knight", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "hawkeye", "nome": "Occhio di Falco (Hawkeye)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "black-panther", "nome": "Black Panther", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "black-widow", "nome": "Black Widow", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "doctor-strange", "nome": "Doctor Strange", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "scarlet-witch", "nome": "Scarlet Witch", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "visione", "nome": "Visione", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    },
+    {
+      "id_categoria": "spider-verse",
+      "nome_categoria": "Spider-Verse",
+      "descrizione": "Peter Parker, Miles Morales, i simbionti e l'intero multiverso ragnesco.",
+      "sottocategorie": [
+        { "id_card": "spider-man-peter-parker", "nome": "Spider-Man (Peter Parker)", "numero_consigli_previsti": 10, "stato": "generato" },
+        { "id_card": "spider-man-miles-morales", "nome": "Spider-Man (Miles Morales)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "spider-verse-eventi", "nome": "Spider-Verse (Gli Eventi Ragneschi)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "venom", "nome": "Venom (Eddie Brock & Simbionti)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "nemici-spider-man", "nome": "I Nemici di Spider-Man", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    },
+    {
+      "id_categoria": "mutanti",
+      "nome_categoria": "Mutanti",
+      "descrizione": "Gli X-Men, il sogno di Xavier e i mutanti più iconici.",
+      "sottocategorie": [
+        { "id_card": "x-men-team", "nome": "X-Men (Il Team)", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "wolverine", "nome": "Wolverine", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "deadpool", "nome": "Deadpool", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    },
+    {
+      "id_categoria": "eroi-urbani",
+      "nome_categoria": "Eroi Urbani",
+      "descrizione": "I difensori delle strade di New York: indagini, legge e azione street-level.",
+      "sottocategorie": [
+        { "id_card": "daredevil", "nome": "Daredevil", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "punisher", "nome": "The Punisher (Frank Castle)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "jessica-jones", "nome": "Jessica Jones", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "luke-cage-iron-fist", "nome": "Luke Cage & Iron Fist (Eroi in Vendita)", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    },
+    {
+      "id_categoria": "cosmo-fantascienza",
+      "nome_categoria": "Cosmo & Fantascienza",
+      "descrizione": "Esplorazione spaziale, meraviglia scientifica e avventure galattiche.",
+      "sottocategorie": [
+        { "id_card": "fantastici-quattro", "nome": "Fantastici Quattro", "numero_consigli_previsti": 10, "stato": "da_popolare" },
+        { "id_card": "guardiani-della-galassia", "nome": "Guardiani della Galassia", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    },
+    {
+      "id_categoria": "grandi-villain",
+      "nome_categoria": "I Grandi Villain",
+      "descrizione": "Le storie fondamentali viste dalla prospettiva dei più grandi antagonisti Marvel.",
+      "sottocategorie": [
+        { "id_card": "doctor-doom", "nome": "Doctor Doom (Dottor Destino)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "thanos", "nome": "Thanos", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "loki", "nome": "Loki", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "magneto", "nome": "Magneto", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    },
+    {
+      "id_categoria": "grandi-eventi",
+      "nome_categoria": "Grandi Eventi",
+      "descrizione": "I grandi crossover Marvel con la lista essenziale di cosa leggere prima.",
+      "sottocategorie": [
+        { "id_card": "guanto-dell-infinito", "nome": "Il Guanto dell'Infinito (Infinity Gauntlet)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "civil-war", "nome": "Civil War", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "secret-wars-2015", "nome": "Secret Wars (2015)", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "house-of-m", "nome": "House of M", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "secret-invasion", "nome": "Secret Invasion", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "planet-world-war-hulk", "nome": "Planet Hulk & World War Hulk", "numero_consigli_previsti": 5, "stato": "da_popolare" },
+        { "id_card": "annihilation", "nome": "Annihilation", "numero_consigli_previsti": 5, "stato": "da_popolare" }
+      ]
+    }
+  ]
+}

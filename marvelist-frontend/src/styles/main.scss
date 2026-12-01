@@ -7012,3 +7012,196 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   .road-card-meta { font-size: 0.72rem; }
   .road-card-pointer { bottom: -26px; }
 }
+
+.comic-category { margin-top: 10px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.comic-category-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(var(--accent-rgb), 0.55);
+}
+.comic-category-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  span {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--accent), var(--accent-2));
+    font-size: 1rem;
+    color: #fff;
+    box-shadow: 0 0 14px rgba(var(--accent-rgb), 0.5);
+  }
+}
+.comic-category-desc { flex: 1 1 260px; margin: 0; color: var(--text-muted); font-size: 0.88rem; }
+.comic-category-count { font-size: 0.78rem; color: var(--text-muted); }
+
+.comic-card-title { font-size: clamp(1rem, 2.2vw, 1.2rem) !important; line-height: 1.1; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.comic-card.is-soon { cursor: default; }
+.comic-card.is-soon .comic-card-art { filter: saturate(0.8) brightness(0.85); }
+.comic-card-soon {
+  position: absolute;
+  top: 16px;
+  right: -38px;
+  z-index: 2;
+  padding: 4px 42px;
+  transform: rotate(35deg);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.comic-card-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: grid;
+  place-items: center;
+  padding-bottom: 32%;
+  background:
+    radial-gradient(circle at 50% 36%, rgba(var(--accent-rgb), 0.5), transparent 58%),
+    linear-gradient(165deg, var(--accent-2) 0%, #050505 78%);
+  overflow: hidden;
+}
+.comic-card-halftone {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(rgba(255, 255, 255, 0.16) 1.2px, transparent 1.7px) 0 0 / 9px 9px,
+    repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.05) 0 2px, transparent 2px 16px);
+  -webkit-mask-image: linear-gradient(180deg, #000 10%, transparent 75%);
+  mask-image: linear-gradient(180deg, #000 10%, transparent 75%);
+}
+
+.comic-emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 58%;
+  aspect-ratio: 1;
+  container-type: inline-size;
+  transform: translate(calc(var(--px) * 12px), calc(var(--py) * 8px));
+  transition: transform 0.35s var(--ease-out);
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 16px rgba(var(--accent-rgb), 0.45));
+  animation: road-float 4.5s ease-in-out infinite;
+  @media (prefers-reduced-motion: reduce) { animation: none; }
+  > i, > b, > em { position: absolute; display: block; font-style: normal; }
+}
+.comic-card:hover .comic-emblem { transform: translate(calc(var(--px) * 16px), calc(var(--py) * 10px)) scale(1.06); }
+.comic-emblem-text {
+  position: relative;
+  z-index: 1;
+  font-family: 'Anton', sans-serif;
+  font-size: 46cqi;
+  line-height: 1;
+  color: #fff;
+  letter-spacing: 0.02em;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+.comic-emblem.is-long .comic-emblem-text { font-size: 34cqi; }
+.comic-emblem.is-xlong .comic-emblem-text { font-size: 25cqi; }
+
+.comic-emblem-letter {
+  background: rgba(255, 255, 255, 0.9);
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 5px;
+    border-radius: inherit;
+    clip-path: inherit;
+    background: linear-gradient(145deg, var(--accent), var(--accent-2));
+  }
+  &.is-circle { border-radius: 50%; }
+  &.is-hex { clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0 50%); }
+  &.is-diamond { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); .comic-emblem-text { font-size: 36cqi; } }
+}
+
+.comic-emblem-shield {
+  border-radius: 50%;
+  background: radial-gradient(circle closest-side, var(--accent) 0 40%, var(--accent-2) 40% 56%, #f4f4f4 56% 72%, var(--accent-2) 72% 98%, transparent 99%);
+  .comic-emblem-text { font-family: inherit; font-size: 34cqi; }
+}
+
+.comic-emblem-reactor {
+  border-radius: 50%;
+  background: radial-gradient(circle closest-side, #fff 0 16%, #c7f7ff 16% 30%, #39d0f0 30% 36%, #161616 36% 72%, var(--accent) 72% 84%, var(--accent-2) 84% 98%, transparent 99%);
+  box-shadow: 0 0 34px rgba(120, 230, 255, 0.55);
+  > i {
+    inset: 22%;
+    clip-path: polygon(50% 92%, 6% 14%, 94% 14%);
+    background: rgba(170, 240, 255, 0.55);
+  }
+}
+
+.comic-emblem-web {
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(circle closest-side, transparent 0 13%, rgba(255, 255, 255, 0.8) 13% 14.6%),
+    repeating-conic-gradient(rgba(255, 255, 255, 0.8) 0 1.6deg, transparent 1.6deg 30deg),
+    radial-gradient(circle closest-side, var(--accent) 0 70%, var(--accent-2) 98%, transparent 99%);
+  -webkit-mask-image: radial-gradient(circle closest-side, #000 98%, transparent 99%);
+  mask-image: radial-gradient(circle closest-side, #000 98%, transparent 99%);
+}
+
+.comic-emblem-x {
+  border-radius: 50%;
+  background: var(--accent-2);
+  border: 6px solid var(--accent);
+  > i, > b { left: 4%; right: 4%; top: 41%; height: 18%; background: var(--accent); border-radius: 3px; }
+  > i { transform: rotate(45deg); }
+  > b { transform: rotate(-45deg); }
+}
+
+.comic-emblem-hammer {
+  > i { top: 8%; left: 16%; width: 68%; height: 34%; border-radius: 8px; background: linear-gradient(180deg, #f2f4f7, var(--accent) 55%, #6c7a88); box-shadow: inset 0 -6px 0 rgba(0, 0, 0, 0.2); }
+  > b { top: 42%; left: 44%; width: 12%; height: 52%; border-radius: 3px; background: repeating-linear-gradient(45deg, #6d4c41 0 5px, #3e2723 5px 10px); }
+}
+
+.comic-emblem-hourglass {
+  border-radius: 50%;
+  background: #0c0c0c;
+  border: 3px solid rgba(var(--accent-rgb), 0.7);
+  > i, > b { left: 28%; width: 44%; height: 32%; background: var(--accent); }
+  > i { top: 18%; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+  > b { top: 50%; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+}
+
+.comic-emblem-claws {
+  > i, > b, > em { top: 6%; width: 11%; height: 86%; border-radius: 50% 50% 4px 4px / 18% 18% 4px 4px; background: linear-gradient(180deg, #ffffff, #c9d1d9 45%, var(--accent)); transform: rotate(14deg); box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.6); }
+  > i { left: 22%; }
+  > b { left: 44%; top: 2%; }
+  > em { left: 66%; }
+}
+
+.comic-emblem-mask {
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--accent);
+  border: 4px solid #0c0c0c;
+  > i { top: 0; bottom: 0; left: 36%; width: 28%; background: #0c0c0c; }
+  > b, > b::after { width: 20%; height: 15%; background: #fff; border-radius: 50% 50% 30% 30%; border: 3px solid #0c0c0c; }
+  > b { top: 40%; left: 20%; transform: rotate(12deg); }
+  > b::after { content: ''; position: absolute; top: -3px; left: calc(300% + 3px); transform: rotate(-24deg); }
+}
+
+.comic-phase-hint { margin: -6px 0 14px; color: var(--text-muted); font-size: 0.86rem; }
+.comic-item-kicker { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+.comic-item.is-featured {
+  grid-template-columns: 190px 1fr;
+  border-color: rgba(var(--accent-rgb), 0.7);
+  background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.16), var(--card-bg) 60%);
+  .comic-item-title { font-size: 1.4rem; }
+  @media (max-width: 575.98px) { grid-template-columns: 110px 1fr; .comic-item-title { font-size: 1.15rem; } }
+}
