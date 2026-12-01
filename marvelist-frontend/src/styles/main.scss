@@ -6940,7 +6940,17 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   background: var(--darker-bg);
   img { width: 100%; height: 100%; object-fit: cover; display: block; }
 }
-.comic-item-cover-empty { display: grid; place-items: center; height: 100%; font-size: 2rem; }
+.comic-item-cover-empty {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(var(--accent-rgb), 0.45), transparent 62%),
+    linear-gradient(165deg, var(--accent-2) 0%, #050505 80%);
+  .comic-emblem { width: 62%; animation: none; transform: none; }
+}
 .comic-item-number {
   position: absolute;
   left: 6px;

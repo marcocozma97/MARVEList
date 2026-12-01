@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Luke e Danny tornano insieme: un'avventura divertente sull'amicizia, leggibile da sola."
+      "perche_leggerlo": "Luke e Danny tornano insieme: un'avventura divertente sull'amicizia, leggibile da sola.",
+      "copertina": "/comics/luke-cage-iron-fist/1.jpg"
     },
     {
       "posizione": 2,
@@ -51,7 +52,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con un torneo tra campioni mistici."
+      "perche_leggerlo": "Prosegue il volume precedente con un torneo tra campioni mistici.",
+      "copertina": "/comics/luke-cage-iron-fist/3.jpg"
     },
     {
       "posizione": 4,
@@ -65,7 +67,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un uomo innocente in prigione diventa indistruttibile: l'origine classica di Luke Cage."
+      "perche_leggerlo": "Un uomo innocente in prigione diventa indistruttibile: l'origine classica di Luke Cage.",
+      "copertina": "/comics/luke-cage-iron-fist/4.jpg"
     },
     {
       "posizione": 5,

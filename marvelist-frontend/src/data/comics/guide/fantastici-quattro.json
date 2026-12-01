@@ -49,7 +49,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Avventure piene di meraviglia e di famiglia: il punto d'ingresso moderno ideale."
+      "perche_leggerlo": "Avventure piene di meraviglia e di famiglia: il punto d'ingresso moderno ideale.",
+      "copertina": "/comics/fantastici-quattro/3.jpg"
     },
     {
       "posizione": 4,
@@ -63,7 +64,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con il Dottor Destino al suo peggio."
+      "perche_leggerlo": "Prosegue il volume precedente con il Dottor Destino al suo peggio.",
+      "copertina": "/comics/fantastici-quattro/4.jpg"
     },
     {
       "posizione": 5,
@@ -105,7 +107,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Una delle storie più emozionanti della famiglia: ha senso dopo il volume precedente dello stesso ciclo."
+      "perche_leggerlo": "Una delle storie più emozionanti della famiglia: ha senso dopo il volume precedente dello stesso ciclo.",
+      "copertina": "/comics/fantastici-quattro/7.jpg"
     },
     {
       "posizione": 8,
@@ -148,7 +151,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Storie brevi, ingegnose e divertenti con la Cosa e Johnny on the road: ideale per iniziare."
+      "perche_leggerlo": "Storie brevi, ingegnose e divertenti con la Cosa e Johnny on the road: ideale per iniziare.",
+      "copertina": "/comics/fantastici-quattro/10.jpg"
     }
   ]
 }

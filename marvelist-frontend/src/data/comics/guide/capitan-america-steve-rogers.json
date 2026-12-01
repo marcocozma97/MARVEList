@@ -141,7 +141,8 @@
       "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La storia dimenticata dei soldati afroamericani usati come cavie per il siero del supersoldato: forte, autoconclusiva e fondamentale."
+      "perche_leggerlo": "La storia dimenticata dei soldati afroamericani usati come cavie per il siero del supersoldato: forte, autoconclusiva e fondamentale.",
+      "copertina": "/comics/capitan-america-steve-rogers/9.jpg"
     },
     {
       "posizione": 10,
@@ -155,7 +156,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un racconto autoconclusivo su cosa rende Cap un simbolo: il suo esempio ispira un giovane soldato in guerra."
+      "perche_leggerlo": "Un racconto autoconclusivo su cosa rende Cap un simbolo: il suo esempio ispira un giovane soldato in guerra.",
+      "copertina": "/comics/capitan-america-steve-rogers/10.jpg"
     }
   ]
 }

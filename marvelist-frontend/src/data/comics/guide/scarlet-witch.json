@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Wanda indaga sulla magia malata del mondo, una città alla volta: storie quasi autoconclusive e d'atmosfera."
+      "perche_leggerlo": "Wanda indaga sulla magia malata del mondo, una città alla volta: storie quasi autoconclusive e d'atmosfera.",
+      "copertina": "/comics/scarlet-witch/1.jpg"
     },
     {
       "posizione": 2,
@@ -34,7 +35,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Wanda apre una bottega magica per chi ha bisogno di aiuto: un nuovo inizio luminoso e accessibile."
+      "perche_leggerlo": "Wanda apre una bottega magica per chi ha bisogno di aiuto: un nuovo inizio luminoso e accessibile.",
+      "copertina": "/comics/scarlet-witch/2.jpg"
     },
     {
       "posizione": 3,
@@ -48,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente, allargando il mondo magico di Wanda."
+      "perche_leggerlo": "Prosegue il volume precedente, allargando il mondo magico di Wanda.",
+      "copertina": "/comics/scarlet-witch/3.jpg"
     },
     {
       "posizione": 4,
@@ -62,7 +65,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La vita di coppia di Wanda e Visione in una tranquilla cittadina: la radice di WandaVision."
+      "perche_leggerlo": "La vita di coppia di Wanda e Visione in una tranquilla cittadina: la radice di WandaVision.",
+      "copertina": "/comics/scarlet-witch/4.jpg"
     },
     {
       "posizione": 5,

@@ -50,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Jennifer apre il suo studio: casi legali, ironia e un mistero che attraversa tutta la serie."
+      "perche_leggerlo": "Jennifer apre il suo studio: casi legali, ironia e un mistero che attraversa tutta la serie.",
+      "copertina": "/comics/she-hulk/3.jpg"
     },
     {
       "posizione": 4,
@@ -78,7 +79,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo inizio leggero e moderno su lavoro, amicizie e vita da supereroina."
+      "perche_leggerlo": "Un nuovo inizio leggero e moderno su lavoro, amicizie e vita da supereroina.",
+      "copertina": "/comics/she-hulk/5.jpg"
     }
   ]
 }

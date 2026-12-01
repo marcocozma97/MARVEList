@@ -155,7 +155,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente."
+      "perche_leggerlo": "Prosegue il volume precedente.",
+      "copertina": "/comics/daredevil/10.jpg"
     }
   ]
 }

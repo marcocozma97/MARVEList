@@ -35,7 +35,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "La conclusione della storia precedente: uno dei finali più potenti del personaggio."
+      "perche_leggerlo": "La conclusione della storia precedente: uno dei finali più potenti del personaggio.",
+      "copertina": "/comics/thor/2.jpg"
     },
     {
       "posizione": 3,
@@ -92,7 +93,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Thor ricostruisce Asgard nel cuore dell'Oklahoma: un rilancio elegante che riparte da zero."
+      "perche_leggerlo": "Thor ricostruisce Asgard nel cuore dell'Oklahoma: un rilancio elegante che riparte da zero.",
+      "copertina": "/comics/thor/6.jpg"
     },
     {
       "posizione": 7,
@@ -106,7 +108,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un'orda di vichinghi non morti invade New York: storia autoconclusiva, violenta e ironica."
+      "perche_leggerlo": "Un'orda di vichinghi non morti invade New York: storia autoconclusiva, violenta e ironica.",
+      "copertina": "/comics/thor/7.jpg"
     },
     {
       "posizione": 8,
@@ -150,7 +153,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo inizio mitologico e moderno che riparte dalle radici del personaggio: si legge da solo."
+      "perche_leggerlo": "Un nuovo inizio mitologico e moderno che riparte dalle radici del personaggio: si legge da solo.",
+      "copertina": "/comics/thor/10.jpg"
     }
   ]
 }

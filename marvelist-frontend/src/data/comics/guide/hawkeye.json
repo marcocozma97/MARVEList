@@ -65,7 +65,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Kate apre la sua agenzia investigativa a Los Angeles: ironico, moderno e leggibile da solo."
+      "perche_leggerlo": "Kate apre la sua agenzia investigativa a Los Angeles: ironico, moderno e leggibile da solo.",
+      "copertina": "/comics/hawkeye/4.jpg"
     },
     {
       "posizione": 5,
@@ -79,7 +80,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Clint contro il crimine di strada con un nuovo costume: veloce e divertente."
+      "perche_leggerlo": "Clint contro il crimine di strada con un nuovo costume: veloce e divertente.",
+      "copertina": "/comics/hawkeye/5.jpg"
     }
   ]
 }

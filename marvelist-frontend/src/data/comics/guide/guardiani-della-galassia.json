@@ -50,7 +50,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Rocket accusato di un crimine che non ha commesso: divertente e leggibile da chiunque."
+      "perche_leggerlo": "Rocket accusato di un crimine che non ha commesso: divertente e leggibile da chiunque.",
+      "copertina": "/comics/guardiani-della-galassia/3.jpg"
     },
     {
       "posizione": 4,
@@ -64,7 +65,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo gruppo si forma dopo una grande perdita cosmica: spettacolare e ricco di colpi di scena."
+      "perche_leggerlo": "Un nuovo gruppo si forma dopo una grande perdita cosmica: spettacolare e ricco di colpi di scena.",
+      "copertina": "/comics/guardiani-della-galassia/4.jpg"
     },
     {
       "posizione": 5,
@@ -78,7 +80,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "I Guardiani come protettori ufficiali della galassia: un rilancio moderno e corale."
+      "perche_leggerlo": "I Guardiani come protettori ufficiali della galassia: un rilancio moderno e corale.",
+      "copertina": "/comics/guardiani-della-galassia/5.jpg"
     }
   ]
 }

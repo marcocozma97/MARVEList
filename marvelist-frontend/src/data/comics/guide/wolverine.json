@@ -49,7 +49,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "L'infanzia di Logan nell'Ottocento: la sua vera origine raccontata da zero."
+      "perche_leggerlo": "L'infanzia di Logan nell'Ottocento: la sua vera origine raccontata da zero.",
+      "copertina": "/comics/wolverine/3.jpg"
     },
     {
       "posizione": 4,
@@ -63,7 +64,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Logan trasformato in un'arma contro i suoi amici: azione pura, leggibile da sola."
+      "perche_leggerlo": "Logan trasformato in un'arma contro i suoi amici: azione pura, leggibile da sola.",
+      "copertina": "/comics/wolverine/4.jpg"
     },
     {
       "posizione": 5,
@@ -77,7 +79,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Logan nell'isola criminale di Madripoor: avventura e noir nel suo stile migliore."
+      "perche_leggerlo": "Logan nell'isola criminale di Madripoor: avventura e noir nel suo stile migliore.",
+      "copertina": "/comics/wolverine/5.jpg"
     },
     {
       "posizione": 6,
@@ -91,7 +94,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Logan diventa il mentore di Kitty in Giappone: un rapporto padre-figlia memorabile."
+      "perche_leggerlo": "Logan diventa il mentore di Kitty in Giappone: un rapporto padre-figlia memorabile.",
+      "copertina": "/comics/wolverine/6.jpg"
     },
     {
       "posizione": 7,
@@ -105,7 +109,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Logan preside una scuola per giovani mutanti: divertente, folle e piena di cuore."
+      "perche_leggerlo": "Logan preside una scuola per giovani mutanti: divertente, folle e piena di cuore.",
+      "copertina": "/comics/wolverine/7.jpg"
     },
     {
       "posizione": 8,
@@ -149,7 +154,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Logan agente segreto dei mutanti: un rilancio moderno e pieno d'azione."
+      "perche_leggerlo": "Logan agente segreto dei mutanti: un rilancio moderno e pieno d'azione.",
+      "copertina": "/comics/wolverine/10.jpg"
     }
   ]
 }

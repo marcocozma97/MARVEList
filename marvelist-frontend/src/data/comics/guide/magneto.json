@@ -50,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Magneto da solo, a caccia di chi minaccia i mutanti: un noir cupo e leggibile da solo."
+      "perche_leggerlo": "Magneto da solo, a caccia di chi minaccia i mutanti: un noir cupo e leggibile da solo.",
+      "copertina": "/comics/magneto/3.jpg"
     },
     {
       "posizione": 4,
@@ -78,7 +79,8 @@
       "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Una storia recente e mistica sul ritorno di Magneto: da leggere conoscendo già il personaggio."
+      "perche_leggerlo": "Una storia recente e mistica sul ritorno di Magneto: da leggere conoscendo già il personaggio.",
+      "copertina": "/comics/magneto/5.jpg"
     }
   ]
 }

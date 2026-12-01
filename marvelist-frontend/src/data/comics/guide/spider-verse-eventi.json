@@ -36,7 +36,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Storie brevi che presentano gli Spider di altri mondi, compresa Spider-Gwen: si leggono una per una."
+      "perche_leggerlo": "Storie brevi che presentano gli Spider di altri mondi, compresa Spider-Gwen: si leggono una per una.",
+      "copertina": "/comics/spider-verse-eventi/2.jpg"
     },
     {
       "posizione": 3,
@@ -80,7 +81,8 @@
       "livello_difficolta": "Intermedio-Avanzato",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "La conclusione della saga ragnesca nata con Spider-Verse."
+      "perche_leggerlo": "La conclusione della saga ragnesca nata con Spider-Verse.",
+      "copertina": "/comics/spider-verse-eventi/5.jpg"
     }
   ]
 }

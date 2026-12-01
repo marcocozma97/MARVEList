@@ -35,7 +35,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Destino scende all'inferno per salvare l'anima della madre: il suo lato più umano."
+      "perche_leggerlo": "Destino scende all'inferno per salvare l'anima della madre: il suo lato più umano.",
+      "copertina": "/comics/doctor-doom/2.jpg"
     },
     {
       "posizione": 3,
@@ -49,7 +50,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Destino sceglie la magia e diventa più pericoloso che mai: il suo volto più spietato."
+      "perche_leggerlo": "Destino sceglie la magia e diventa più pericoloso che mai: il suo volto più spietato.",
+      "copertina": "/comics/doctor-doom/3.jpg"
     },
     {
       "posizione": 4,

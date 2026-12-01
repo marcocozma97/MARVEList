@@ -114,8 +114,9 @@ const ComicBadge = ({ name, glyph, badge, fraction, read, total }: {
   </span>
 );
 
-const ComicItem = ({ entry, progress, prerequisite, featured, onChange }: {
+const ComicItem = ({ entry, emblem, progress, prerequisite, featured, onChange }: {
   entry: ComicEntry;
+  emblem: ComicEmblem;
   progress: ComicProgressEntry | undefined;
   prerequisite?: boolean;
   featured?: boolean;
@@ -139,7 +140,7 @@ const ComicItem = ({ entry, progress, prerequisite, featured, onChange }: {
       <div className="comic-item-cover">
         {entry.copertina
           ? <img src={entry.copertina} alt={`Copertina di ${entry.titolo_originale ?? entry.titolo_italiano}`} loading="lazy" />
-          : <span className="comic-item-cover-empty" aria-hidden="true">📖</span>}
+          : <span className="comic-item-cover-empty" aria-hidden="true"><span className="comic-card-halftone" /><EmblemArt emblem={emblem} /></span>}
         <span className="comic-item-number" aria-hidden="true">{featured ? '★' : entry.posizione}</span>
         {read && <span className="comic-item-done">✔ Letto</span>}
       </div>
@@ -200,7 +201,7 @@ const GuideList = ({ card, progress, onChange }: { card: ComicCard; progress: Pr
   const main = items.filter(t => !t.prerequisite);
   const isEvent = card.category === 'grandi-eventi' || before.length > 0;
   const render = (t: TrackedComic, featured = false) => (
-    <ComicItem key={t.key} entry={t.entry} progress={progress[t.key]} prerequisite={t.prerequisite} featured={featured} onChange={change => onChange(t.key, change)} />
+    <ComicItem key={t.key} entry={t.entry} emblem={card.emblem} progress={progress[t.key]} prerequisite={t.prerequisite} featured={featured} onChange={change => onChange(t.key, change)} />
   );
 
   const phases = main.some(t => t.entry.fase)

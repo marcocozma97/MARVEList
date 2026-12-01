@@ -20,7 +20,8 @@
       "livello_difficolta": "Principiante assoluto",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Gli X-Men raccontati da zero con un ritmo moderno: perfetto per chi conosce solo i film."
+      "perche_leggerlo": "Gli X-Men raccontati da zero con un ritmo moderno: perfetto per chi conosce solo i film.",
+      "copertina": "/comics/x-men-team/1.jpg"
     },
     {
       "posizione": 2,
@@ -49,7 +50,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente: la Stanza del Pericolo si ribella."
+      "perche_leggerlo": "Prosegue il volume precedente: la Stanza del Pericolo si ribella.",
+      "copertina": "/comics/x-men-team/3.jpg"
     },
     {
       "posizione": 4,
@@ -108,7 +110,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Xavier e Magneto contro un predicatore che odia i mutanti: il cuore politico degli X-Men in una sola storia."
+      "perche_leggerlo": "Xavier e Magneto contro un predicatore che odia i mutanti: il cuore politico degli X-Men in una sola storia.",
+      "copertina": "/comics/x-men-team/7.jpg"
     },
     {
       "posizione": 8,
@@ -153,7 +156,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Ciclope guida una nuova squadra in Alaska: il punto di partenza più recente per i nuovi lettori."
+      "perche_leggerlo": "Ciclope guida una nuova squadra in Alaska: il punto di partenza più recente per i nuovi lettori.",
+      "copertina": "/comics/x-men-team/10.jpg"
     }
   ]
 }

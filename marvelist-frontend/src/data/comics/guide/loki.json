@@ -35,7 +35,8 @@
       "livello_difficolta": "Principiante",
       "conoscenze_pregresse_richieste": false,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Loki lavora come agente segreto per Asgard per cancellare il suo passato: ironico e moderno."
+      "perche_leggerlo": "Loki lavora come agente segreto per Asgard per cancellare il suo passato: ironico e moderno.",
+      "copertina": "/comics/loki/2.jpg"
     },
     {
       "posizione": 3,
@@ -78,7 +79,8 @@
       "livello_difficolta": "Intermedio",
       "conoscenze_pregresse_richieste": true,
       "dipende_da_precedente": false,
-      "perche_leggerlo": "Il piccolo Loki reincarnato cerca di essere diverso: una delle sue storie più amate, collegata a un evento Marvel."
+      "perche_leggerlo": "Il piccolo Loki reincarnato cerca di essere diverso: una delle sue storie più amate, collegata a un evento Marvel.",
+      "copertina": "/comics/loki/5.jpg"
     }
   ]
 }
