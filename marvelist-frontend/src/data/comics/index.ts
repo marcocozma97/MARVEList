@@ -12,6 +12,13 @@ export interface ComicEntry {
   dipende_da_precedente?: boolean;
   perche_leggerlo?: string;
   perche_serve?: string;
+  autore?: string;
+  disegnatore?: string;
+  anno?: number;
+  numeri_originali?: string;
+  tipologia?: string;
+  cosa_imparerai?: string;
+  prerequisiti?: string;
   copertina?: string;
 }
 
@@ -52,13 +59,24 @@ export interface ComicCategory {
   cards: ComicCard[];
 }
 
-const guideFiles = import.meta.glob<ComicGuide>('./guide/*.json', { eager: true, import: 'default' });
+interface GuideFile extends Partial<ComicGuide> {
+  soggetto?: string;
+  fumetti?: ComicEntry[];
+}
+
+const guideFiles = import.meta.glob<GuideFile>('./guide/*.json', { eager: true, import: 'default' });
+
+const toGuide = (file: GuideFile): ComicGuide => ({
+  ...file,
+  personaggio: file.personaggio ?? file.soggetto ?? '',
+  guida_lettura: file.guida_lettura ?? file.fumetti ?? [],
+});
 const imageFiles = import.meta.glob<string>('../../assets/comics/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default' });
 
 const byFileName = <T>(files: Record<string, T>) =>
   Object.fromEntries(Object.entries(files).map(([path, value]) => [path.split('/').pop()!.replace(/\.[^.]+$/, ''), value]));
 
-const GUIDES = byFileName(guideFiles);
+const GUIDES = Object.fromEntries(Object.entries(byFileName(guideFiles)).map(([id, file]) => [id, toGuide(file)]));
 const IMAGES = byFileName(imageFiles);
 
 const CATEGORY_STYLE: Record<string, { glyph: string; colors: [string, string] }> = {

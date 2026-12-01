@@ -1,166 +1,74 @@
 {
-  "id_card": "iron-man",
-  "categoria": "Avengers",
-  "sottocategoria": "Iron Man (Tony Stark)",
-  "personaggio": "Iron Man",
-  "nome_reale": "Tony Stark",
-  "numero_consigli": 10,
-  "descrizione_breve_card": "Il genio miliardario che trasforma un'armatura nata per sopravvivere in una missione.",
-  "cosa_leggere_prima": [],
-  "guida_lettura": [
+  "soggetto": "Iron Man (Tony Stark)",
+  "fumetti": [
     {
       "posizione": 1,
       "titolo_italiano": "Iron Man: Extremis",
       "titolo_originale": "Iron Man: Extremis",
-      "autori": [
-        "Warren Ellis",
-        "Adi Granov"
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il punto d'ingresso moderno per eccellenza, che ha ispirato direttamente il primo film del MCU: spiega chi è Tony Stark e cosa rappresenta l'armatura.",
+      "autore": "Warren Ellis",
+      "disegnatore": "Adi Granov",
+      "anno": 2005,
+      "numeri_originali": "Iron Man (Vol. 4) #1–6",
+      "tipologia": "Origini / Entry Point",
+      "perche_leggerlo": "È il punto di partenza moderno più celebre e accessibile su Tony Stark, nonché l'opera che ha ispirato esteticamente e tematicamente il primo film cinematografico. Warren Ellis rinnova le origini dell'armatura in chiave tecnologica contemporanea mentre Tony affronta un terrorista potenziato dal virus nanotech Extremis, costringendolo a ripensare il proprio ruolo di armaiolo e futurista.",
+      "cosa_imparerai": "Scoprirai le origini aggiornate di Iron Man, la psicologia di Tony Stark come genio visionario e tormentato, il funzionamento dell'armatura e la sua evoluzione tecnologica.",
+      "prerequisiti": "Nessuno. Può essere letto come primissimo fumetto in assoluto su Iron Man.",
       "copertina": "/comics/iron-man/1.jpg"
     },
     {
       "posizione": 2,
-      "titolo_italiano": "Iron Man: Le Origini",
-      "titolo_originale": "Tales of Suspense #39",
-      "autori": [
-        "Stan Lee",
-        "Larry Lieber",
-        "Don Heck",
-        "Jack Kirby"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il DNA del personaggio: il magnate delle armi ferito e prigioniero che costruisce un'armatura per sopravvivere e cambiare vita.",
-      "copertina": "/comics/iron-man/2.jpg"
-    },
-    {
-      "posizione": 3,
-      "titolo_italiano": "Invincible Iron Man di Matt Fraction – Vol. 1: I Cinque Incubi",
-      "titolo_originale": "The Invincible Iron Man: The Five Nightmares",
-      "autori": [
-        "Matt Fraction",
-        "Salvador Larroca"
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Ritmo elegante e contemporaneo: la tecnologia di Tony finisce nelle mani sbagliate e lui deve rimediare.",
+      "titolo_italiano": "Iron Man: I cinque incubi",
+      "titolo_originale": "Invincible Iron Man: The Five Nightmares",
+      "autore": "Matt Fraction",
+      "disegnatore": "Salvador Larroca",
+      "anno": 2008,
+      "numeri_originali": "Invincible Iron Man (Vol. 1) #1–7",
+      "tipologia": "Entry Point / Approfondimento",
+      "perche_leggerlo": "È l'inizio della premiata run di Matt Fraction e Salvador Larroca, progettata appositamente per accogliere i nuovi lettori dopo l'uscita del primo film. Tony Stark deve fermare Ezekiel Stane, figlio del suo storico rivale Obadiah Stane, che ha trasformato la tecnologia Stark in armi biologiche su misura per attentatori suicidi.",
+      "cosa_imparerai": "Conoscerai i comprimari fondamentali come Pepper Potts e James 'Rhodey' Rhodes (War Machine), la gestione delle Stark Industries e il peso delle conseguenze morali delle invenzioni di Tony.",
+      "prerequisiti": "Nessuno. Si collega naturalmente dopo Extremis ma funziona in totale autonomia.",
       "copertina": "/comics/iron-man/3.jpg"
     },
     {
+      "posizione": 3,
+      "titolo_italiano": "Iron Man: Il demone nella bottiglia",
+      "titolo_originale": "Iron Man: Demon in a Bottle",
+      "autore": "David Michelinie, Bob Layton",
+      "disegnatore": "John Romita Jr., Bob Layton, Carmine Infantino",
+      "anno": 1979,
+      "numeri_originali": "The Invincible Iron Man (Vol. 1) #120–128",
+      "tipologia": "Approfondimento (Classico fondamentale)",
+      "perche_leggerlo": "È la storia più importante della storia editoriale di Iron Man. Mentre Justin Hammer sabota le sue armature mettendolo nei guai con le autorità e con gli Avengers, Tony Stark sprofonda nella dipendenza dall'alcol, dovendo affrontare il nemico più pericoloso di tutti: se stesso.",
+      "cosa_imparerai": "Comprenderai la vulnerabilità umana sotto l'armatura, la lotta di Tony contro l'alcolismo, la lealtà di Rhodey e Bethany Cabe e le radici della sua complessità psicologica.",
+      "prerequisiti": "Nessuno. Nonostante risalga al 1979, è scritta con grande chiarezza ed è perfettamente comprensibile da sola.",
+      "copertina": "/comics/iron-man/v2-3.jpg"
+    },
+    {
       "posizione": 4,
-      "titolo_italiano": "Invincible Iron Man di Matt Fraction – Vol. 2: L'Uomo più Ricercato",
-      "titolo_originale": "The Invincible Iron Man: World's Most Wanted",
-      "autori": [
-        "Matt Fraction",
-        "Salvador Larroca"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente: Tony in fuga, con Pepper Potts e James Rhodes in primo piano. Scorrevole e moderno.",
-      "copertina": "/comics/iron-man/4.jpg"
+      "titolo_italiano": "Iron Man: La guerra delle armature",
+      "titolo_originale": "Iron Man: Armor Wars",
+      "autore": "David Michelinie, Bob Layton",
+      "disegnatore": "Mark Bright, Barry Windsor-Smith",
+      "anno": 1987,
+      "numeri_originali": "The Invincible Iron Man (Vol. 1) #225–232",
+      "tipologia": "Approfondimento (Classico fondamentale)",
+      "perche_leggerlo": "Quando Tony scopre che i progetti segreti della sua armatura sono stati rubati e venduti a criminali e agenzie governative, intraprende una crociata spietata per neutralizzare ogni singola tecnologia basata sui suoi brevetti, anche a costo di scontrarsi con gli Avengers e con il governo americano.",
+      "cosa_imparerai": "Scoprirai il lato più ossessivo e spregiudicato di Tony Stark, il suo senso di responsabilità verso le proprie creazioni e l'ampia galleria di nemici tecnologici (Crimson Dynamo, Titanium Man, Spymaster, Guardsman).",
+      "prerequisiti": "Nessuno. La premessa è immediata e autonoma.",
+      "copertina": "/comics/iron-man/v2-4.jpg"
     },
     {
       "posizione": 5,
-      "titolo_italiano": "Il Demone nella Bottiglia",
-      "titolo_originale": "The Demon in a Bottle",
-      "autori": [
-        "David Michelinie",
-        "Bob Layton",
-        "John Romita Jr."
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "La storia che ha reso Tony umano: affronta la sua dipendenza dall'alcol e la paura di perdere il controllo dietro la maschera.",
-      "copertina": "/comics/iron-man/5.jpg"
-    },
-    {
-      "posizione": 6,
-      "titolo_italiano": "Guerra delle Armature",
-      "titolo_originale": "Armor Wars",
-      "autori": [
-        "David Michelinie",
-        "Bob Layton",
-        "Mark D. Bright"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Tony scopre che la sua tecnologia è stata rubata e dà la caccia a chi la usa: una saga tesa che definisce la sua etica di inventore.",
-      "copertina": "/comics/iron-man/6.jpg"
-    },
-    {
-      "posizione": 7,
-      "titolo_italiano": "Iron Man di Kurt Busiek e Sean Chen",
-      "titolo_originale": "Iron Man (1998) by Kurt Busiek & Sean Chen",
-      "autori": [
-        "Kurt Busiek",
-        "Sean Chen"
-      ],
-      "formato_consigliato": "Omnibus",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un ciclo classico nel senso migliore: valorizza ingegno, lealtà e lato eroico di Tony senza appesantire il lettore.",
-      "copertina": "/comics/iron-man/7.jpg"
-    },
-    {
-      "posizione": 8,
-      "titolo_italiano": "Iron Man contro il Dottor Destino: Doomquest",
-      "titolo_originale": "Iron Man: Doomquest",
-      "autori": [
-        "David Michelinie",
-        "Bob Layton",
-        "John Romita Jr."
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Iron Man e il Dottor Destino catapultati nella Camelot di Re Artù: avventura autoconclusiva e scontro tra due geni opposti.",
-      "copertina": "/comics/iron-man/8.jpg"
-    },
-    {
-      "posizione": 9,
-      "titolo_italiano": "Tony Stark: Iron Man – Vol. 1: Self-Made Man",
-      "titolo_originale": "Tony Stark: Iron Man Vol. 1: Self-Made Man",
-      "autori": [
-        "Dan Slott",
-        "Valerio Schiti"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un rilancio brillante e ottimista che riparte da Tony inventore e imprenditore: ideale per chi ama il personaggio dei film.",
-      "copertina": "/comics/iron-man/9.jpg"
-    },
-    {
-      "posizione": 10,
-      "titolo_italiano": "The Invincible Iron Man (2022) di Gerry Duggan – Vol. 1",
-      "titolo_originale": "The Invincible Iron Man (2022) Vol. 1",
-      "autori": [
-        "Gerry Duggan",
-        "Juan Frigeri"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un Tony Stark contemporaneo che riparte quasi da zero, tra nuove minacce industriali e scelte difficili: un nuovo inizio leggibile da solo.",
+      "titolo_italiano": "L'Invincibile Iron Man: La caduta di Stark",
+      "titolo_originale": "The Invincible Iron Man: The Autobiography of Tony Stark",
+      "autore": "Gerry Duggan",
+      "disegnatore": "Juan Frigeri",
+      "anno": 2023,
+      "numeri_originali": "The Invincible Iron Man (Vol. 5) #1–6",
+      "tipologia": "Entry Point contemporaneo",
+      "perche_leggerlo": "È il primo arco narrativo della serie avviata da Gerry Duggan nel 2023: Tony Stark ha perso la sua fortuna, la sua azienda e gran parte delle sue armature, e cerca di ricostruire la propria vita mentre un misterioso nemico orchestra attentati contro di lui per incastrarlo.",
+      "cosa_imparerai": "Vedrai cosa resta di Tony Stark quando gli vengono tolti i miliardi e l'impero industriale: l'ingegno puro, la resilienza, l'autoironia e la capacità di rialzarsi partendo da zero.",
+      "prerequisiti": "Nessuno. È un punto d'ingresso contemporaneo pulito e molto accessibile.",
       "copertina": "/comics/iron-man/10.jpg"
     }
   ]

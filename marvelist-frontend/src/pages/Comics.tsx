@@ -149,7 +149,17 @@ const ComicItem = ({ entry, emblem, progress, prerequisite, featured, onChange }
         <h4 className="comic-item-title" onMouseEnter={showFullTitle}><span data-clamp>{entry.titolo_italiano}</span></h4>
         {entry.titolo_originale && <p className="comic-item-original">{entry.titolo_originale}</p>}
         {entry.autori?.length ? <p className="comic-item-authors">{entry.autori.join(', ')}</p> : null}
+        {(entry.autore || entry.disegnatore) && (
+          <p className="comic-item-authors">
+            {entry.autore && <>Testi: {entry.autore}</>}
+            {entry.autore && entry.disegnatore && ' · '}
+            {entry.disegnatore && <>Disegni: {entry.disegnatore}</>}
+          </p>
+        )}
+        {entry.numeri_originali && <p className="comic-item-issues">{entry.numeri_originali}</p>}
         <div className="comic-item-chips">
+          {entry.tipologia && <span className="chip chip-accent-soft">{entry.tipologia}</span>}
+          {entry.anno && <span className="chip">{entry.anno}</span>}
           {entry.livello_difficolta && <span className="chip">{entry.livello_difficolta}</span>}
           {entry.formato_consigliato && <span className="chip">{entry.formato_consigliato}</span>}
           {entry.conoscenze_pregresse_richieste !== undefined && (
@@ -160,6 +170,8 @@ const ComicItem = ({ entry, emblem, progress, prerequisite, featured, onChange }
           {entry.dipende_da_precedente && <span className="chip chip-info">Continua dal precedente</span>}
         </div>
         {why && <p className="comic-item-why"><strong>{prerequisite ? 'Perché serve:' : 'Perché leggerlo:'}</strong> {why}</p>}
+        {entry.cosa_imparerai && <p className="comic-item-why"><strong>Cosa imparerai:</strong> {entry.cosa_imparerai}</p>}
+        {entry.prerequisiti && <p className="comic-item-why comic-item-prereq"><strong>Prerequisiti:</strong> {entry.prerequisiti}</p>}
         <div className="comic-item-tracker">
           <div className="comic-item-actions">
             <button type="button" className={`btn-chip ${read ? 'is-on' : ''}`} onClick={() => onChange({ percent: read ? 0 : 100 })} aria-pressed={read}>
@@ -216,7 +228,7 @@ const GuideList = ({ card, progress, onChange }: { card: ComicCard; progress: Pr
       <div className="road-list-header">
         <div className="road-list-heading">
           <h2>{guide.personaggio || card.name}</h2>
-          <p>{[guide.nome_reale, guide.descrizione_breve_card ?? `${main.length} fumetti consigliati, dal più semplice al più impegnativo`].filter(Boolean).join(' · ')}</p>
+          <p>{[guide.nome_reale, guide.descrizione_breve_card ?? `${main.length} fumetti consigliati, nell'ordine in cui leggerli`].filter(Boolean).join(' · ')}</p>
         </div>
       </div>
       {isEvent ? (

@@ -1,164 +1,75 @@
 {
-  "id_card": "avengers-team",
-  "categoria": "Avengers",
-  "sottocategoria": "Avengers (Il Team)",
-  "personaggio": "Avengers",
-  "nome_reale": "Il team",
-  "numero_consigli": 10,
-  "descrizione_breve_card": "Gli eroi più potenti della Terra, insieme contro le minacce che nessuno può affrontare da solo.",
-  "cosa_leggere_prima": [],
-  "guida_lettura": [
+  "soggetto": "Avengers",
+  "fumetti": [
     {
       "posizione": 1,
       "titolo_italiano": "Avengers: Le Origini",
-      "titolo_originale": "The Avengers #1-#4 (1963)",
-      "autori": [
-        "Stan Lee",
-        "Jack Kirby"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Come nasce il gruppo e come Capitan America si unisce agli Avengers: le basi di tutto, in storie brevi e lineari.",
-      "copertina": "/comics/avengers-team/1.jpg"
+      "titolo_originale": "Avengers: The Origin",
+      "autore": "Joe Casey",
+      "disegnatore": "Phil Noto",
+      "anno": 2010,
+      "numeri_originali": "Avengers: The Origin #1–5",
+      "tipologia": "Origini",
+      "perche_leggerlo": "È la migliore e più fedele rivisitazione moderna della nascita del gruppo (originariamente raccontata nel 1963 su The Avengers #1, oggi piuttosto datato nello stile). Joe Casey e Phil Noto ricostruiscono con taglio cinematografico e ritmo attuale come Iron Man, Thor, Hulk, Ant-Man e Wasp si ritrovino a unire le forze per fermare una minaccia orchestrata da Loki. Non presuppone alcuna conoscenza pregressa e gestisce con grande equilibrio sia l'azione che i primi attriti caratteriali tra eroi che non sono affatto abituati a lavorare insieme.",
+      "cosa_imparerai": "Scoprirai chi sono i membri fondatori (Capitan America non è tra i fondatori del primissimo giorno), perché decidono di darsi un nome e uno statuto, come funzionano le prime dinamiche di leadership e chi sia il maggiordomo Edwin Jarvis.",
+      "prerequisiti": "Nessuno. Può essere letto come primissimo fumetto Marvel in assoluto.",
+      "copertina": "/comics/avengers-team/v2-1.jpg"
     },
     {
       "posizione": 2,
-      "titolo_italiano": "Ultimates – Vol. 1: Super-Umani",
-      "titolo_originale": "The Ultimates: Super-Human",
-      "autori": [
-        "Mark Millar",
-        "Bryan Hitch"
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Gli Avengers riscritti in chiave moderna e cinematografica: il fumetto che ha ispirato il tono dei film. Si legge senza conoscere nulla.",
-      "copertina": "/comics/avengers-team/2.jpg"
-    },
-    {
-      "posizione": 3,
-      "titolo_italiano": "Avengers di Kurt Busiek e George Pérez – Vol. 1",
-      "titolo_originale": "Avengers by Kurt Busiek & George Pérez Vol. 1",
-      "autori": [
-        "Kurt Busiek",
-        "George Pérez"
-      ],
-      "formato_consigliato": "Omnibus",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il gruppo si riforma e ogni personaggio viene presentato con chiarezza: la porta d'ingresso classica al team.",
-      "copertina": "/comics/avengers-team/3.jpg"
-    },
-    {
-      "posizione": 4,
-      "titolo_italiano": "Avengers: Ultron Illimitato",
+      "titolo_italiano": "Avengers: Ultron Unlimited",
       "titolo_originale": "Avengers: Ultron Unlimited",
-      "autori": [
-        "Kurt Busiek",
-        "George Pérez"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": true,
-      "perche_leggerlo": "La più grande storia di Ultron: prosegue il ciclo precedente ed è il modo migliore per capire il nemico del secondo film.",
+      "autore": "Kurt Busiek",
+      "disegnatore": "George Pérez (con prologo di Stuart Immonen)",
+      "anno": 1999,
+      "numeri_originali": "Avengers (Vol. 3) #0, #19–22",
+      "tipologia": "Approfondimento",
+      "perche_leggerlo": "Il ciclo di Kurt Busiek e George Pérez (1998–2002) è considerato il modello definitivo degli Avengers classici in chiave moderna. Questo arco narrativo di quattro numeri più prologo funziona in modo straordinariamente autonomo e racconta l'attacco su scala globale di Ultron contro una formazione ampia e affiatata di Vendicatori.",
+      "cosa_imparerai": "Conoscerai la vera natura della squadra come grande istituzione eroica, il peso della responsabilità morale che guida il gruppo, la complessa dinamica familiare che lega Ultron ai suoi creatori (Hank Pym, Wasp, Visione e Scarlet) e il ruolo di guida tattica di Capitan America.",
+      "prerequisiti": "Nessuno. La lettura precedente aiuta a conoscere i fondatori, ma la storia è pienamente comprensibile anche da sola.",
       "copertina": "/comics/avengers-team/4.jpg"
     },
     {
-      "posizione": 5,
-      "titolo_italiano": "Avengers: Sotto Assedio",
-      "titolo_originale": "Avengers: Under Siege",
-      "autori": [
-        "Roger Stern",
-        "John Buscema"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "I Signori del Male invadono la villa degli Avengers: una storia compatta e tesissima, leggibile da sola.",
-      "copertina": "/comics/avengers-team/5.jpg"
-    },
-    {
-      "posizione": 6,
-      "titolo_italiano": "Avengers: La Guerra Kree-Skrull",
-      "titolo_originale": "Avengers: The Kree-Skrull War",
-      "autori": [
-        "Roy Thomas",
-        "Neal Adams",
-        "John Buscema"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "La prima grande saga cosmica degli Avengers, tra due imperi alieni in guerra: un classico che spiega Kree e Skrull.",
-      "copertina": "/comics/avengers-team/6.jpg"
-    },
-    {
-      "posizione": 7,
-      "titolo_italiano": "Avengers: La Saga di Korvac",
-      "titolo_originale": "Avengers: The Korvac Saga",
-      "autori": [
-        "Jim Shooter",
-        "George Pérez",
-        "David Wenzel"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il team al completo contro una minaccia cosmica imprevedibile: una saga corale con un finale sorprendente.",
-      "copertina": "/comics/avengers-team/7.jpg"
-    },
-    {
-      "posizione": 8,
-      "titolo_italiano": "New Avengers – Vol. 1: Fuga",
+      "posizione": 3,
+      "titolo_italiano": "New Avengers: Evasione",
       "titolo_originale": "New Avengers: Breakout",
-      "autori": [
-        "Brian Michael Bendis",
-        "David Finch"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo gruppo che si forma durante una maxi evasione: entrano Spider-Man e Wolverine. Ritmo moderno e dialoghi brillanti.",
+      "autore": "Brian Michael Bendis",
+      "disegnatore": "David Finch",
+      "anno": 2005,
+      "numeri_originali": "New Avengers (Vol. 1) #1–6",
+      "tipologia": "Entry Point / Evoluzione",
+      "perche_leggerlo": "In seguito a un'evasione di massa dal carcere di massima sicurezza per supercriminali noto come il Raft, Capitan America e Iron Man si ritrovano a combattere fianco a fianco con eroi solitari o urbani come Spider-Man, Wolverine, Luke Cage e Spider-Woman, decidendo infine di rifondare il gruppo su basi completamente nuove.",
+      "cosa_imparerai": "Capirai come il concetto di Avengers si sia evoluto nel XXI secolo: non più solo un club esclusivo di divinità e miliardari, ma una squadra eterogenea che include anche gli eroi più popolari dell'Universo Marvel, con dialoghi brillanti e un tono più moderno e crudo.",
+      "prerequisiti": "Nessuno (consigliato leggere prima i punti 1 e 2 per apprezzare il contrasto tra la squadra tradizionale e questa nuova formazione).",
       "copertina": "/comics/avengers-team/8.jpg"
     },
     {
-      "posizione": 9,
-      "titolo_italiano": "Avengers di Jason Aaron – Vol. 1: L'Ultima Schiera",
-      "titolo_originale": "Avengers by Jason Aaron Vol. 1: The Final Host",
-      "autori": [
-        "Jason Aaron",
-        "Ed McGuinness"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un rilancio spettacolare con la formazione classica dei film: Thor, Cap, Iron Man e compagni contro i Celestiali.",
-      "copertina": "/comics/avengers-team/9.jpg"
+      "posizione": 4,
+      "titolo_italiano": "Avengers: La Guerra Kree-Skrull",
+      "titolo_originale": "The Avengers: The Kree-Skrull War",
+      "autore": "Roy Thomas",
+      "disegnatore": "Neal Adams, Sal Buscema, John Buscema",
+      "anno": 1971,
+      "numeri_originali": "The Avengers (Vol. 1) #89–97",
+      "tipologia": "Approfondimento (Classico fondamentale)",
+      "perche_leggerlo": "È la saga classica che ha trasformato gli Avengers da semplice gruppo che affronta minacce cittadine a difensori della Terra su scala cosmica. Due imperi alieni in guerra da millenni, i Kree e gli Skrull, portano il loro conflitto sul nostro pianeta.",
+      "cosa_imparerai": "Scoprirai la dimensione cosmica e fantascientifica delle storie degli Avengers, conoscerai i Kree e gli Skrull, approfondirai la figura dell'androide Visione e il suo rapporto con Scarlet, e vedrai come il gruppo interagisce con la politica terrestre.",
+      "prerequisiti": "Nessuno, ma aver già preso confidenza con la struttura del gruppo attraverso le letture precedenti permette di godersi al meglio lo stile narrativo classico degli anni Settanta.",
+      "copertina": "/comics/avengers-team/6.jpg"
     },
     {
-      "posizione": 10,
-      "titolo_italiano": "Avengers di Jed MacKay – Vol. 1: La Città Impossibile",
-      "titolo_originale": "Avengers (2023) Vol. 1: The Impossible City",
-      "autori": [
-        "Jed MacKay",
-        "C.F. Villa"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "La versione più recente del team, guidata da Capitan Marvel: un nuovo inizio pensato anche per chi arriva adesso.",
-      "copertina": "/comics/avengers-team/10.jpg"
+      "posizione": 5,
+      "titolo_italiano": "Avengers: La Città Impossibile",
+      "titolo_originale": "The Avengers: The Impossible City",
+      "autore": "Jed MacKay",
+      "disegnatore": "C.F. Villa (con Ivan Fiorelli)",
+      "anno": 2023,
+      "numeri_originali": "The Avengers (Vol. 9) #1–6",
+      "tipologia": "Entry Point contemporaneo",
+      "perche_leggerlo": "È l'inizio del ciclo regolare moderno firmato da Jed MacKay, progettato per essere un punto d'ingresso pulito e immediato. Capitan Marvel (Carol Danvers) assume il ruolo di leader e assembla una formazione di altissimo profilo per affrontare gli Eventi della Tribolazione.",
+      "cosa_imparerai": "Vedrai come funzionano gli Avengers nell'era moderna Marvel: un team bilanciato dove ogni membro ha un ruolo tattico preciso, capace di muoversi su scala planetaria e di confrontarsi con minacce legate a Kang il Conquistatore.",
+      "prerequisiti": "Nessuno. È un eccellente punto di partenza per proseguire poi con le uscite più recenti del gruppo.",
+      "copertina": "/comics/avengers-team/v2-5.jpg"
     }
   ]
 }

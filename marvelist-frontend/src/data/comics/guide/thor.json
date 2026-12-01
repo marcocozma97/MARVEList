@@ -1,159 +1,74 @@
 {
-  "id_card": "thor",
-  "categoria": "Avengers",
-  "sottocategoria": "Thor",
-  "personaggio": "Thor",
-  "nome_reale": "Thor Odinson",
-  "numero_consigli": 10,
-  "descrizione_breve_card": "Il dio del tuono tra Asgard e la Terra, diviso tra potere, dovere e dignità.",
-  "cosa_leggere_prima": [],
-  "guida_lettura": [
+  "soggetto": "Thor",
+  "fumetti": [
     {
       "posizione": 1,
-      "titolo_italiano": "Thor di Jason Aaron – Vol. 1: Il Macellaio degli Dei",
-      "titolo_originale": "Thor: God of Thunder Vol. 1: The God Butcher",
-      "autori": [
-        "Jason Aaron",
-        "Esad Ribic"
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Tre Thor in tre epoche diverse contro un assassino di dei: epico, visivamente splendido e leggibile senza conoscere nulla.",
-      "copertina": "/comics/thor/1.jpg"
+      "titolo_italiano": "Thor: Il Figlio di Asgard",
+      "titolo_originale": "Thor: Son of Asgard",
+      "autore": "C.B. Cebulski",
+      "disegnatore": "Greg Tocchini",
+      "anno": 2004,
+      "numeri_originali": "Thor: Son of Asgard #1–6",
+      "tipologia": "Origini",
+      "perche_leggerlo": "Racconta la giovinezza di Thor ad Asgard prima che diventasse l'eroe della Terra: il suo carattere impulsivo, le prove affrontate accanto a Loki, Sif e Balder, e il percorso di crescita che lo porta a dimostrarsi degno di brandire il martello Mjolnir. È autoconclusiva, scorrevole e non richiede alcuna conoscenza pregressa.",
+      "cosa_imparerai": "Scoprirai le origini mitologiche asgardiane di Thor, il funzionamento dei Nove Regni, la natura di Mjolnir, il rapporto ambivalente con Loki e il legame con Sif e i Tre Guerrieri.",
+      "prerequisiti": "Nessuno. Perfetto come primo fumetto in assoluto su Thor.",
+      "copertina": "/comics/thor/v2-1.jpg"
     },
     {
       "posizione": 2,
-      "titolo_italiano": "Thor di Jason Aaron – Vol. 2: La Bomba degli Dei",
-      "titolo_originale": "Thor: God of Thunder Vol. 2: Godbomb",
-      "autori": [
-        "Jason Aaron",
-        "Esad Ribic"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": true,
-      "perche_leggerlo": "La conclusione della storia precedente: uno dei finali più potenti del personaggio.",
-      "copertina": "/comics/thor/2.jpg"
+      "titolo_italiano": "Thor di J. Michael Straczynski",
+      "titolo_originale": "Thor (Vol. 3) / Thor: Reborn",
+      "autore": "J. Michael Straczynski",
+      "disegnatore": "Olivier Coipel, Marko Djurdjevic",
+      "anno": 2007,
+      "numeri_originali": "Thor (Vol. 3) #1–6 (primo arco narrativo della run di Straczynski)",
+      "tipologia": "Entry Point / Evoluzione",
+      "perche_leggerlo": "È uno dei punti d'ingresso moderni più celebri e accessibili mai scritti per il Dio del Tuono. Dopo una lunga assenza, Thor torna in vita e decide di ricostruire la città dorata di Asgard facendola fluttuare sopra una cittadina rurale dell'Oklahoma, ristabilendo il legame tra il mito asgardiano e l'umanità.",
+      "cosa_imparerai": "Capirai il dualismo tra la maestosità divina di Thor e la sua empatia verso gli esseri umani, il suo rapporto complesso con il padre Odino e il ritorno del suo alter ego umano Donald Blake.",
+      "prerequisiti": "Nessuno. La storia riassume con chiarezza ciò che serve sapere sulla rinascita di Asgard.",
+      "copertina": "/comics/thor/v2-2.jpg"
     },
     {
       "posizione": 3,
-      "titolo_italiano": "Thor di Walt Simonson – Vol. 1",
-      "titolo_originale": "Thor by Walt Simonson Vol. 1",
-      "autori": [
-        "Walt Simonson"
-      ],
-      "formato_consigliato": "Omnibus",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il ciclo leggendario che introduce Beta Ray Bill, l'alieno degno di Mjolnir: avventura, mitologia e grandezza.",
-      "copertina": "/comics/thor/3.jpg"
+      "titolo_italiano": "Thor: Il Macellatore di Dei",
+      "titolo_originale": "Thor: God of Thunder – The God Butcher",
+      "autore": "Jason Aaron",
+      "disegnatore": "Esad Ribić",
+      "anno": 2012,
+      "numeri_originali": "Thor: God of Thunder #1–5 (prima parte della saga di Gorr; completa fino al #11)",
+      "tipologia": "Entry Point / Approfondimento",
+      "perche_leggerlo": "È l'inizio della monumentale run di Jason Aaron ed Esad Ribić, considerata un capolavoro moderno. Attraverso tre linee temporali (il giovane Thor vichingo, il Thor Avenger del presente e il vecchio Re Thor del lontano futuro), il protagonista indaga su Gorr il Macellatore di Dei, un essere che sta sterminando le divinità di tutto l'universo.",
+      "cosa_imparerai": "Scoprirai l'evoluzione di Thor nel corso dei millenni, il tema centrale della 'degnità' e cosa significhi essere un dio in un universo pieno di sofferenza.",
+      "prerequisiti": "Nessuno. È progettato come inizio assoluto della serie.",
+      "copertina": "/comics/thor/1.jpg"
     },
     {
       "posizione": 4,
-      "titolo_italiano": "Thor di Walt Simonson – Vol. 2: La Saga di Surtur",
-      "titolo_originale": "Thor by Walt Simonson Vol. 2: The Surtur Saga",
-      "autori": [
-        "Walt Simonson"
-      ],
-      "formato_consigliato": "Omnibus",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": true,
-      "perche_leggerlo": "Prosegue il volume precedente con l'assalto di Surtur: la battaglia più epica tra Asgard e la Terra."
+      "titolo_italiano": "Thor: La Ballata di Beta Ray Bill",
+      "titolo_originale": "The Mighty Thor: The Ballad of Beta Ray Bill",
+      "autore": "Walter Simonson",
+      "disegnatore": "Walter Simonson",
+      "anno": 1983,
+      "numeri_originali": "The Mighty Thor (Vol. 1) #337–340",
+      "tipologia": "Approfondimento (Classico fondamentale)",
+      "perche_leggerlo": "È l'inizio della leggendaria run di Walter Simonson degli anni Ottanta, universalmente riconosciuta come la pietra di paragone per tutte le storie moderne di Thor. Introduce Beta Ray Bill, un guerriero alieno dall'aspetto mostruoso ma dal cuore nobile che si rivela sorprendentemente degno di sollevare Mjolnir.",
+      "cosa_imparerai": "Comprenderai le regole morali dell'incantesimo di Mjolnir, il senso dell'onore di Thor e conoscere uno dei suoi alleati più iconici (Beta Ray Bill) insieme alla nascita del martello Stormbreaker.",
+      "prerequisiti": "Nessuno. È il numero #337 che segna l'inizio perfetto della gestione Simonson.",
+      "copertina": "/comics/thor/v2-4.jpg"
     },
     {
       "posizione": 5,
-      "titolo_italiano": "Thor: Le Origini",
-      "titolo_originale": "Journey into Mystery #83",
-      "autori": [
-        "Stan Lee",
-        "Larry Lieber",
-        "Jack Kirby"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il medico Donald Blake e il martello trovato in una grotta: il punto di partenza classico, semplice e diretto.",
-      "copertina": "/comics/thor/5.jpg"
-    },
-    {
-      "posizione": 6,
-      "titolo_italiano": "Thor di J. Michael Straczynski – Vol. 1",
-      "titolo_originale": "Thor by J. Michael Straczynski Vol. 1",
-      "autori": [
-        "J. Michael Straczynski",
-        "Olivier Coipel"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Thor ricostruisce Asgard nel cuore dell'Oklahoma: un rilancio elegante che riparte da zero.",
-      "copertina": "/comics/thor/6.jpg"
-    },
-    {
-      "posizione": 7,
-      "titolo_italiano": "Thor: Vichinghi",
-      "titolo_originale": "Thor: Vikings",
-      "autori": [
-        "Garth Ennis",
-        "Glenn Fabry"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un'orda di vichinghi non morti invade New York: storia autoconclusiva, violenta e ironica.",
-      "copertina": "/comics/thor/7.jpg"
-    },
-    {
-      "posizione": 8,
-      "titolo_italiano": "Thor: La Dea del Tuono",
-      "titolo_originale": "Thor Vol. 1: The Goddess of Thunder",
-      "autori": [
-        "Jason Aaron",
-        "Russell Dauterman"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo Thor solleva il martello: la storia che ha ispirato Love and Thunder, chiara anche per chi arriva dai film.",
-      "copertina": "/comics/thor/8.jpg"
-    },
-    {
-      "posizione": 9,
-      "titolo_italiano": "Thor di Donny Cates – Vol. 1: Il Re Divoratore",
-      "titolo_originale": "Thor by Donny Cates Vol. 1: The Devourer King",
-      "autori": [
-        "Donny Cates",
-        "Nic Klein"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Thor, ormai re di Asgard, affronta una minaccia cosmica legata a Galactus: un rilancio esplosivo.",
-      "copertina": "/comics/thor/9.jpg"
-    },
-    {
-      "posizione": 10,
-      "titolo_italiano": "Immortal Thor – Vol. 1",
-      "titolo_originale": "Immortal Thor Vol. 1: All Weather Turns to Storm",
-      "autori": [
-        "Al Ewing",
-        "Martín Cóccolo"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un nuovo inizio mitologico e moderno che riparte dalle radici del personaggio: si legge da solo.",
+      "titolo_italiano": "L'Immortale Thor: Tutti i test messi alla prova",
+      "titolo_originale": "The Immortal Thor: All Weather Turns to Storm",
+      "autore": "Al Ewing",
+      "disegnatore": "Martín Cóccolo",
+      "anno": 2023,
+      "numeri_originali": "The Immortal Thor #1–5",
+      "tipologia": "Entry Point contemporaneo",
+      "perche_leggerlo": "È il primo arco narrativo della serie contemporanea avviata da Al Ewing nel 2023: Thor, ormai divenuto Padre di Tutti al posto di Odino, deve affrontare gli antichi e potentissimi Dei Utgard, minacce primordiali che mettono alla prova non solo la sua forza fisica ma la sua saggezza di sovrano.",
+      "cosa_imparerai": "Vedrai il Thor contemporaneo nel pieno della sua maturità regale e mitologica, fedele allo spirito epico classico ma inserito in una narrazione moderna e accessibile.",
+      "prerequisiti": "Nessuno. È un punto d'ingresso contemporaneo pulito e autosufficiente.",
       "copertina": "/comics/thor/10.jpg"
     }
   ]

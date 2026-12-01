@@ -1,163 +1,75 @@
 {
-  "id_card": "capitan-america-steve-rogers",
-  "categoria": "Avengers",
-  "sottocategoria": "Capitan America (Steve Rogers)",
-  "personaggio": "Capitan America",
-  "nome_reale": "Steve Rogers",
-  "numero_consigli": 10,
-  "descrizione_breve_card": "Il soldato fuori dal tempo che crede negli ideali più che nelle bandiere.",
-  "cosa_leggere_prima": [],
-  "guida_lettura": [
+  "soggetto": "Captain America (Steve Rogers)",
+  "fumetti": [
     {
       "posizione": 1,
       "titolo_italiano": "Capitan America: Bianco",
       "titolo_originale": "Captain America: White",
-      "autori": [
-        "Jeph Loeb",
-        "Tim Sale"
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "L'amicizia tra Steve Rogers e Bucky durante la Seconda Guerra Mondiale, raccontata in modo emozionante e diretto. Zero continuity.",
+      "autore": "Jeph Loeb",
+      "disegnatore": "Tim Sale",
+      "anno": 2015,
+      "numeri_originali": "Captain America: White #0–5",
+      "tipologia": "Origini",
+      "perche_leggerlo": "Racconta in chiave moderna, intima ed emotiva i primi passi di Steve Rogers durante la Seconda Guerra Mondiale: il progetto Rinascita, il siero del supersoldato e soprattutto il legame fraterno con il suo giovane compagno Bucky Barnes prima della tragedia che portò al congelamento di Steve. È autoconclusiva, priva di continuity complessa e scritta con grande sensibilità.",
+      "cosa_imparerai": "Scoprirai le origini del siero del supersoldato, la moralità incrollabile di Steve Rogers, il vero ruolo storico di Bucky Barnes nei fumetti e il peso emotivo del suo risveglio nel mondo moderno.",
+      "prerequisiti": "Nessuno. Perfetto come primo fumetto in assoluto su Capitan America.",
       "copertina": "/comics/capitan-america-steve-rogers/1.jpg"
     },
     {
       "posizione": 2,
-      "titolo_italiano": "Capitan America: Fuori dal Tempo",
+      "titolo_italiano": "Capitan America: L'uomo fuori dal tempo",
       "titolo_originale": "Captain America: Man Out of Time",
-      "autori": [
-        "Mark Waid",
-        "Jorge Molina"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Perfetto per chi arriva dai film: lo shock di Steve appena risvegliato dal ghiaccio in un mondo che non riconosce più.",
+      "autore": "Mark Waid",
+      "disegnatore": "Jorge Molina",
+      "anno": 2010,
+      "numeri_originali": "Captain America: Man Out of Time #1–5",
+      "tipologia": "Approfondimento",
+      "perche_leggerlo": "Si concentra esattamente sul momento in cui Steve Rogers viene ritrovato dagli Avengers nei ghiacci e deve adattarsi all'epoca contemporanea. Mark Waid esplora lo shock culturale, il dolore per aver perso tutti i suoi affetti e il modo in cui Steve trasforma il suo spaesamento in una nuova missione morale.",
+      "cosa_imparerai": "Capirai cosa significa essere 'un uomo fuori dal tempo', come Steve si rapporta agli Avengers e al mondo moderno e perché i suoi ideali restano validi al di là di ogni epoca.",
+      "prerequisiti": "Nessuno (funziona idealmente subito dopo Capitan America: Bianco).",
       "copertina": "/comics/capitan-america-steve-rogers/2.jpg"
     },
     {
       "posizione": 3,
-      "titolo_italiano": "Capitan America: Le Origini",
-      "titolo_originale": "Captain America Comics #1 / Avengers #4",
-      "autori": [
-        "Joe Simon",
-        "Jack Kirby",
-        "Stan Lee"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Le due pietre miliari: la nascita come simbolo antifascista nel 1941 e il ritrovamento nei ghiacci da parte degli Avengers.",
-      "copertina": "/comics/capitan-america-steve-rogers/3.jpg"
-    },
-    {
-      "posizione": 4,
-      "titolo_italiano": "Capitan America: Operazione Rinascita",
-      "titolo_originale": "Captain America: Operation Rebirth",
-      "autori": [
-        "Mark Waid",
-        "Ron Garney"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Lo scontro archetipico con il Teschio Rosso, con un ritmo avventuroso, limpido e pieno di ottimismo eroico.",
-      "copertina": "/comics/capitan-america-steve-rogers/4.jpg"
-    },
-    {
-      "posizione": 5,
-      "titolo_italiano": "Capitan America: Il Nuovo Patto",
-      "titolo_originale": "Captain America: The New Deal",
-      "autori": [
-        "John Ney Rieber",
-        "John Cassaday"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Steve davanti alle paure dell'America dopo l'11 settembre: un racconto adulto e autoconclusivo su cosa significhi davvero lo scudo.",
-      "copertina": "/comics/capitan-america-steve-rogers/5.jpg"
-    },
-    {
-      "posizione": 6,
-      "titolo_italiano": "Capitan America: Il Soldato d'Inverno",
-      "titolo_originale": "Captain America: The Winter Soldier",
-      "autori": [
-        "Ed Brubaker",
-        "Steve Epting"
-      ],
-      "formato_consigliato": "Cartonato / Marvel Must-Have",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il thriller spionistico che ha ispirato il secondo film: tensione altissima e il ritorno di Bucky. Si legge senza conoscere nulla.",
+      "titolo_italiano": "Capitan America: Soldato d'Inverno",
+      "titolo_originale": "Captain America: Winter Soldier",
+      "autore": "Ed Brubaker",
+      "disegnatore": "Steve Epting, Michael Lark",
+      "anno": 2005,
+      "numeri_originali": "Captain America (Vol. 5) #1–9, #11–14",
+      "tipologia": "Entry Point / Evoluzione",
+      "perche_leggerlo": "È l'inizio della celebre run di Ed Brubaker che ha ridefinito Capitan America nel XXI secolo con toni da thriller spionistico. Mentre Steve lavora con lo S.H.I.E.L.D. per sventare un complotto legato al Teschio Rosso e al Cubo Cosmico, emerge un letale assassino sovietico dal suo passato: il Soldato d'Inverno.",
+      "cosa_imparerai": "Conoscerai i principali comprimari moderni (Sharon Carter, Nick Fury, Falcon), l'arcinemico Teschio Rosso e la svolta narrativa più importante della storia editoriale recente del personaggio.",
+      "prerequisiti": "Nessuno. La saga riassume in modo chiaro tutto ciò che serve sapere sul passato di Steve e Bucky.",
       "copertina": "/comics/capitan-america-steve-rogers/6.jpg"
     },
     {
-      "posizione": 7,
-      "titolo_italiano": "Capitan America: L'Impero Segreto",
-      "titolo_originale": "Captain America and the Falcon: Secret Empire",
-      "autori": [
-        "Steve Englehart",
-        "Sal Buscema"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Cap scopre la corruzione ai vertici del potere e arriva a mettere in discussione il proprio costume: mai un soldato cieco.",
+      "posizione": 4,
+      "titolo_italiano": "Capitan America: La guerra contro l'Impero Segreto",
+      "titolo_originale": "Captain America: Secret Empire",
+      "autore": "Steve Englehart",
+      "disegnatore": "Sal Buscema",
+      "anno": 1974,
+      "numeri_originali": "Captain America (Vol. 1) #169–176",
+      "tipologia": "Approfondimento (Classico fondamentale)",
+      "perche_leggerlo": "Un classico fondamentale degli anni Settanta in cui Capitan America e Falcon indagano su una cospirazione politica che arriva fino ai vertici del governo degli Stati Uniti. Nonostante l'epoca di pubblicazione, il ritmo è serrato e i temi politici risultano ancora oggi attualissimi.",
+      "cosa_imparerai": "Scoprirai il lato più critico e indipendente di Steve Rogers: la sua fedeltà va al 'Sogno Americano' e ai valori di giustizia e libertà, non ciecamente al governo o alle istituzioni quando queste si corrompono.",
+      "prerequisiti": "Nessuno, anche se aver letto le opere precedenti aiuta ad apprezzare la maturità del personaggio.",
       "copertina": "/comics/capitan-america-steve-rogers/7.jpg"
     },
     {
-      "posizione": 8,
-      "titolo_italiano": "Capitan America: Dimensione Z",
-      "titolo_originale": "Captain America: Castaway in Dimension Z",
-      "autori": [
-        "Rick Remender",
-        "John Romita Jr."
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Avventura fantascientifica e umana che mette alla prova Steve senza superpoteri extra, solo forza di volontà.",
-      "copertina": "/comics/capitan-america-steve-rogers/8.jpg"
-    },
-    {
-      "posizione": 9,
-      "titolo_italiano": "La Verità: Rosso, Bianco e Nero",
-      "titolo_originale": "Truth: Red, White & Black",
-      "autori": [
-        "Robert Morales",
-        "Kyle Baker"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio-Avanzato",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "La storia dimenticata dei soldati afroamericani usati come cavie per il siero del supersoldato: forte, autoconclusiva e fondamentale.",
-      "copertina": "/comics/capitan-america-steve-rogers/9.jpg"
-    },
-    {
-      "posizione": 10,
-      "titolo_italiano": "Capitan America: Il Prescelto",
-      "titolo_originale": "Captain America: The Chosen",
-      "autori": [
-        "David Morrell",
-        "Mitch Breitweiser"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Un racconto autoconclusivo su cosa rende Cap un simbolo: il suo esempio ispira un giovane soldato in guerra.",
-      "copertina": "/comics/capitan-america-steve-rogers/10.jpg"
+      "posizione": 5,
+      "titolo_italiano": "Capitan America: La Sentinella della Libertà – La Rivoluzione",
+      "titolo_originale": "Captain America: Sentinel of Liberty – The Revolution",
+      "autore": "Collin Kelly, Jackson Lanzing",
+      "disegnatore": "Carmen Carnero",
+      "anno": 2022,
+      "numeri_originali": "Captain America: Sentinel of Liberty (Vol. 2) #1–6",
+      "tipologia": "Entry Point contemporaneo",
+      "perche_leggerlo": "Un punto d'ingresso moderno e accessibile che riporta Steve Rogers nel suo quartiere natale di Brooklyn e lo mette sulle tracce di un mistero legato alle origini stesse del suo iconico scudo e a un'organizzazione segreta chiamata il Circolo Esterno.",
+      "cosa_imparerai": "Vedrai un Steve Rogers contemporaneo, vicino alla gente comune ma impegnato in una trama spionistica globale, pronto a collaborare con Bucky Barnes e altri alleati storici.",
+      "prerequisiti": "Nessuno. È pensato appositamente come primo volume per nuovi lettori.",
+      "copertina": "/comics/capitan-america-steve-rogers/v2-5.jpg"
     }
   ]
 }

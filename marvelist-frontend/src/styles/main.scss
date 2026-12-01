@@ -6988,6 +6988,9 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 }
 .comic-item-original { margin: 0; color: var(--text-muted); font-size: 0.82rem; font-style: italic; }
 .comic-item-authors { margin: 0; font-size: 0.85rem; }
+.comic-item-issues { margin: 0; font-size: 0.78rem; color: var(--text-muted); }
+.comic-item-prereq { color: var(--text-muted); }
+.chip-accent-soft { background: rgba(var(--accent-rgb), 0.16); border-color: rgba(var(--accent-rgb), 0.55); color: #fff; }
 .comic-item-chips { display: flex; flex-wrap: wrap; gap: 6px; .chip { font-size: 0.72rem; } }
 .comic-item-why { margin: 4px 0 0; color: var(--text-light); font-size: 0.88rem; line-height: 1.5; strong { color: var(--accent); } }
 .comic-item-tracker { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 6px; }

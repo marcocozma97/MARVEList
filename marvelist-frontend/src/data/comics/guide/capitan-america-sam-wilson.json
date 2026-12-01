@@ -1,87 +1,75 @@
 {
-  "id_card": "capitan-america-sam-wilson",
-  "categoria": "Avengers",
-  "sottocategoria": "Capitan America (Sam Wilson)",
-  "personaggio": "Capitan America",
-  "nome_reale": "Sam Wilson",
-  "numero_consigli": 5,
-  "descrizione_breve_card": "Falcon raccoglie lo scudo e porta un nuovo punto di vista sull'eredità di Steve.",
-  "cosa_leggere_prima": [],
-  "guida_lettura": [
+  "soggetto": "Captain America (Sam Wilson)",
+  "fumetti": [
     {
       "posizione": 1,
-      "titolo_italiano": "Falcon: Le Origini",
-      "titolo_originale": "Captain America #117-119",
-      "autori": [
-        "Stan Lee",
-        "Gene Colan"
-      ],
-      "formato_consigliato": "Marvel Masterworks / Edizioni storiche",
-      "livello_difficolta": "Principiante",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "La prima apparizione di Sam Wilson al fianco di Steve Rogers: si capisce subito perché diventa il suo partner più fidato.",
-      "copertina": "/comics/capitan-america-sam-wilson/1.jpg"
+      "titolo_italiano": "Captain America e Falcon: La Fratellanza",
+      "titolo_originale": "Captain America and the Falcon: Brothers and Keepers",
+      "autore": "Christopher Priest",
+      "disegnatore": "Bart Sears",
+      "anno": 2004,
+      "numeri_originali": "Captain America and the Falcon #1–7",
+      "tipologia": "Origini",
+      "perche_leggerlo": "Christopher Priest rivisita in chiave moderna e approfondita le origini di Sam Wilson come Falcon e il suo incontro con Steve Rogers, esplorando il passato travagliato di Sam ad Harlem, il suo legame con l'uccello Redwing e le tensioni che lo portano a misurarsi con l'eredità morale del suo celebre partner. È un punto di partenza chiaro e ricco di sfumature per chi non conosce il personaggio.",
+      "cosa_imparerai": "Scoprirai le origini di Sam Wilson prima e dopo l'incontro con Steve Rogers, il rapporto con Redwing, la sua voce autonoma e il peso della partnership con Capitan America.",
+      "prerequisiti": "Nessuno. Può essere letto come primo fumetto su Sam Wilson.",
+      "copertina": "/comics/capitan-america-sam-wilson/v2-1.jpg"
     },
     {
       "posizione": 2,
-      "titolo_italiano": "Capitan America: Sam Wilson – Vol. 1: Non è il mio Capitan America",
-      "titolo_originale": "Captain America: Sam Wilson – Not My Captain America",
-      "autori": [
-        "Nick Spencer",
-        "Daniel Acuña"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il miglior punto d'ingresso per Sam con lo scudo: ironia, impegno sociale e il peso di un'eredità in un'America divisa.",
-      "copertina": "/comics/capitan-america-sam-wilson/2.jpg"
+      "titolo_italiano": "All-New Captain America: Non c'è paura",
+      "titolo_originale": "All-New Captain America: Fear Him",
+      "autore": "Rick Remender",
+      "disegnatore": "Stuart Immonen",
+      "anno": 2015,
+      "numeri_originali": "All-New Captain America #1–6",
+      "tipologia": "Entry Point / Evoluzione",
+      "perche_leggerlo": "Racconta i primissimi passi di Sam Wilson dopo aver raccolto lo scudo di Capitan America. Remender mostra con grande chiarezza cosa significa per Sam indossare quel simbolo per la prima volta, affrontando una minaccia legata all'Hydra al fianco del nuovo Falcon (Joaquin Torres) e confrontandosi con l'ombra ingombrante di Steve Rogers.",
+      "cosa_imparerai": "Capirai come Sam affronta il passaggio da Falcon a Capitan America, quali dubbi e punti di forza porta con sé e chi è Joaquin Torres nel contesto fumettistico.",
+      "prerequisiti": "Nessuno. La storia introduce direttamente il nuovo status quo del personaggio.",
+      "copertina": "/comics/capitan-america-sam-wilson/v2-2.jpg"
     },
     {
       "posizione": 3,
-      "titolo_italiano": "Capitan America: Simbolo di Verità – Vol. 1",
-      "titolo_originale": "Captain America: Symbol of Truth Vol. 1: Homeland",
-      "autori": [
-        "Tochi Onyebuchi",
-        "R.B. Silva"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Sam ormai nel ruolo di Capitan America moderno, tra intrighi internazionali e azione spettacolare.",
-      "copertina": "/comics/capitan-america-sam-wilson/3.jpg"
+      "titolo_italiano": "Captain America: Sam Wilson – Non è il mio Capitan America",
+      "titolo_originale": "Captain America: Sam Wilson – Not My Captain America",
+      "autore": "Nick Spencer",
+      "disegnatore": "Daniel Acuña",
+      "anno": 2016,
+      "numeri_originali": "Captain America: Sam Wilson #1–6",
+      "tipologia": "Approfondimento",
+      "perche_leggerlo": "È il primo arco narrativo della celebre run di Nick Spencer dedicata a Sam Wilson come Capitan America. Affronta in modo diretto e appassionato il dibattito pubblico e politico attorno a un Capitan America nero nell'America contemporanea, mostrando come Sam difenda i propri ideali contro chi vorrebbe un simbolo più 'comodo' o tradizionalista.",
+      "cosa_imparerai": "Conoscerai la dimensione sociale, politica e attivista di Sam Wilson, il suo legame con Misty Knight e il modo in cui reinterpreta il mantello di Capitan America.",
+      "prerequisiti": "Nessuno. È progettato per essere comprensibile anche da chi non ha letto i cicli precedenti.",
+      "copertina": "/comics/capitan-america-sam-wilson/2.jpg"
     },
     {
       "posizione": 4,
-      "titolo_italiano": "Falcon & Il Soldato d'Inverno",
-      "titolo_originale": "Falcon & Winter Soldier (2020)",
-      "autori": [
-        "Derek Landy",
-        "Federico Vicentini"
-      ],
-      "formato_consigliato": "Brossurato",
-      "livello_difficolta": "Principiante assoluto",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Una buddy story divertente con Sam e Bucky: perfetta per chi ha amato la serie TV.",
-      "copertina": "/comics/capitan-america-sam-wilson/4.jpg"
+      "titolo_italiano": "Falcon e Soldato d'Inverno: Taglia la corda",
+      "titolo_originale": "Falcon & Winter Soldier: Cut Off One Head",
+      "autore": "Derek Landy",
+      "disegnatore": "Federico Vicentini",
+      "anno": 2020,
+      "numeri_originali": "Falcon & Winter Soldier #1–5",
+      "tipologia": "Approfondimento",
+      "perche_leggerlo": "Una miniserie compatta e d'azione che riporta Sam Wilson al ruolo di Falcon in coppia con Bucky Barnes (Soldato d'Inverno). Mentre i due indagano su una nuova minaccia legata all'Hydra e al traffico di tecnologia superumana, emerge un'importante svolta legata al nome e all'eredità di Capitan America.",
+      "cosa_imparerai": "Approfonderai la dinamica tra Sam Wilson e Bucky Barnes, la capacità di Sam di restare un eroe centrale anche senza lo scudo e il peso simbolico di quel titolo.",
+      "prerequisiti": "Nessuno. Funziona come storia autoconclusiva ad alto ritmo.",
+      "copertina": "/comics/capitan-america-sam-wilson/v2-4.jpg"
     },
     {
       "posizione": 5,
-      "titolo_italiano": "Capitan America e Falcon: Due Americhe",
-      "titolo_originale": "Captain America and the Falcon (2004)",
-      "autori": [
-        "Christopher Priest",
-        "Bart Sears"
-      ],
-      "formato_consigliato": "Cartonato",
-      "livello_difficolta": "Intermedio",
-      "conoscenze_pregresse_richieste": false,
-      "dipende_da_precedente": false,
-      "perche_leggerlo": "Il rapporto tra Steve e Sam messo alla prova da una storia politica e intensa, che mostra perché Sam è all'altezza dello scudo.",
-      "copertina": "/comics/capitan-america-sam-wilson/5.jpg"
+      "titolo_italiano": "Captain America: Simbolo di Verità",
+      "titolo_originale": "Captain America: Symbol of Truth",
+      "autore": "Tochi Onyebuchi",
+      "disegnatore": "R.B. Silva",
+      "anno": 2022,
+      "numeri_originali": "Captain America: Symbol of Truth (Vol. 1) #1–6",
+      "tipologia": "Entry Point contemporaneo",
+      "perche_leggerlo": "È il primo arco narrativo della serie lanciata nel 2022 in cui Sam Wilson torna stabilmente a essere Capitan America in parallelo alla serie di Steve Rogers. Tochi Onyebuchi costruisce un'avventura geopolitica e d'azione moderna che porta Sam in Africa per sventare un traffico illegale legato al vibranio, al fianco di Joaquin Torres (Falcon) e Misty Knight.",
+      "cosa_imparerai": "Vedrai un Sam Wilson maturo, stratega e attento alle implicazioni globali delle sue azioni, inserito in una trama contemporanea di respiro internazionale.",
+      "prerequisiti": "Nessuno. È un punto d'ingresso moderno pensato per nuovi lettori.",
+      "copertina": "/comics/capitan-america-sam-wilson/v2-5.jpg"
     }
   ]
 }
