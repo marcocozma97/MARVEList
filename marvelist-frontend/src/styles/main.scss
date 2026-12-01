@@ -6996,3 +6996,18 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   color: var(--text-muted);
   strong { color: var(--text-light); }
 }
+
+.comic-select {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 210px));
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 34px;
+  @media (max-width: 575.98px) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .road-card { aspect-ratio: 3 / 4.2; height: auto; }
+  .road-card-inner { border-radius: 18px; }
+  .road-card-footer { padding: 12px 14px 14px; gap: 3px; }
+  .road-card-kicker { font-size: 0.68rem; letter-spacing: 0.24em; }
+  .road-card-title { font-size: clamp(1.05rem, 2.4vw, 1.35rem); }
+  .road-card-meta { font-size: 0.72rem; }
+  .road-card-pointer { bottom: -26px; }
+}

@@ -1,0 +1,125 @@
+{
+  "personaggio": "Iron Man",
+  "nome_reale": "Tony Stark",
+  "guida_lettura": [
+    {
+      "posizione": 1,
+      "fase": "Fase 1: Zero barriere — Origini moderne, ritmo accessibile e identità di Tony Stark",
+      "titolo_italiano": "Iron Man: Extremis",
+      "titolo_originale": "Iron Man: Extremis",
+      "autori": ["Warren Ellis", "Adi Granov"],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "È il punto d'ingresso moderno per eccellenza e ha ispirato direttamente il primo film del MCU. Spiega in modo chiarissimo chi è Tony Stark, cosa significa essere un genio futurista e come l'armatura diventi parte di lui senza chiedere pregresso.",
+      "copertina": "/comics/iron-man/1.jpg"
+    },
+    {
+      "posizione": 2,
+      "fase": "Fase 1: Zero barriere — Origini moderne, ritmo accessibile e identità di Tony Stark",
+      "titolo_italiano": "Iron Man: Il Segreto / Le Origini (Ultimate Iron Man o Tales of Suspense #39)",
+      "titolo_originale": "Tales of Suspense #39 / Iron Man: Enter the Mandarin",
+      "autori": ["Stan Lee", "Larry Lieber", "Don Heck", "Jack Kirby"],
+      "formato_consigliato": "Marvel Masterworks / Omnibus / Edizioni storiche",
+      "livello_difficolta": "Principiante",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Mostra il DNA del personaggio: il magnate delle armi ferito in prigionia che costruisce un'armatura per sopravvivere e cambiare rotta. Utile per capire la radice del conflitto tra tecnologia, responsabilità e fragilità fisica.",
+      "copertina": "/comics/iron-man/2.jpg"
+    },
+    {
+      "posizione": 3,
+      "fase": "Fase 1: Zero barriere — Origini moderne, ritmo accessibile e identità di Tony Stark",
+      "titolo_italiano": "Invincible Iron Man di Matt Fraction – Vol. 1: I Cinque Incubi",
+      "titolo_originale": "The Invincible Iron Man: The Five Nightmares",
+      "autori": ["Matt Fraction", "Salvador Larroca"],
+      "formato_consigliato": "Cartonato / Marvel Must-Have / Raccolta run",
+      "livello_difficolta": "Principiante assoluto",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Ha un ritmo elegante, contemporaneo e molto accessibile. Mostra Tony Stark in un momento di grande pressione in cui la sua tecnologia e le sue scelte tornano a bussare alla sua porta.",
+      "copertina": "/comics/iron-man/3.jpg"
+    },
+    {
+      "posizione": 4,
+      "fase": "Fase 2: Il mondo, i nemici e il peso della tecnologia",
+      "titolo_italiano": "Iron Man: Il Demone nella Bottiglia",
+      "titolo_originale": "The Demon in a Bottle",
+      "autori": ["David Michelinie", "Bob Layton", "John Romita Jr."],
+      "formato_consigliato": "Cartonato / Marvel Must-Have",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "È la storia che ha reso Tony Stark un personaggio umano e complesso ben oltre i pugni e i raggi repulsori. Affronta la sua dipendenza dall'alcol e la sensazione di perdere il controllo dietro la maschera.",
+      "copertina": "/comics/iron-man/4.jpg"
+    },
+    {
+      "posizione": 5,
+      "fase": "Fase 2: Il mondo, i nemici e il peso della tecnologia",
+      "titolo_italiano": "Iron Man: Guerra delle Armature",
+      "titolo_originale": "Armor Wars",
+      "autori": ["David Michelinie", "Bob Layton", "Mark D. Bright", "Barry Windsor-Smith"],
+      "formato_consigliato": "Cartonato / Omnibus / Raccolta classica",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": false,
+      "perche_leggerlo": "Quando Tony scopre che la sua tecnologia è stata rubata e finita in mani sbagliate, parte a caccia di chi la sta usando. È una saga compatta e tesa che definisce la sua etica di ingegnere e inventore.",
+      "copertina": "/comics/iron-man/5.jpg"
+    },
+    {
+      "posizione": 6,
+      "fase": "Fase 2: Il mondo, i nemici e il peso della tecnologia",
+      "titolo_italiano": "Iron Man: Il Fantasma nella Macchina / I Cinque Incubi – Proseguimento",
+      "titolo_originale": "The Invincible Iron Man: World's Most Wanted",
+      "autori": ["Matt Fraction", "Salvador Larroca"],
+      "formato_consigliato": "Cartonato / Raccolta run",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Approfondisce l'identità segreta, la mente di Tony e il rapporto con i comprimari chiave come Pepper Potts e James Rhodes, mantenendo un taglio moderno e scorrevole.",
+      "copertina": "/comics/iron-man/6.jpg"
+    },
+    {
+      "posizione": 7,
+      "fase": "Fase 3: Maturità, scelte scomode e grandi saghe",
+      "titolo_italiano": "Civil War (prospettiva di Tony Stark)",
+      "titolo_originale": "Civil War",
+      "autori": ["Mark Millar", "Steve McNiven"],
+      "formato_consigliato": "Cartonato / Marvel Must-Have / Omnibus",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Una volta conosciuto il lato più fragile e umano di Tony, questa saga mostra il suo volto più pragmatico, calcolatore e divisivo di fronte a una crisi che spacca la comunità supereroistica.",
+      "copertina": "/comics/iron-man/7.jpg"
+    },
+    {
+      "posizione": 8,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "Iron Man di Kurt Busiek e Sean Chen",
+      "titolo_originale": "Iron Man (Vol. 3) by Kurt Busiek & Sean Chen",
+      "autori": ["Kurt Busiek", "Sean Chen"],
+      "formato_consigliato": "Raccolta / Omnibus",
+      "livello_difficolta": "Intermedio",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Un ciclo equilibrato e classico nel senso migliore del termine: valorizza la lealtà, l'ingegno e la dimensione eroica di Tony Stark senza appesantire il lettore.",
+      "copertina": "/comics/iron-man/8.jpg"
+    },
+    {
+      "posizione": 9,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "Infamous Iron Man / Il ciclo di Brian Michael Bendis",
+      "titolo_originale": "Invincible Iron Man by Brian Michael Bendis",
+      "autori": ["Brian Michael Bendis", "David Marquez", "Stefano Caselli"],
+      "formato_consigliato": "Brossurato / Cartonato",
+      "livello_difficolta": "Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Esplora cosa significa il vuoto lasciato da Tony e come la sua eredità intellettuale e morale influenzi altri personaggi e il futuro stesso del personaggio.",
+      "copertina": "/comics/iron-man/9.jpg"
+    },
+    {
+      "posizione": 10,
+      "fase": "Fase 3: Maturità, dolore e grandi saghe",
+      "titolo_italiano": "The Invincible Iron Man (2022–2024) di Gerry Duggan",
+      "titolo_originale": "The Invincible Iron Man (2022) by Gerry Duggan",
+      "autori": ["Gerry Duggan", "Juan Frigeri"],
+      "formato_consigliato": "Brossurato / Cartonato",
+      "livello_difficolta": "Intermedio-Avanzato",
+      "conoscenze_pregresse_richieste": true,
+      "perche_leggerlo": "Chiude il percorso mostrando un Tony Stark contemporaneo alle prese con nuove minacce industriali, scelte estreme e con il bisogno di tornare all'essenza del proprio ruolo."
+    }
+  ]
+}

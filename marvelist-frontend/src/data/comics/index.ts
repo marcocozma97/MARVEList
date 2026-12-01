@@ -1,5 +1,9 @@
 import spiderMan from './spider-man.json';
 import spiderManImg from '../../assets/comics/spider-man.jpg';
+import ironMan from './iron-man.json';
+import ironManImg from '../../assets/comics/iron-man.webp';
+import captainAmerica from './captain-america.json';
+import captainAmericaImg from '../../assets/comics/captain-america.webp';
 
 export interface ComicEntry {
   posizione: number;
@@ -33,6 +37,18 @@ export const COMIC_CHARACTERS: ComicCharacter[] = [
     guide: spiderMan,
     image: spiderManImg,
     theme: { accent: '#e62429', accentRgb: '230, 36, 41', glow: 'rgba(30, 91, 214, 0.6)', badge: ['#e62429', '#1e5bd6'] },
+  },
+  {
+    id: 'iron-man',
+    guide: ironMan,
+    image: ironManImg,
+    theme: { accent: '#e8a317', accentRgb: '232, 163, 23', glow: 'rgba(196, 22, 28, 0.6)', badge: ['#b3121a', '#f2b705'] },
+  },
+  {
+    id: 'captain-america',
+    guide: captainAmerica,
+    image: captainAmericaImg,
+    theme: { accent: '#2f6fd6', accentRgb: '47, 111, 214', glow: 'rgba(214, 40, 40, 0.55)', badge: ['#1f4fa3', '#d62828'] },
   },
 ];
 

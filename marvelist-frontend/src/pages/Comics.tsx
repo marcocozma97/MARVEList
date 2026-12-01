@@ -219,8 +219,12 @@ const Comics = () => {
   const startedCharacters = COMIC_CHARACTERS.filter(c => c.guide.guida_lettura.some(e => (progress[comicKey(c.id, e)]?.percent ?? 0) > 0)).length;
   const badgeCharacter = COMIC_CHARACTERS.find(c => c.id === badge) ?? COMIC_CHARACTERS[0];
   const selected = COMIC_CHARACTERS.find(c => c.id === selectedId) ?? null;
+  const phaseKey = (fase: string) => fase.split(':')[0].trim();
   const phases = selected
-    ? [...new Set(selected.guide.guida_lettura.map(e => e.fase))].map(fase => ({ fase, entries: selected.guide.guida_lettura.filter(e => e.fase === fase) }))
+    ? [...new Set(selected.guide.guida_lettura.map(e => phaseKey(e.fase)))].map(key => {
+      const entries = selected.guide.guida_lettura.filter(e => phaseKey(e.fase) === key);
+      return { fase: entries[0].fase, entries };
+    })
     : [];
 
   return (
