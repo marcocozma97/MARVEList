@@ -3,7 +3,7 @@ import { Navigate } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import type { RootState } from '../store/store';
 import { comicService, type ComicProgressEntry, type ComicState } from '../services/comicService';
-import { COMIC_CHARACTERS, canSeeComics, comicKey, type ComicCharacter, type ComicEntry } from '../data/comics';
+import { COMIC_CHARACTERS, COMIC_GROUPS, canSeeComics, comicKey, type ComicCharacter, type ComicEntry } from '../data/comics';
 import { errorMessage } from '../utils/marathon';
 import { showFullTitle } from '../utils/fullTitle';
 import SlowLoader from '../components/SlowLoader';
@@ -17,6 +17,15 @@ const characterStats = (character: ComicCharacter, progress: ProgressMap) => {
   const read = entries.filter(e => (progress[comicKey(character.id, e)]?.percent ?? 0) >= 100).length;
   return { total: entries.length, read, fraction: entries.length ? read / entries.length : 0 };
 };
+
+const groupStats = (characters: ComicCharacter[], progress: ProgressMap) => {
+  const all = characters.map(c => characterStats(c, progress));
+  const total = all.reduce((sum, s) => sum + s.total, 0);
+  const read = all.reduce((sum, s) => sum + s.read, 0);
+  return { total, read, fraction: total ? read / total : 0 };
+};
+
+const ALL_BADGE = { name: 'Tutti i personaggi', image: null, badge: ['#e62429', '#f2b705'] as [string, string] };
 
 const ComicCard = ({ character, read, total, selected, dimmed, onSelect }: {
   character: ComicCharacter; read: number; total: number; selected: boolean; dimmed: boolean; onSelect: () => void;
@@ -70,20 +79,22 @@ const ComicCard = ({ character, read, total, selected, dimmed, onSelect }: {
   );
 };
 
-const ComicBadge = ({ character, fraction, read, total }: { character: ComicCharacter; fraction: number; read: number; total: number }) => (
+const ComicBadge = ({ name, image, badge, fraction, read, total }: {
+  name: string; image: string | null; badge: [string, string]; fraction: number; read: number; total: number;
+}) => (
   <span
     className={`comic-badge ${fraction >= 1 ? 'is-complete' : ''}`}
     style={{
-      '--badge-a': character.theme.badge[0],
-      '--badge-b': character.theme.badge[1],
+      '--badge-a': badge[0],
+      '--badge-b': badge[1],
       '--badge-color': fraction.toFixed(3),
     } as React.CSSProperties}
   >
-    <span className="comic-badge-shield" aria-hidden="true">
-      <img src={character.image} alt="" draggable={false} />
+    <span className={`comic-badge-shield ${image ? '' : 'is-all'}`} aria-hidden="true">
+      {image ? <img src={image} alt="" draggable={false} /> : '★'}
     </span>
     <span className="comic-badge-text">
-      <span className="comic-badge-name">{character.guide.personaggio}</span>
+      <span className="comic-badge-name">{name}</span>
       <span className="comic-badge-count">{read}/{total} letti{fraction >= 1 ? ' · completato' : ''}</span>
     </span>
   </span>
@@ -197,7 +208,7 @@ const Comics = () => {
     }
   };
 
-  const chooseBadge = async (id: string) => {
+  const chooseBadge = async (id: string | null) => {
     setChoosingBadge(false);
     const previous = badge;
     setBadge(id);
@@ -207,18 +218,25 @@ const Comics = () => {
 
   const select = (id: string) => {
     setSelectedId(prev => prev === id ? null : id);
+    setChoosingBadge(false);
     window.setTimeout(() => listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
   };
 
-  const allEntries = COMIC_CHARACTERS.flatMap(c => c.guide.guida_lettura.map(e => progress[comicKey(c.id, e)]));
+  const activeGroup = COMIC_GROUPS.find(g => g.id === badge) ?? null;
+  const visible = activeGroup ? COMIC_CHARACTERS.filter(c => c.group === activeGroup.id) : COMIC_CHARACTERS;
+  const allEntries = visible.flatMap(c => c.guide.guida_lettura.map(e => progress[comicKey(c.id, e)]));
   const readCount = allEntries.filter(p => (p?.percent ?? 0) >= 100).length;
   const readingCount = allEntries.filter(p => p && p.percent > 0 && p.percent < 100).length;
   const laterCount = allEntries.filter(p => p?.readLater && p.percent < 100).length;
   const totalComics = allEntries.length;
   const stats = Object.fromEntries(COMIC_CHARACTERS.map(c => [c.id, characterStats(c, progress)]));
-  const startedCharacters = COMIC_CHARACTERS.filter(c => c.guide.guida_lettura.some(e => (progress[comicKey(c.id, e)]?.percent ?? 0) > 0)).length;
-  const badgeCharacter = COMIC_CHARACTERS.find(c => c.id === badge) ?? COMIC_CHARACTERS[0];
-  const selected = COMIC_CHARACTERS.find(c => c.id === selectedId) ?? null;
+  const startedCharacters = visible.filter(c => c.guide.guida_lettura.some(e => (progress[comicKey(c.id, e)]?.percent ?? 0) > 0)).length;
+  const badgeInfo = activeGroup ?? ALL_BADGE;
+  const options = [
+    { id: null, info: ALL_BADGE, stats: groupStats(COMIC_CHARACTERS, progress) },
+    ...COMIC_GROUPS.map(g => ({ id: g.id as string | null, info: g, stats: groupStats(COMIC_CHARACTERS.filter(c => c.group === g.id), progress) })),
+  ];
+  const selected = visible.find(c => c.id === selectedId) ?? null;
   const phaseKey = (fase: string) => fase.split(':')[0].trim();
   const phases = selected
     ? [...new Set(selected.guide.guida_lettura.map(e => phaseKey(e.fase)))].map(key => {
@@ -244,16 +262,16 @@ const Comics = () => {
               className="comic-badge-button"
               onClick={() => setChoosingBadge(v => !v)}
               aria-expanded={choosingBadge}
-              title="Scegli il personaggio del badge"
+              title="Filtra per personaggio"
             >
-              {badgeCharacter && <ComicBadge character={badgeCharacter} {...stats[badgeCharacter.id]} />}
-              <span className="comic-badge-change">Cambia personaggio ▾</span>
+              <ComicBadge name={badgeInfo.name} image={badgeInfo.image} badge={badgeInfo.badge} {...groupStats(visible, progress)} />
+              <span className="comic-badge-change">Filtra per personaggio ▾</span>
             </button>
             {choosingBadge && (
               <div className="comic-badge-menu" role="menu">
-                {COMIC_CHARACTERS.map(c => (
-                  <button key={c.id} type="button" role="menuitemradio" aria-checked={c.id === badgeCharacter?.id} className="comic-badge-option" onClick={() => chooseBadge(c.id)}>
-                    <ComicBadge character={c} {...stats[c.id]} />
+                {options.map(o => (
+                  <button key={o.id ?? 'all'} type="button" role="menuitemradio" aria-checked={o.id === (activeGroup?.id ?? null)} className="comic-badge-option" onClick={() => chooseBadge(o.id)}>
+                    <ComicBadge name={o.info.name} image={o.info.image} badge={o.info.badge} {...o.stats} />
                   </button>
                 ))}
               </div>
@@ -263,12 +281,12 @@ const Comics = () => {
             <div className="stat-tile"><span className="stat-value text-accent">{readCount}<small>/{totalComics}</small></span><span className="stat-label">Fumetti letti</span></div>
             <div className="stat-tile"><span className="stat-value text-info-soft">{readingCount}</span><span className="stat-label">In lettura</span></div>
             <div className="stat-tile"><span className="stat-value text-gold">{laterCount}</span><span className="stat-label">Da leggere dopo</span></div>
-            <div className="stat-tile"><span className="stat-value">{startedCharacters}<small>/{COMIC_CHARACTERS.length}</small></span><span className="stat-label">Personaggi iniziati</span></div>
+            <div className="stat-tile"><span className="stat-value">{startedCharacters}<small>/{visible.length}</small></span><span className="stat-label">Personaggi iniziati</span></div>
           </div>
         </section>
 
         <div className="road-select comic-select" role="group" aria-label="Scegli un personaggio">
-          {COMIC_CHARACTERS.map(c => (
+          {visible.map(c => (
             <ComicCard
               key={c.id}
               character={c}

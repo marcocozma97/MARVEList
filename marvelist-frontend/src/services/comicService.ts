@@ -9,5 +9,5 @@ export const comicService = {
   update: async (comicKey: string, change: { percent?: number; readLater?: boolean }): Promise<ComicState> =>
     (await api.put(`/comics/progress/${comicKey}`, change)).data,
 
-  setBadge: async (character: string): Promise<ComicState> => (await api.put('/comics/badge', { character })).data,
+  setBadge: async (character: string | null): Promise<ComicState> => (await api.put('/comics/badge', { character })).data,
 };
