@@ -136,10 +136,12 @@ const Profile = () => {
   const minutesWatched = allMedia.reduce((total, media) => {
     const p = progressById[media.id];
     const seen = seenIds.includes(media.id);
-    if (media.type === 'FILM') return total + (seen ? (media.runtime ?? 120) : (p?.minutesWatched ?? 0));
+    // Le visioni in più contano: un film visto due volte vale il doppio, così ogni episodio rivisto
+    if (media.type === 'FILM') return total + (seen ? (media.runtime ?? 120) * Math.max(1, p?.seenCount ?? 1) : (p?.minutesWatched ?? 0));
     const episodes = seen ? (media.episodes ?? p?.watchedEpisodes.length ?? 0) : (p?.watchedEpisodes.length ?? 0);
+    const rewatchedEpisodes = Object.values(p?.episodeRewatches ?? {}).reduce((sum, n) => sum + n, 0);
     const partialMinutes = seen ? 0 : Object.values(p?.partialEpisodes ?? {}).reduce((sum, e) => sum + e.minutes, 0);
-    return total + episodes * 45 + partialMinutes;
+    return total + (episodes + rewatchedEpisodes) * 45 + partialMinutes;
   }, 0);
   const watchedParts = splitWatchTime(minutesWatched); // mesi, giorni, ore, minuti
 
@@ -276,8 +278,8 @@ const Profile = () => {
             <div className="stat-tile"><span className="stat-value text-info-soft">{userStats.pending}</span><span className="stat-label">In attesa di conferma</span></div>
           </div>
           <PendingUsers
-            onActivated={() => setUserStats(s => s && { ...s, active: s.active + 1, pending: Math.max(0, s.pending - 1) })}
-            onDeleted={() => setUserStats(s => s && { ...s, pending: Math.max(0, s.pending - 1) })}
+            onActivated={(n) => setUserStats(s => s && { ...s, active: s.active + n, pending: Math.max(0, s.pending - n) })}
+            onDeleted={(n) => setUserStats(s => s && { ...s, pending: Math.max(0, s.pending - n) })}
           />
         </section>
       )}

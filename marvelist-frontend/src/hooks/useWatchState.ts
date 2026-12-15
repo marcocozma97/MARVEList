@@ -62,12 +62,30 @@ export const useWatchState = () => {
     return next;
   });
 
+  const setSeenCount = (id: number, change: (count: number) => number) => setProgressById(prev => {
+    const current = prev[id];
+    return current ? { ...prev, [id]: { ...current, seenCount: change(current.seenCount ?? (current.seen ? 1 : 0)) } } : prev;
+  });
+
   const toggleSeen = async (id: number) => {
+    const willBeSeen = !seenItems.includes(id);
     setSeenItems(prev => toggleIn(prev, id));
+    setSeenCount(id, () => (willBeSeen ? 1 : 0));
     try {
       applyProgress([await mediaService.toggleSeen(id)]);
     } catch {
       setSeenItems(prev => toggleIn(prev, id));
+      mediaService.getProgress(id).then(p => applyProgress([p])).catch(() => {});
+    }
+  };
+
+  // "Rivisto": una visione in più o in meno di un titolo già visto
+  const rewatch = async (id: number, delta: 1 | -1) => {
+    setSeenCount(id, count => Math.max(1, count + delta));
+    try {
+      applyProgress([await mediaService.rewatch(id, delta)]);
+    } catch {
+      mediaService.getProgress(id).then(p => applyProgress([p])).catch(() => {});
     }
   };
 
@@ -99,7 +117,7 @@ export const useWatchState = () => {
   // "Guarda dopo" non ancora visto: il titolo resta visibile ma non conta nel completamento della fase
   const isSkipped = (id: number) => watchLaterItems.includes(id) && !seenItems.includes(id);
 
-  return { mediaList, seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isLoading, error, isSkipped, toggleSeen, toggleFavorite, toggleSeenPhase };
+  return { mediaList, seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isLoading, error, isSkipped, toggleSeen, rewatch, toggleFavorite, toggleSeenPhase };
 };
 
 export type WatchState = ReturnType<typeof useWatchState>;

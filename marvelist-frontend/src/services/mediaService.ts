@@ -40,6 +40,8 @@ export interface MediaProgress {
   minutesWatched: number;
   watchedEpisodes: number[];
   partialEpisodes?: Record<number, EpisodePartial>;
+  seenCount?: number; // volte in cui è stato visto per intero (0 se non visto)
+  episodeRewatches?: Record<number, number>; // volte in più per episodio (solo quelli rivisti)
 }
 
 export interface EpisodePartial { minutes: number; runtime: number }
@@ -64,6 +66,13 @@ export const mediaService = {
   // Clicca "visto" o "non visto" (il backend allinea anche minuti ed episodi)
   toggleSeen: async (mediaId: number): Promise<MediaProgress> => {
     const response = await api.post(`/media/${mediaId}/seen`);
+    return notifyProgressChanged(response.data);
+  },
+
+  // "Rivisto": una visione in più (1) o in meno (-1) del titolo intero o di un suo episodio
+  rewatch: async (mediaId: number, delta: 1 | -1, episode?: number): Promise<MediaProgress> => {
+    const url = episode ? `/media/${mediaId}/episodes/${episode}/rewatch` : `/media/${mediaId}/rewatch`;
+    const response = await api.post(url, { delta });
     return notifyProgressChanged(response.data);
   },
 

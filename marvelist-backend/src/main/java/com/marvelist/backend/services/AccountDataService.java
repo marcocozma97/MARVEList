@@ -106,7 +106,9 @@ public class AccountDataService {
                     p == null ? 0 : p.getMinutesWatched(),
                     episodes,
                     episodeRatings.getOrDefault(id, Map.of()),
-                    seenBefore.contains(id)));
+                    seenBefore.contains(id),
+                    p == null ? 0 : p.rewatchCount(),
+                    p == null ? Map.of() : new TreeMap<>(p.getEpisodeRewatches())));
         }
 
         List<MarathonData> marathons = marathonRepository.findAllByUserOrderByStartDateAscIdAsc(user).stream()
@@ -238,6 +240,16 @@ public class AccountDataService {
             boolean seriesComplete = total != null && progress.getWatchedEpisodes().size() >= total;
             if (filmComplete || seriesComplete) user.getSeenMedia().add(media);
         }
+        // Visioni in più: si tiene il numero più alto, solo su ciò che risulta visto
+        if (user.getSeenMedia().contains(media) && t.rewatches() != null) {
+            progress.setRewatches(Math.max(progress.rewatchCount(), Math.max(0, Math.min(9999, t.rewatches()))));
+        }
+        if (t.episodeRewatches() != null) {
+            t.episodeRewatches().forEach((ep, n) -> {
+                if (ep == null || n == null || n < 1 || !progress.getWatchedEpisodes().contains(ep)) return;
+                progress.getEpisodeRewatches().merge(ep, Math.min(9999, n), Math::max);
+            });
+        }
         progressRepository.save(progress);
 
         if (t.episodeRatings() != null && "SERIE_TV".equals(media.getType())) {
@@ -342,6 +354,21 @@ public class AccountDataService {
         purge(user.getId());
     }
 
+    // Cancella in un colpo tutte le richieste scelte: gli account già attivi non vengono toccati
+    @Transactional
+    public int deletePendingUsers(String officialEmail, List<Long> ids) {
+        if (!UserService.isOfficial(findUser(officialEmail))) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Riservato all'account di MARVEList");
+        }
+        if (ids == null || ids.isEmpty()) return 0;
+        List<Long> pending = userRepository.findAllById(ids).stream()
+                .filter(u -> Boolean.FALSE.equals(u.getEnabled()))
+                .map(User::getId)
+                .toList();
+        pending.forEach(this::purge);
+        return pending.size();
+    }
+
     private void purge(long id) {
         entityManager.flush();
         entityManager.clear();
@@ -357,6 +384,7 @@ public class AccountDataService {
         delete("comic_progress", "delete from comic_progress where user_id = ?", id);
         delete("watch_events", "delete from watch_events where user_id = ?", id);
         delete("user_progress_episodes", "delete from user_progress_episodes where progress_id in (select id from user_progress where user_id = ?)", id);
+        delete("user_progress_episode_rewatches", "delete from user_progress_episode_rewatches where progress_id in (select id from user_progress where user_id = ?)", id);
         delete("user_progress_partial_episodes", "delete from user_progress_partial_episodes where progress_id in (select id from user_progress where user_id = ?)", id);
         delete("user_progress", "delete from user_progress where user_id = ?", id);
         String items = "select i.id from marathon_items i join marathons m on m.id = i.marathon_id where m.user_id = ?";

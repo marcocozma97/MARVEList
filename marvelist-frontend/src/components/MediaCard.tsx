@@ -1,23 +1,26 @@
 import { useNavigate } from 'react-router-dom';
 import type { MediaItem } from '../services/mediaService';
 import MediaPoster from './MediaPoster';
+import SeenCircle from './SeenCircle';
 import { isFullyOut, isUpcoming, releaseLabel } from '../utils/upcoming';
 import { showFullTitle } from '../utils/fullTitle';
 
 interface MediaCardProps {
   media: MediaItem;
   seen?: boolean;
+  seenCount?: number; // volte in cui è stato visto: da 2 in su compare "x2" nel cerchio
   favorite?: boolean;
   watchLater?: boolean; // "Guarda dopo": bordo giallo attorno alla locandina
   seenBefore?: boolean;
   rating?: number | null;
   progress?: number | null; // 0-100, per la watchlist
   onToggleSeen?: () => void;
+  onRewatch?: (delta: 1 | -1) => void;
   onToggleFavorite?: () => void;
 }
 
 // Card locandina in stile "vetro": titolo sopra la sfumatura, cuore a sinistra, cerchio visto a destra
-const MediaCard = ({ media, seen = false, favorite = false, watchLater = false, seenBefore = false, rating, progress, onToggleSeen, onToggleFavorite }: MediaCardProps) => {
+const MediaCard = ({ media, seen = false, seenCount, favorite = false, watchLater = false, seenBefore = false, rating, progress, onToggleSeen, onRewatch, onToggleFavorite }: MediaCardProps) => {
   const navigate = useNavigate();
   const open = () => navigate(`/media/${media.id}`);
   // Titolo non ancora uscito: fascia "IN ARRIVO" e niente cerchio visto/barra di avanzamento
@@ -55,13 +58,12 @@ const MediaCard = ({ media, seen = false, favorite = false, watchLater = false, 
       )}
 
       {onToggleSeen && !upcoming && isFullyOut(media) && (
-        <button
-          type="button"
-          className={`seen-circle ${seen ? 'active' : ''}`}
-          onClick={onToggleSeen}
-          aria-pressed={seen}
-          aria-label={seen ? 'Segna come non visto' : 'Segna come visto'}
-          title={seen ? 'Segna come non visto' : 'Segna come visto'}
+        <SeenCircle
+          count={seen ? Math.max(1, seenCount ?? 1) : 0}
+          onMarkSeen={onToggleSeen}
+          onUnmark={onToggleSeen}
+          onRewatch={delta => onRewatch?.(delta)}
+          subject={media.type === 'FILM' ? 'il film' : 'la serie'}
         />
       )}
 

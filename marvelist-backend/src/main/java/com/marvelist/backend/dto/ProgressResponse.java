@@ -25,4 +25,6 @@ public class ProgressResponse {
     private Integer minutesWatched;
     private List<Integer> watchedEpisodes;
     private Map<Integer, EpisodePartial> partialEpisodes;
+    private int seenCount; // volte in cui è stato visto per intero (0 se non visto)
+    private Map<Integer, Integer> episodeRewatches; // volte in più per episodio (solo quelli rivisti)
 }

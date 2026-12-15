@@ -8,6 +8,7 @@ import { tmdbService, type TmdbDetails } from '../services/tmdbService';
 import { POSTER_PLACEHOLDER } from '../utils/poster';
 import { shortenOverview } from '../utils/progress';
 import ShieldRating from '../components/ShieldRating';
+import SeenCircle from '../components/SeenCircle';
 import MediaPoster from '../components/MediaPoster';
 import Community from '../components/Community';
 import { episodeAirDate, formatDay, isEpisodeOut, isFullyOut, isUpcoming, releaseLabel } from '../utils/upcoming';
@@ -166,8 +167,16 @@ const MediaDetail = () => {
 
   const toggleSeen = async () => {
     if (!progress) return;
-    setProgress({ ...progress, seen: !progress.seen });
+    setProgress({ ...progress, seen: !progress.seen, seenCount: progress.seen ? 0 : 1 });
     try { applyServer(await mediaService.toggleSeen(dbMedia.id)); }
+    catch { setProgress(progress); }
+  };
+
+  // "Rivisto": una visione in più o in meno del film o dell'intera serie
+  const rewatch = async (delta: 1 | -1) => {
+    if (!progress) return;
+    setProgress({ ...progress, seenCount: Math.max(1, (progress.seenCount ?? 1) + delta) });
+    try { applyServer(await mediaService.rewatch(dbMedia.id, delta)); }
     catch { setProgress(progress); }
   };
 
@@ -241,7 +250,7 @@ const MediaDetail = () => {
     if (!progress) return;
     const previous = progress;
     const request = ++progressRequest.current;
-    setProgress({ ...progress, watchedEpisodes: episodes, seen: totalEpisodes > 0 && episodes.length >= totalEpisodes });
+    setProgress({ ...progress, watchedEpisodes: episodes, episodeRewatches: Object.fromEntries(Object.entries(progress.episodeRewatches ?? {}).filter(([ep]) => episodes.includes(Number(ep)))) , seen: totalEpisodes > 0 && episodes.length >= totalEpisodes });
     try {
       const saved = await mediaService.updateProgress(dbMedia.id, { watchedEpisodes: episodes });
       if (request === progressRequest.current) applyServer(saved);
@@ -297,13 +306,13 @@ const MediaDetail = () => {
           {/* In alto a destra: cerchio "visto" e X per tornare indietro */}
           <div className="detail-top-actions">
             {progress && !upcoming && fullyOut && (
-              <button
-                type="button"
-                className={`seen-circle seen-circle-lg ${progress.seen ? 'active' : ''}`}
-                onClick={toggleSeen}
-                aria-pressed={progress.seen}
-                aria-label={progress.seen ? 'Segna come non visto' : 'Segna come visto'}
-                title={progress.seen ? 'Segna come non visto' : 'Segna come visto'}
+              <SeenCircle
+                large
+                count={progress.seen ? Math.max(1, progress.seenCount ?? 1) : 0}
+                onMarkSeen={toggleSeen}
+                onUnmark={toggleSeen}
+                onRewatch={rewatch}
+                subject={isFilm ? 'il film' : 'la serie'}
               />
             )}
             <button type="button" className="close-btn" onClick={close} aria-label="Chiudi e torna indietro" title="Chiudi">×</button>
@@ -474,6 +483,7 @@ const MediaDetail = () => {
                           <div className="episodes-grid">
                             {Array.from({ length: totalEpisodes }, (_, i) => i + 1).map(ep => {
                               const isWatched = watchedEpisodes.includes(ep);
+                              const epCount = isWatched ? 1 + (progress?.episodeRewatches?.[ep] ?? 0) : 0;
                               const partial = progress?.partialEpisodes?.[ep];
                               const partialPct = !isWatched && partial?.runtime ? Math.max(4, Math.min(96, Math.round((partial.minutes / partial.runtime) * 100))) : 0;
                               const epRating = episodeRatings[ep];
@@ -486,10 +496,11 @@ const MediaDetail = () => {
                                   to={`/media/${dbMedia.id}/episodes/${ep}`}
                                   className={`ep-box ${isWatched ? 'watched' : ''} ${partialPct ? 'is-partial' : ''} ${epRating ? 'rated' : ''} ${out ? '' : 'is-unaired'}`}
                                   style={partialPct ? { '--partial': `${partialPct}%` } as React.CSSProperties : undefined}
-                                  aria-label={`Episodio ${ep}${out ? '' : `, ${outLabel}`}${isWatched ? ', visto' : ''}${partial && !isWatched ? `, visti ${partial.minutes} minuti su ${partial.runtime}` : ''}${epRating ? `, voto ${epRating}` : ''}: apri la scheda`}
+                                  aria-label={`Episodio ${ep}${out ? '' : `, ${outLabel}`}${isWatched ? (epCount > 1 ? `, visto ${epCount} volte` : ', visto') : ''}${partial && !isWatched ? `, visti ${partial.minutes} minuti su ${partial.runtime}` : ''}${epRating ? `, voto ${epRating}` : ''}: apri la scheda`}
                                   title={!out ? `Episodio ${ep}: ${outLabel}` : epRating ? `Il tuo voto: ${String(epRating).replace('.', ',')}` : `Apri l'episodio ${ep}`}
                                 >
                                   {ep}
+                                  {epCount > 1 && <span className="ep-box-count" aria-hidden="true">x{epCount > 99 ? '99+' : epCount}</span>}
                                   {!out && date && <span className="ep-box-date">{formatDay(date, { day: 'numeric', month: 'short' })}</span>}
                                 </Link>
                               );

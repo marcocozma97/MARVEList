@@ -135,6 +135,20 @@ public class MediaController {
         return ResponseEntity.ok(mediaService.rateEpisode(authentication.getName(), mediaId, episode, request.getRating()));
     }
 
+    // "Rivisto": una visione in più (delta 1) o in meno (delta -1) del titolo intero o di un episodio
+    public record RewatchRequest(int delta) {}
+
+    @PostMapping("/{mediaId}/rewatch")
+    public ResponseEntity<ProgressResponse> rewatch(@PathVariable Long mediaId, @RequestBody RewatchRequest request, Authentication authentication) {
+        return ResponseEntity.ok(mediaService.changeRewatch(authentication.getName(), mediaId, null, request.delta()));
+    }
+
+    @PostMapping("/{mediaId}/episodes/{episode}/rewatch")
+    public ResponseEntity<ProgressResponse> rewatchEpisode(@PathVariable Long mediaId, @PathVariable Integer episode,
+                                                           @RequestBody RewatchRequest request, Authentication authentication) {
+        return ResponseEntity.ok(mediaService.changeRewatch(authentication.getName(), mediaId, episode, request.delta()));
+    }
+
     @PutMapping("/{id}/sync")
     public ResponseEntity<String> syncTmdb(@PathVariable Long id, @RequestParam Long tmdbId, @RequestParam String posterPath,
                                            @RequestParam(required = false) Integer runtime,

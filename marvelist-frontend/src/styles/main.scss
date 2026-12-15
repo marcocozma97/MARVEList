@@ -1863,6 +1863,81 @@ $stop-dot: 14px;
   &.active::after { font-size: 1rem; }
 }
 
+// Visto più volte: "x2" bianco al posto della spunta, ridotto dall'SVG per stare sempre nel cerchio
+.seen-circle.active.has-count::after { content: none; }
+.seen-count {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  text {
+    fill: #fff;
+    font-family: inherit;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+}
+
+// Menu del cerchio "visto": rivisto, una visione in meno, non visto
+.seen-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1090;
+  width: min(260px, calc(100vw - 16px));
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(18, 18, 18, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.75);
+  animation: seen-menu-in 0.16s var(--ease-out);
+}
+@keyframes seen-menu-in { from { opacity: 0; transform: translateY(-4px) scale(0.98); } }
+.seen-menu-title {
+  margin: 2px 6px 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  strong { color: var(--text-light); }
+}
+.seen-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-light);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+  small { display: block; font-size: 0.74rem; font-weight: 400; color: var(--text-muted); }
+  &:hover, &:focus-visible { background: rgba(255, 255, 255, 0.08); outline: none; }
+  &:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+  &.is-primary .seen-menu-icon { background: var(--accent); border-color: var(--accent); color: #fff; }
+  &.is-danger { color: #ff8a8a; }
+}
+.seen-menu-icon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
 // =========================================================================
 // DETTAGLIO FILM / SERIE
 // =========================================================================
@@ -5527,6 +5602,19 @@ $jv-blue: #38bdf8;
   }
   &.watched.rated::after { color: #fff7c2; }
 }
+// Episodio visto più volte: "x2" piccolo in basso a destra
+.ep-box-count {
+  position: absolute;
+  right: 4px;
+  bottom: 2px;
+  max-width: calc(100% - 8px);
+  overflow: hidden;
+  font-size: 0.58rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
 .episodes-hint { margin-top: 10px; font-size: 0.8rem; }
 
 .episode-body { align-items: flex-start; }
@@ -6803,7 +6891,24 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   border: 1px solid var(--border-color);
   background: var(--card-bg);
 }
-.pending-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pending-row.is-selected { border-color: rgba(var(--accent-rgb), 0.55); background: rgba(var(--accent-rgb), 0.06); }
+.pending-check { flex: 0 0 auto; }
+.pending-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 200px; }
+.pending-bulk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border-color);
+  &.has-selection { border-style: solid; border-color: rgba(var(--accent-rgb), 0.45); }
+}
+.pending-select-all { font-size: 0.9rem; font-weight: 600; }
+.pending-bulk-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pending-count { font-size: 0.85rem; color: var(--text-muted); }
 .pending-name { font-weight: 700; }
 .pending-email { color: var(--text-light); font-size: 0.9rem; overflow-wrap: anywhere; }
 .pending-warning { color: #ffd479; font-size: 0.8rem; }

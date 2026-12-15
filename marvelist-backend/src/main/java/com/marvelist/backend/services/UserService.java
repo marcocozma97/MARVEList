@@ -88,6 +88,19 @@ public class UserService {
         userRepository.save(user);
     }
 
+    // Attiva in un colpo tutte le richieste scelte: quelle già attive vengono saltate
+    @Transactional
+    public int activatePendingUsers(String email, List<Long> ids) {
+        requireOfficial(email);
+        if (ids == null || ids.isEmpty()) return 0;
+        List<User> users = userRepository.findAllById(ids).stream()
+                .filter(u -> Boolean.FALSE.equals(u.getEnabled()))
+                .toList();
+        users.forEach(u -> u.setEnabled(true));
+        userRepository.saveAll(users);
+        return users.size();
+    }
+
     private void requireOfficial(String email) {
         if (!isOfficial(findUser(email))) {
             throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Riservato all'account di MARVEList");

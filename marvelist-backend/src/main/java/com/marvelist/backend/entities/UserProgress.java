@@ -48,11 +48,31 @@ public class UserProgress {
     @MapKeyColumn(name = "episode_number")
     private Map<Integer, EpisodePartial> partialEpisodes = new HashMap<>();
 
+    // Volte in più in cui un film (o una serie senza numero di episodi) è stato rivisto: visto 3 volte = 2
+    @Builder.Default
+    private Integer rewatches = 0;
+
+    // Volte in più in cui ogni episodio è stato rivisto; la serie intera conta quanto il suo episodio meno rivisto
+    @Builder.Default
+    @ElementCollection
+    @CollectionTable(name = "user_progress_episode_rewatches", joinColumns = @JoinColumn(name = "progress_id"))
+    @MapKeyColumn(name = "episode_number")
+    @Column(name = "rewatches")
+    private Map<Integer, Integer> episodeRewatches = new HashMap<>();
+
     // Ultimo aggiornamento dei progressi (episodi, minuti, visto): ordina "Continua a guardare"
     private Instant updatedAt;
 
     // Un film iniziato o una serie con almeno un episodio visto
     public boolean isStarted() {
         return (minutesWatched != null && minutesWatched > 0) || !watchedEpisodes.isEmpty() || !partialEpisodes.isEmpty();
+    }
+
+    public int rewatchCount() {
+        return rewatches == null ? 0 : rewatches;
+    }
+
+    public int episodeRewatchCount(int episode) {
+        return episodeRewatches.getOrDefault(episode, 0);
     }
 }

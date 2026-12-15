@@ -5,6 +5,7 @@ import type { RootState } from '../store/store';
 import { mediaService, type MediaItem, type MediaProgress } from '../services/mediaService';
 import { tmdbService, type TmdbDetails, type TmdbEpisode } from '../services/tmdbService';
 import ShieldRating from '../components/ShieldRating';
+import SeenCircle from '../components/SeenCircle';
 import Community from '../components/Community';
 import { episodeAirDate, formatDay, isEpisodeOut, isUpcoming, releaseLabel } from '../utils/upcoming';
 import { seasonNumber, seriesTitle } from '../utils/community';
@@ -98,6 +99,7 @@ const EpisodeDetail = () => {
   const season = seasonNumber(media.title);
   const show = series.name || seriesTitle(media.title);
   const watched = progress?.watchedEpisodes.includes(episode) ?? false;
+  const watchCount = watched ? 1 + (progress?.episodeRewatches?.[episode] ?? 0) : 0;
   const rating = ratings[episode] ?? null;
   const name = details?.name && !/^Episodio \d+$/i.test(details.name) ? details.name : `Episodio ${episode}`;
   const overview = details?.overview?.trim();
@@ -110,7 +112,7 @@ const EpisodeDetail = () => {
     if (!progress) return;
     const previous = progress;
     const request = ++progressRequest.current;
-    setProgress({ ...progress, watchedEpisodes: episodes, seen: total > 0 && episodes.length >= total });
+    setProgress({ ...progress, watchedEpisodes: episodes, episodeRewatches: Object.fromEntries(Object.entries(progress.episodeRewatches ?? {}).filter(([ep]) => episodes.includes(Number(ep)))) , seen: total > 0 && episodes.length >= total });
     try {
       const saved = await mediaService.updateProgress(media.id, { watchedEpisodes: episodes });
       if (request === progressRequest.current) setProgress(saved);
@@ -123,6 +125,21 @@ const EpisodeDetail = () => {
     if (!progress) return;
     const list = progress.watchedEpisodes;
     saveEpisodes(watched ? list.filter(e => e !== episode) : [...list, episode].sort((a, b) => a - b));
+  };
+
+  // "Rivisto": una visione in più o in meno dell'episodio
+  const rewatch = async (delta: 1 | -1) => {
+    if (!progress) return;
+    const previous = progress;
+    const request = ++progressRequest.current;
+    const extra = Math.max(0, (progress.episodeRewatches?.[episode] ?? 0) + delta);
+    setProgress({ ...progress, episodeRewatches: { ...progress.episodeRewatches, [episode]: extra } });
+    try {
+      const saved = await mediaService.rewatch(media.id, delta, episode);
+      if (request === progressRequest.current) setProgress(saved);
+    } catch {
+      if (request === progressRequest.current) setProgress(previous);
+    }
   };
 
   const runtime = details?.runtime || series.episode_run_time?.find(r => r > 0) || null;
@@ -183,13 +200,13 @@ const EpisodeDetail = () => {
         <section className="detail-panel" aria-labelledby="episode-title">
           <div className="detail-top-actions">
             {progress && episodeOut && (
-              <button
-                type="button"
-                className={`seen-circle seen-circle-lg ${watched ? 'active' : ''}`}
-                onClick={toggleWatched}
-                aria-pressed={watched}
-                aria-label={watched ? 'Segna come non visto' : 'Segna come visto'}
-                title={watched ? 'Segna come non visto' : 'Segna come visto'}
+              <SeenCircle
+                large
+                count={watchCount}
+                onMarkSeen={toggleWatched}
+                onUnmark={toggleWatched}
+                onRewatch={rewatch}
+                subject="l'episodio"
               />
             )}
             <button type="button" className="close-btn" onClick={close} aria-label="Chiudi e torna alla stagione" title="Chiudi">×</button>
@@ -220,7 +237,7 @@ const EpisodeDetail = () => {
                 {details?.runtime ? <span className="chip">{formatDuration(details.runtime)}</span> : null}
                 {tmdbVote && <span className="chip chip-gold">★ {tmdbVote} TMDB</span>}
                 {episodeOut && <MarvelistVote rating={marvelist ? (marvelist.episodes[episode] ?? { average: null, count: 0 }) : null} />}
-                {watched && <span className="chip chip-success">✔ Visto</span>}
+                {watched && <span className="chip chip-success">✔ Visto{watchCount > 1 ? ` ${watchCount} volte` : ''}</span>}
                 {rating !== null && <span className="chip">Il tuo voto: {String(rating).replace('.', ',')}</span>}
               </div>
 

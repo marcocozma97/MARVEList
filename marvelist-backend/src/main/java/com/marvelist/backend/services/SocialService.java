@@ -69,12 +69,15 @@ public class SocialService {
                 UserProgress p = progressById.get(media.getId());
                 if ("FILM".equals(media.getType())) {
                     if (isSeen) moviesSeen++;
-                    minutes += isSeen ? (media.getRuntime() != null ? media.getRuntime() : 120)
+                    minutes += isSeen ? (media.getRuntime() != null ? media.getRuntime() : 120) * (1L + (p != null ? p.rewatchCount() : 0))
                             : (p != null && p.getMinutesWatched() != null ? p.getMinutesWatched() : 0);
                 } else {
                     if (isSeen) seriesSeen++;
                     int watchedEps = p != null ? p.getWatchedEpisodes().size() : 0;
                     minutes += 45L * (isSeen ? (media.getEpisodes() != null ? media.getEpisodes() : watchedEps) : watchedEps);
+                    if (p != null) {
+                        minutes += 45L * p.getEpisodeRewatches().values().stream().mapToInt(Integer::intValue).sum();
+                    }
                     if (!isSeen && p != null) {
                         minutes += p.getPartialEpisodes().values().stream().mapToInt(e -> e.getMinutes() == null ? 0 : e.getMinutes()).sum();
                     }

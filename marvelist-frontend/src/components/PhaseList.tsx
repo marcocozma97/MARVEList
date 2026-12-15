@@ -20,7 +20,7 @@ const PhaseList = ({ groups, watch, forceOpen = false, emptyText = 'Nessun titol
   const [savedPhases, setOpenPhases] = usePageState<string[] | null>(memoryKey ?? null, null);
   const openPhases = savedPhases && new Set(savedPhases);
   const phases = [...groups.keys()];
-  const { seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isSkipped, toggleSeen, toggleFavorite, toggleSeenPhase } = watch;
+  const { seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isSkipped, toggleSeen, rewatch, toggleFavorite, toggleSeenPhase } = watch;
 
   const isOpen = (phase: string) => forceOpen || (openPhases ? openPhases.has(phase) : phase === phases[0]);
   const togglePhase = (phase: string) => {
@@ -98,7 +98,9 @@ const PhaseList = ({ groups, watch, forceOpen = false, emptyText = 'Nessun titol
                       seenBefore={seenBeforeItems.includes(media.id)}
                       rating={progressById[media.id]?.rating}
                       progress={seenItems.includes(media.id) ? 100 : getProgressPercent(media, progressById[media.id]) || null}
+                      seenCount={progressById[media.id]?.seenCount}
                       onToggleSeen={() => toggleSeen(media.id)}
+                      onRewatch={delta => rewatch(media.id, delta)}
                       onToggleFavorite={() => toggleFavorite(media.id)}
                     />
                   ))}

@@ -80,6 +80,10 @@ export const userService = {
 
   deletePendingUser: async (id: number): Promise<void> => { await api.delete(`/users/me/pending-users/${id}`); },
 
+  activatePendingUsers: async (ids: number[]): Promise<number> => (await api.post('/users/me/pending-users/activate', { ids })).data.count,
+
+  deletePendingUsers: async (ids: number[]): Promise<number> => (await api.post('/users/me/pending-users/delete', { ids })).data.count,
+
   getTopTen: async (): Promise<TopTens> => (await api.get('/users/me/top-ten')).data,
 
   confirmTopTen: async (order: number[]): Promise<TopTens> => (await api.put('/users/me/top-ten', { order })).data,

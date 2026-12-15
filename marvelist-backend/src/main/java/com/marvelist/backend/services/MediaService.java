@@ -44,6 +44,8 @@ public class MediaService {
     private final WatchEventRepository watchEventRepository;
     private final TopTenService topTenService;
 
+    private static final int MAX_REWATCHES = 9999;
+
     public List<Media> getAllMedia() {
         return mediaRepository.findAllBySortOrderIsNotNullOrderBySortOrderAsc();
     }
@@ -79,6 +81,7 @@ public class MediaService {
         }
         progress.getPartialEpisodes().clear();
 
+        pruneRewatches(user, media, progress);
         userRepository.save(user);
         progress.setUpdatedAt(Instant.now());
         progressRepository.save(progress);
@@ -225,6 +228,7 @@ public class MediaService {
         if (completed) user.getSeenMedia().add(media);
         else user.getSeenMedia().remove(media);
 
+        pruneRewatches(user, media, progress);
         userRepository.save(user);
         progress.setUpdatedAt(Instant.now());
         progressRepository.save(progress);
@@ -259,6 +263,7 @@ public class MediaService {
                 user.getSeenMedia().remove(media);
                 progress.setMinutesWatched(0);
             }
+            pruneRewatches(user, media, progress);
             return progress;
         }).toList();
 
@@ -302,12 +307,50 @@ public class MediaService {
             else user.getSeenMedia().remove(media);
         }
 
+        pruneRewatches(user, media, progress);
         userRepository.save(user);
         progress.setUpdatedAt(Instant.now());
         progressRepository.save(progress);
         syncMarathons(user, media, wasSeen, before, progress);
         recordWatch(user, media, wasSeen, before, progress);
         topTenService.ratingChanged(user);
+    }
+
+    // --- RIVISTO ---
+    // Una visione in più (delta = 1) o in meno (delta = -1) di un titolo già visto o di un suo episodio.
+    // La serie intera si rivede rivedendo tutti i suoi episodi: così serie ed episodi restano coerenti.
+    @Transactional
+    public ProgressResponse changeRewatch(String userEmail, Long mediaId, Integer episode, int delta) {
+        if (delta != 1 && delta != -1) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Variazione non valida");
+        }
+        User user = findUser(userEmail);
+        Media media = findMedia(mediaId);
+        UserProgress progress = findOrCreateProgress(user, media);
+
+        if (episode == null) {
+            if (!user.getSeenMedia().contains(media)) {
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Segna prima \"" + media.getTitle() + "\" come visto");
+            }
+            if (countsAsWhole(media)) {
+                progress.setRewatches(Math.max(0, Math.min(MAX_REWATCHES, progress.rewatchCount() + delta)));
+            } else if (delta > 0 || seenCount(user, media, progress) > 1) {
+                for (int ep = 1; ep <= media.getEpisodes(); ep++) {
+                    setEpisodeRewatches(progress, ep, progress.episodeRewatchCount(ep) + delta);
+                }
+            }
+        } else {
+            if (!progress.getWatchedEpisodes().contains(episode)) {
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Segna prima l'episodio " + episode + " come visto");
+            }
+            setEpisodeRewatches(progress, episode, progress.episodeRewatchCount(episode) + delta);
+        }
+
+        progressRepository.save(progress);
+        if (delta > 0) {
+            watchEventRepository.save(WatchEvent.builder().user(user).media(media).watchedAt(Instant.now()).build());
+        }
+        return toResponse(user, media, progress);
     }
 
     @Transactional
@@ -340,6 +383,7 @@ public class MediaService {
         if (complete) user.getSeenMedia().add(media);
         else user.getSeenMedia().remove(media);
 
+        pruneRewatches(user, media, progress);
         userRepository.save(user);
         progress.setUpdatedAt(Instant.now());
         progressRepository.save(progress);
@@ -417,7 +461,33 @@ public class MediaService {
                 .minutesWatched(progress.getMinutesWatched() == null ? 0 : progress.getMinutesWatched())
                 .watchedEpisodes(progress.getWatchedEpisodes().stream().sorted().toList())
                 .partialEpisodes(new TreeMap<>(progress.getPartialEpisodes()))
+                .seenCount(seenCount(user, media, progress))
+                .episodeRewatches(new TreeMap<>(progress.getEpisodeRewatches()))
                 .build();
+    }
+
+    // Volte in cui il titolo è stato visto per intero: per una serie, quante volte è stato visto il suo episodio meno rivisto
+    private int seenCount(User user, Media media, UserProgress progress) {
+        if (!user.getSeenMedia().contains(media)) return 0;
+        if (countsAsWhole(media)) return 1 + progress.rewatchCount();
+        return 1 + IntStream.rangeClosed(1, media.getEpisodes()).map(progress::episodeRewatchCount).min().orElse(0);
+    }
+
+    // Film, o serie di cui non si conosce il numero di episodi: le visioni si contano sul titolo intero
+    private static boolean countsAsWhole(Media media) {
+        return !"SERIE_TV".equals(media.getType()) || media.getEpisodes() == null || media.getEpisodes() < 1;
+    }
+
+    // Le visioni in più restano solo su ciò che è ancora segnato come visto
+    private static void pruneRewatches(User user, Media media, UserProgress progress) {
+        if (!user.getSeenMedia().contains(media)) progress.setRewatches(0);
+        progress.getEpisodeRewatches().keySet().retainAll(progress.getWatchedEpisodes());
+    }
+
+    private static void setEpisodeRewatches(UserProgress progress, int episode, int value) {
+        int rewatches = Math.max(0, Math.min(MAX_REWATCHES, value));
+        if (rewatches == 0) progress.getEpisodeRewatches().remove(episode);
+        else progress.getEpisodeRewatches().put(episode, rewatches);
     }
 
     // Per la "Top 10 visti della settimana": film appena segnato come visto o nuovi episodi visti.

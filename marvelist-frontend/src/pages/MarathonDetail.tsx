@@ -12,6 +12,8 @@ import SlowLoader from '../components/SlowLoader';
 import { formatDuration } from '../utils/duration';
 
 const unitKey = (u: Pick<MarathonUnit, 'mediaId' | 'episode'>) => `${u.mediaId}-${u.episode ?? 'film'}`;
+// Un episodio apre la sua scheda, non quella della serie
+const unitLink = (u: Pick<MarathonUnit, 'mediaId' | 'episode'>) => (u.episode ? `/media/${u.mediaId}/episodes/${u.episode}` : `/media/${u.mediaId}`);
 
 const MarathonDetail = () => {
   const { id } = useParams<{ id: string }>();
@@ -192,11 +194,11 @@ const MarathonDetail = () => {
                           <span className="check-box" aria-hidden="true" />
                           <span className="visually-hidden">Segna come {unit.done ? 'da vedere' : 'visto'}: {unit.title}{unit.episode ? `, episodio ${unit.episode}` : ''}</span>
                         </label>
-                        <Link to={`/media/${unit.mediaId}`} className="day-unit-thumb" tabIndex={-1} aria-hidden="true">
+                        <Link to={unitLink(unit)} className="day-unit-thumb" tabIndex={-1} aria-hidden="true">
                           {unit.posterPath ? <img src={getPosterUrl(unit.posterPath, 'w92') ?? ''} alt="" loading="lazy" /> : <PosterFallback title={unit.title} />}
                         </Link>
                         <div className="day-unit-info">
-                          <Link to={`/media/${unit.mediaId}`} className="day-unit-title">{unit.title}</Link>
+                          <Link to={unitLink(unit)} className="day-unit-title">{unit.title}</Link>
                           <span className="day-unit-meta">
                             {unit.type === 'FILM'
                               ? `Film${unit.runtime ? ` · ${formatDuration(unit.runtime)}` : ''}`

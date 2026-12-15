@@ -67,6 +67,20 @@ public class UserController {
         return ResponseEntity.noContent().build();
     }
 
+    public record PendingIdsRequest(java.util.List<Long> ids) {}
+
+    public record PendingBulkResponse(int count) {}
+
+    @PostMapping("/me/pending-users/activate")
+    public ResponseEntity<PendingBulkResponse> activatePendingUsers(@RequestBody PendingIdsRequest request, Authentication authentication) {
+        return ResponseEntity.ok(new PendingBulkResponse(userService.activatePendingUsers(authentication.getName(), request.ids())));
+    }
+
+    @PostMapping("/me/pending-users/delete")
+    public ResponseEntity<PendingBulkResponse> deletePendingUsers(@RequestBody PendingIdsRequest request, Authentication authentication) {
+        return ResponseEntity.ok(new PendingBulkResponse(accountDataService.deletePendingUsers(authentication.getName(), request.ids())));
+    }
+
     @GetMapping("/me/top-ten")
     public ResponseEntity<TopTenService.TopTens> getTopTen(Authentication authentication) {
         return ResponseEntity.ok(topTenService.get(authentication.getName()));
