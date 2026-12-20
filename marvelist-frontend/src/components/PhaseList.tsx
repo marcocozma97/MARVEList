@@ -2,6 +2,7 @@ import type { MediaItem } from '../services/mediaService';
 import type { WatchState } from '../hooks/useWatchState';
 import { getProgressPercent } from '../utils/progress';
 import MediaCard from './MediaCard';
+import SeenCircle from './SeenCircle';
 import { usePageState } from '../hooks/usePageMemory';
 import { isUpcoming } from '../utils/upcoming';
 
@@ -20,7 +21,7 @@ const PhaseList = ({ groups, watch, forceOpen = false, emptyText = 'Nessun titol
   const [savedPhases, setOpenPhases] = usePageState<string[] | null>(memoryKey ?? null, null);
   const openPhases = savedPhases && new Set(savedPhases);
   const phases = [...groups.keys()];
-  const { seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isSkipped, toggleSeen, rewatch, toggleFavorite, toggleSeenPhase } = watch;
+  const { seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isSkipped, toggleSeen, rewatch, toggleFavorite, toggleSeenPhase, rewatchPhase } = watch;
 
   const isOpen = (phase: string) => forceOpen || (openPhases ? openPhases.has(phase) : phase === phases[0]);
   const togglePhase = (phase: string) => {
@@ -44,6 +45,10 @@ const PhaseList = ({ groups, watch, forceOpen = false, emptyText = 'Nessun titol
         const seenCount = released.filter(m => seenItems.includes(m.id)).length;
         const total = available.length;
         const allSeen = total > 0 && seenCount + skippedCount === total;
+        // Volte in cui la fase è stata vista per intero: quante volte è stato visto il suo titolo meno rivisto
+        const phaseCount = allSeen && seenCount > 0
+          ? Math.min(...released.filter(m => seenItems.includes(m.id)).map(m => Math.max(1, progressById[m.id]?.seenCount ?? 1)))
+          : allSeen ? 1 : 0;
         const seenPercent = total ? (seenCount / total) * 100 : 0;
         const skippedPercent = total ? (skippedCount / total) * 100 : 0;
         const open = isOpen(phase);
@@ -60,20 +65,23 @@ const PhaseList = ({ groups, watch, forceOpen = false, emptyText = 'Nessun titol
               </button>
               {/* Anello che si riempie con la percentuale vista; a fase completa si accende e compare la spunta */}
               {released.length > 0 && (
-                <button
-                  type="button"
-                  className={`phase-watch-all ${allSeen ? 'active' : ''} ${bulkPhase === phase ? 'is-busy' : ''}`}
+                <SeenCircle
+                  className={`phase-watch-all ${bulkPhase === phase ? 'is-busy' : ''}`}
                   style={{ '--p': `${Math.round(seenPercent + skippedPercent)}%` } as React.CSSProperties}
-                  onClick={() => toggleSeenPhase(phase, released)}
                   disabled={bulkPhase === phase}
-                  aria-pressed={allSeen}
-                  aria-label={allSeen ? `Segna tutti i titoli di "${phase}" come non visti` : `Segna tutti i titoli di "${phase}" come visti`}
-                  title={allSeen ? 'Segna tutti i titoli del gruppo come non visti' : 'Segna tutti i titoli del gruppo come visti'}
+                  count={phaseCount}
+                  onMarkSeen={() => toggleSeenPhase(phase, released)}
+                  onUnmark={() => toggleSeenPhase(phase, released)}
+                  onRewatch={delta => rewatchPhase(phase, released, delta)}
+                  subject={`tutta "${phase}"`}
+                  feminine
+                  markLabel={`Segna tutti i titoli di "${phase}" come visti`}
+                  unmarkHint="tutti i titoli tornano da vedere"
                 >
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path className="phase-watch-check" d="M6 12.5l4 4 8-9" />
                   </svg>
-                </button>
+                </SeenCircle>
               )}
               <button type="button" className="phase-toggle" onClick={() => togglePhase(phase)} aria-hidden="true" tabIndex={-1}>
                 <svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6" /></svg>

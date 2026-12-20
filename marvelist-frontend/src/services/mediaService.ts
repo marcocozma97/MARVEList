@@ -76,6 +76,12 @@ export const mediaService = {
     return notifyProgressChanged(response.data);
   },
 
+  // "Rivista" un'intera fase: una visione in più o in meno a ogni titolo già visto
+  rewatchBulk: async (mediaIds: number[], delta: 1 | -1): Promise<MediaProgress[]> => {
+    const response = await api.post('/media/bulk-rewatch', { mediaIds, delta });
+    return notifyProgressChanged(response.data);
+  },
+
   // Presa visione di un'intera fase (seen=false la azzera: voti e preferiti restano)
   setSeenBulk: async (mediaIds: number[], seen: boolean): Promise<MediaProgress[]> => {
     const response = await api.post('/media/bulk-seen', { mediaIds, seen });

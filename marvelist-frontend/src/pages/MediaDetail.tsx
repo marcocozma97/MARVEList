@@ -313,6 +313,7 @@ const MediaDetail = () => {
                 onUnmark={toggleSeen}
                 onRewatch={rewatch}
                 subject={isFilm ? 'il film' : 'la serie'}
+                feminine={!isFilm}
               />
             )}
             <button type="button" className="close-btn" onClick={close} aria-label="Chiudi e torna indietro" title="Chiudi">×</button>

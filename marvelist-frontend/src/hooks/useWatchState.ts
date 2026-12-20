@@ -114,10 +114,24 @@ export const useWatchState = () => {
     }
   };
 
+  // "Rivista" l'intera fase: una visione in più o in meno a ogni titolo
+  const rewatchPhase = async (phase: string, items: MediaItem[], delta: 1 | -1) => {
+    const ids = items.map(m => m.id);
+    setBulkPhase(phase);
+    ids.forEach(id => setSeenCount(id, count => Math.max(1, count + delta)));
+    try {
+      applyProgress(await mediaService.rewatchBulk(ids, delta));
+    } catch {
+      mediaService.getAllProgress().then(applyProgress).catch(() => {});
+    } finally {
+      setBulkPhase(null);
+    }
+  };
+
   // "Guarda dopo" non ancora visto: il titolo resta visibile ma non conta nel completamento della fase
   const isSkipped = (id: number) => watchLaterItems.includes(id) && !seenItems.includes(id);
 
-  return { mediaList, seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isLoading, error, isSkipped, toggleSeen, rewatch, toggleFavorite, toggleSeenPhase };
+  return { mediaList, seenItems, favoriteItems, watchLaterItems, seenBeforeItems, progressById, bulkPhase, isLoading, error, isSkipped, toggleSeen, rewatch, toggleFavorite, toggleSeenPhase, rewatchPhase };
 };
 
 export type WatchState = ReturnType<typeof useWatchState>;

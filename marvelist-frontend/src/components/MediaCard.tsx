@@ -64,6 +64,7 @@ const MediaCard = ({ media, seen = false, seenCount, favorite = false, watchLate
           onUnmark={onToggleSeen}
           onRewatch={delta => onRewatch?.(delta)}
           subject={media.type === 'FILM' ? 'il film' : 'la serie'}
+          feminine={media.type !== 'FILM'}
         />
       )}
 

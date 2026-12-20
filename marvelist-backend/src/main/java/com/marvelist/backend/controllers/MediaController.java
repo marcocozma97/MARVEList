@@ -143,6 +143,13 @@ public class MediaController {
         return ResponseEntity.ok(mediaService.changeRewatch(authentication.getName(), mediaId, null, request.delta()));
     }
 
+    public record BulkRewatchRequest(List<Long> mediaIds, int delta) {}
+
+    @PostMapping("/bulk-rewatch")
+    public ResponseEntity<List<ProgressResponse>> rewatchBulk(@RequestBody BulkRewatchRequest request, Authentication authentication) {
+        return ResponseEntity.ok(mediaService.changeRewatchBulk(authentication.getName(), request.mediaIds(), request.delta()));
+    }
+
     @PostMapping("/{mediaId}/episodes/{episode}/rewatch")
     public ResponseEntity<ProgressResponse> rewatchEpisode(@PathVariable Long mediaId, @PathVariable Integer episode,
                                                            @RequestBody RewatchRequest request, Authentication authentication) {

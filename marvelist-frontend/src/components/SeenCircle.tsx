@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 
 interface SeenCircleProps {
@@ -8,6 +8,14 @@ interface SeenCircleProps {
   onRewatch: (delta: 1 | -1) => void;  // una visione in più o in meno
   large?: boolean;
   subject?: string;                    // "il film", "la serie", "l'episodio"
+  feminine?: boolean;                  // "rivista", "non vista" (serie, fase)
+  // Per usarlo su un altro pulsante (es. presa visione della fase): classi, stile e contenuto propri
+  className?: string;
+  style?: CSSProperties;
+  disabled?: boolean;
+  markLabel?: string;                  // etichetta quando non è ancora visto
+  unmarkHint?: string;                 // sotto "Segna come non visto"
+  children?: ReactNode;                // contenuto del pulsante quando non compare il numero
 }
 
 const times = (n: number) => (n === 1 ? '1 volta' : `${n} volte`);
@@ -33,11 +41,15 @@ const SeenCount = ({ count }: { count: number }) => {
 };
 
 // Cerchio "visto": al primo tocco segna come visto; se è già visto chiede se l'hai rivisto o se va tolto
-const SeenCircle = ({ count, onMarkSeen, onUnmark, onRewatch, large = false, subject = 'il titolo' }: SeenCircleProps) => {
+const SeenCircle = ({
+  count, onMarkSeen, onUnmark, onRewatch, large = false, subject = 'il titolo', feminine = false,
+  className, style, disabled = false, markLabel = 'Segna come visto', unmarkHint, children
+}: SeenCircleProps) => {
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   const seen = count > 0;
+  const end = feminine ? 'a' : 'o';
 
   // Menu sotto il cerchio (o sopra, se in fondo allo schermo), sempre dentro la finestra
   useLayoutEffect(() => {
@@ -107,23 +119,25 @@ const SeenCircle = ({ count, onMarkSeen, onUnmark, onRewatch, large = false, sub
   };
 
   const label = seen
-    ? `Visto ${times(count)}: segna come rivisto o come non visto`
-    : 'Segna come visto';
+    ? `Vist${end} ${times(count)}: segna come rivist${end} o come non vist${end}`
+    : markLabel;
 
   return (
     <>
       <button
         ref={buttonRef}
         type="button"
-        className={`seen-circle ${large ? 'seen-circle-lg' : ''} ${seen ? 'active' : ''} ${count > 1 ? 'has-count' : ''}`}
+        className={`${className ?? `seen-circle ${large ? 'seen-circle-lg' : ''}`} ${seen ? 'active' : ''} ${count > 1 ? 'has-count' : ''}`}
+        style={style}
+        disabled={disabled}
         onClick={click}
         aria-pressed={seen}
         aria-haspopup={seen ? 'menu' : undefined}
         aria-expanded={seen ? open : undefined}
         aria-label={label}
-        title={seen ? `Visto ${times(count)}` : 'Segna come visto'}
+        title={seen ? `Vist${end} ${times(count)}` : markLabel}
       >
-        {count > 1 && <SeenCount count={count} />}
+        {count > 1 ? <SeenCount count={count} /> : children}
       </button>
 
       {open && createPortal(
@@ -131,17 +145,17 @@ const SeenCircle = ({ count, onMarkSeen, onUnmark, onRewatch, large = false, sub
           <p className="seen-menu-title">Hai visto {subject} <strong>{times(count)}</strong></p>
           <button type="button" role="menuitem" className="seen-menu-item is-primary" onClick={() => choose(() => onRewatch(1))}>
             <span className="seen-menu-icon" aria-hidden="true">↻</span>
-            <span>L'ho rivisto <small>diventa x{count + 1}</small></span>
+            <span>L'ho rivist{end} <small>diventa x{count + 1}</small></span>
           </button>
           {count > 1 && (
             <button type="button" role="menuitem" className="seen-menu-item" onClick={() => choose(() => onRewatch(-1))}>
               <span className="seen-menu-icon" aria-hidden="true">−</span>
-              <span>Una visione in meno <small>{count - 1 > 1 ? `torna x${count - 1}` : 'visto una volta'}</small></span>
+              <span>Una visione in meno <small>{count - 1 > 1 ? `torna x${count - 1}` : `vist${end} una volta`}</small></span>
             </button>
           )}
           <button type="button" role="menuitem" className="seen-menu-item is-danger" onClick={() => choose(onUnmark)}>
             <span className="seen-menu-icon" aria-hidden="true">✕</span>
-            <span>Segna come non visto <small>{count > 1 ? 'azzera anche le visioni' : 'toglie il visto'}</small></span>
+            <span>Segna come non vist{end} <small>{unmarkHint ?? (count > 1 ? 'azzera anche le visioni' : 'toglie il visto')}</small></span>
           </button>
         </div>,
         document.body

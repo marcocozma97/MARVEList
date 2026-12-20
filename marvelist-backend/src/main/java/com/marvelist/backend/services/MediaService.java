@@ -332,13 +332,7 @@ public class MediaService {
             if (!user.getSeenMedia().contains(media)) {
                 throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Segna prima \"" + media.getTitle() + "\" come visto");
             }
-            if (countsAsWhole(media)) {
-                progress.setRewatches(Math.max(0, Math.min(MAX_REWATCHES, progress.rewatchCount() + delta)));
-            } else if (delta > 0 || seenCount(user, media, progress) > 1) {
-                for (int ep = 1; ep <= media.getEpisodes(); ep++) {
-                    setEpisodeRewatches(progress, ep, progress.episodeRewatchCount(ep) + delta);
-                }
-            }
+            applyWholeRewatch(user, media, progress, delta);
         } else {
             if (!progress.getWatchedEpisodes().contains(episode)) {
                 throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Segna prima l'episodio " + episode + " come visto");
@@ -351,6 +345,36 @@ public class MediaService {
             watchEventRepository.save(WatchEvent.builder().user(user).media(media).watchedAt(Instant.now()).build());
         }
         return toResponse(user, media, progress);
+    }
+
+    // "Rivista" un'intera fase: una visione in più o in meno a ogni titolo già visto.
+    // Come la presa visione della fase, non conta tra i "più visti della settimana"
+    @Transactional
+    public List<ProgressResponse> changeRewatchBulk(String userEmail, List<Long> mediaIds, int delta) {
+        if (delta != 1 && delta != -1) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Variazione non valida");
+        }
+        User user = findUser(userEmail);
+        List<UserProgress> progresses = mediaRepository.findAllById(mediaIds == null ? List.of() : mediaIds).stream()
+                .filter(media -> user.getSeenMedia().contains(media))
+                .map(media -> {
+                    UserProgress progress = findOrCreateProgress(user, media);
+                    applyWholeRewatch(user, media, progress, delta);
+                    return progress;
+                })
+                .toList();
+        progressRepository.saveAll(progresses);
+        return progresses.stream().map(p -> toResponse(user, p.getMedia(), p)).toList();
+    }
+
+    private void applyWholeRewatch(User user, Media media, UserProgress progress, int delta) {
+        if (countsAsWhole(media)) {
+            progress.setRewatches(Math.max(0, Math.min(MAX_REWATCHES, progress.rewatchCount() + delta)));
+        } else if (delta > 0 || seenCount(user, media, progress) > 1) {
+            for (int ep = 1; ep <= media.getEpisodes(); ep++) {
+                setEpisodeRewatches(progress, ep, progress.episodeRewatchCount(ep) + delta);
+            }
+        }
     }
 
     @Transactional
