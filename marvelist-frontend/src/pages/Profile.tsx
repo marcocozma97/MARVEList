@@ -290,13 +290,16 @@ const Profile = () => {
           <h2 className="section-title">Le tue maratone</h2>
           {marathons.length > 0 && <span className="section-hint">{marathons.length} {marathons.length === 1 ? 'maratona' : 'maratone'}</span>}
         </div>
-        <div className="marathon-grid">
+        <div className="marathon-create-wrap">
           <Link to="/marathons/new" className="marathon-card marathon-card-create">
             <span className="marathon-create-icon" aria-hidden="true">+</span>
             <span className="marathon-create-label">Crea la tua maratona</span>
             <span className="marathon-create-hint">Scegli i titoli, le date e il ritmo: al calendario pensiamo noi</span>
           </Link>
+        </div>
 
+        {marathons.length > 0 && (
+        <div className="marathon-row" aria-label="Le tue maratone">
           {marathons.map(m => {
             const percent = m.totalUnits ? Math.round((m.doneUnits / m.totalUnits) * 100) : 0;
             const bg = getBackgroundUrl(m.background);
@@ -323,6 +326,7 @@ const Profile = () => {
             );
           })}
         </div>
+        )}
       </section>
 
       {/* CONTINUA A GUARDARE (watchlist automatica) */}

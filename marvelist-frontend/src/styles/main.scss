@@ -2997,14 +2997,30 @@ $snap-cycle: 3.6s;
 // =========================================================================
 // MARATONE
 // =========================================================================
-// Card delle maratone grandi come le locandine della Timeline (2:3, stessa griglia)
-.marathon-grid {
+// "Crea la tua maratona": card larga come prima, sopra l'elenco
+.marathon-create-wrap { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+
+// Maratone grandi come le locandine, in una riga che scorre: sul telefono se ne vedono tre, poi si scorre
+.marathon-row {
+  --row-gap: 18px;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-  gap: 18px;
-  @media (max-width: 767.98px) { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 12px; }
-  @media (max-width: 575.98px) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  @media (max-width: 359.98px) { gap: 8px; }
+  grid-auto-flow: column;
+  grid-auto-columns: min(170px, calc((100% - 2 * var(--row-gap)) / 3));
+  gap: var(--row-gap);
+  margin-top: 16px;
+  padding: 4px 2px 12px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  > * { scroll-snap-align: start; }
+  // Card strette (tre per schermo sul telefono): titolo su due righe, stato e percentuale uno sotto l'altro, date nella scheda
+  @media (max-width: 575.98px) {
+    --row-gap: 10px;
+    .marathon-card-content { padding: 8px 8px 12px; gap: 5px; h3 { font-size: 0.8rem; letter-spacing: 0.3px; -webkit-line-clamp: 2; margin: 0; } }
+    .marathon-card-dates { display: none; }
+    .marathon-card-footer { flex-direction: column-reverse; align-items: flex-start; gap: 4px; .chip { padding: 2px 6px; font-size: 0.6rem; } }
+    .marathon-card-percent { font-size: 0.95rem; line-height: 1; }
+  }
 }
 
 .marathon-card {
@@ -3052,7 +3068,7 @@ $snap-cycle: 3.6s;
   background: linear-gradient(to top, rgba(10, 4, 4, 0.95) 0%, rgba(10, 4, 4, 0.7) 45%, rgba(10, 4, 4, 0.05) 80%);
   h3 {
     font-family: 'Anton', sans-serif;
-    font-size: clamp(0.95rem, 3.6vw, 1.15rem);
+    font-size: clamp(0.8rem, 3.2vw, 1.15rem);
     line-height: 1.15;
     letter-spacing: 0.5px;
     text-transform: uppercase;
@@ -3093,7 +3109,10 @@ $snap-cycle: 3.6s;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 14px 10px;
+  aspect-ratio: auto;
+  min-height: 160px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
   text-align: center;
   border: 2px dashed rgba(var(--accent-rgb), 0.45);
   background: rgba(var(--accent-rgb), 0.05);
@@ -3101,8 +3120,8 @@ $snap-cycle: 3.6s;
   &:hover { border-style: solid; background: rgba(var(--accent-rgb), 0.1); }
 }
 .marathon-create-icon {
-  width: 48px;
-  height: 48px;
+  width: 52px;
+  height: 52px;
   display: grid;
   place-items: center;
   border-radius: 50%;
@@ -3113,8 +3132,8 @@ $snap-cycle: 3.6s;
   transition: transform 0.35s var(--ease-spring);
 }
 .marathon-card-create:hover .marathon-create-icon { transform: rotate(90deg) scale(1.05); }
-.marathon-create-label { font-family: 'Anton', sans-serif; font-size: clamp(0.95rem, 3.6vw, 1.1rem); line-height: 1.15; letter-spacing: 0.5px; text-transform: uppercase; }
-.marathon-create-hint { font-size: 0.72rem; line-height: 1.35; color: var(--text-muted); max-width: 230px; }
+.marathon-create-label { font-family: 'Anton', sans-serif; font-size: 1.2rem; letter-spacing: 1px; text-transform: uppercase; }
+.marathon-create-hint { font-size: 0.8rem; color: var(--text-muted); max-width: 230px; }
 
 // --- Form ---
 .back-link {
