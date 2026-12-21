@@ -6,7 +6,7 @@ import { NOTIFICATIONS_READ_EVENT, notificationService, type NotificationItem, t
 import { fullDate, timeAgo } from '../utils/community';
 import { getPosterUrl } from '../utils/poster';
 import Avatar from '../components/Avatar';
-import doomImg from '../assets/roadto/doom.png';
+import doomImg from '../assets/roadto/doom-secret-wars.png';
 
 const ICONS: Record<NotificationType, string> = {
   FOLLOW: '＋', LIKE: '♥', REPLY: '↩', NEW_MEDIA: '★', RELEASE_30: '⏳', RELEASE_7: '⏳', RELEASE_1: '⏳', RELEASED: '▶', EPISODE_OUT: '▶', NICKNAME: '✎', JAIRVIS_OFFLINE: '⚡', APP_AVAILABLE: '↓', TOP_TEN_FEATURE: '🏆', TOP_TEN: '🏆', TOP_TEN_SPLIT: '🏆', ROAD_SECRET_WARS: '⚔'

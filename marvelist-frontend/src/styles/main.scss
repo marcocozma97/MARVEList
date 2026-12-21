@@ -5288,10 +5288,17 @@ $jv-blue: #38bdf8;
 .road-card-meta { font-size: 0.8rem; color: rgba(255, 255, 255, 0.7); }
 .road-card-countdown { font-size: 0.75rem; font-weight: 700; color: var(--accent); }
 
-// Road to Secret Wars: arancione che sfuma nel rosso
+// Road to Secret Wars: le sfumature del logo, dal bordeaux al rosso, all'arancione e all'oro
+$secret-wars-gradient: linear-gradient(90deg, #7a1306, #d42a0a 35%, #f25a14 65%, #ffc23d);
 .road-secretwars {
-  .road-card-progress span { background: linear-gradient(90deg, #dc2626, #f97316); }
-  .road-card-title { background: linear-gradient(90deg, #fdba74, #f97316 45%, #ef4444); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .road-card-bg {
+    background:
+      radial-gradient(circle at 50% 36%, rgba(255, 150, 40, 0.5), transparent 52%),
+      radial-gradient(circle at 50% 100%, #c0230a, transparent 68%),
+      linear-gradient(180deg, #2a0703, #080101);
+  }
+  .road-card-kicker { color: #ffc23d; }
+  .road-card-progress span { background: $secret-wars-gradient; box-shadow: 0 0 10px rgba(242, 90, 20, 0.8); }
 }
 
 // Conto alla rovescia nell'intestazione del percorso
@@ -5312,7 +5319,7 @@ $jv-blue: #38bdf8;
   padding: 8px 10px 6px;
   border-radius: var(--radius-sm);
   border: 1px solid rgba(var(--accent-rgb), 0.4);
-  background: linear-gradient(160deg, rgba(var(--accent-rgb), 0.18), rgba(220, 38, 38, 0.14));
+  background: linear-gradient(160deg, rgba(255, 194, 61, 0.14), rgba(var(--accent-rgb), 0.18) 45%, rgba(122, 19, 6, 0.35));
 }
 .road-countdown-value { font-family: 'Anton', sans-serif; font-size: 1.6rem; line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
 .road-countdown-unit { margin-top: 3px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-text); }
@@ -6918,8 +6925,8 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 .install-guide-btn { padding: 9px 16px; font-size: 0.9rem; }
 .notif-type-app { background: var(--accent); color: #fff; }
 .notif-app { object-fit: cover; border-radius: 10px; }
-.notif-type-road { background: linear-gradient(135deg, #f97316, #dc2626); color: #fff; }
-.notif-road { object-fit: cover; object-position: center 15%; border-radius: 10px; background: radial-gradient(circle at 50% 40%, rgba(249, 115, 22, 0.55), #450a0a); }
+.notif-type-road { background: linear-gradient(135deg, #ffc23d, #f25a14 45%, #b3200a); color: #fff; }
+.notif-road { object-fit: cover; object-position: center 12%; border-radius: 10px; background: radial-gradient(circle at 50% 40%, rgba(242, 90, 20, 0.6), #3a0904); }
 
 // Informativa sulla privacy
 .privacy-page {

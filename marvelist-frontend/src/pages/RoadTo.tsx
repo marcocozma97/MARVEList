@@ -3,7 +3,7 @@ import { useWatchState } from '../hooks/useWatchState';
 import type { MediaItem } from '../services/mediaService';
 import { groupByPhase } from '../utils/ordering';
 import PhaseList from '../components/PhaseList';
-import doomImg from '../assets/roadto/doom.png';
+import doomImg from '../assets/roadto/doom-secret-wars.png';
 import thanosImg from '../assets/roadto/thano.png';
 import spidermanImg from '../assets/roadto/spiderman.png';
 
@@ -64,7 +64,7 @@ const ROADS: Road[] = [
     hero: 'Doctor Doom',
     tagline: 'Tutto quello che serve prima di Avengers: Secret Wars',
     image: doomImg,
-    theme: { accent: '#f97316', accentText: '#fdba74', accentRgb: '249, 115, 22', glow: '#991b1b' },
+    theme: { accent: '#f25a14', accentText: '#ffc23d', accentRgb: '242, 90, 20', glow: '#7a1306' },
     countdown: { to: SECRET_WARS_DATE, label: 'Avengers: Secret Wars' },
     // I titoli segnati "doomsday" nel marvel_data.json (il segno è rimasto quello della vecchia Road to Doomsday)
     pick: list => list.filter(m => m.doomsday === true),
