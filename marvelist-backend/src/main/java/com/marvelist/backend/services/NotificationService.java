@@ -84,6 +84,18 @@ public class NotificationService {
         System.out.println("--- ANNUNCIO DELLA ROAD TO SECRET WARS INVIATO A " + created.size() + " UTENTI ---");
     }
 
+    @EventListener(ApplicationReadyEvent.class)
+    @Transactional
+    public void announceTop100Once() {
+        if (notificationRepository.existsByType(TOP_100_FEATURE)) return;
+        List<Notification> created = userRepository.findAll().stream()
+                .filter(User::isEnabled)
+                .map(user -> system(user, TOP_100_FEATURE, null, null))
+                .toList();
+        notificationRepository.saveAll(created);
+        System.out.println("--- ANNUNCIO DELLE TOP 100 INVIATO A " + created.size() + " UTENTI ---");
+    }
+
     @Transactional
     public void notifyJairvisOffline(Collection<String> emails) {
         Instant since = Instant.now().minus(Duration.ofHours(24));
