@@ -16,6 +16,7 @@ import News from './pages/News';
 import Timeline from './pages/Timeline';
 import RoadTo from './pages/RoadTo';
 import CommunityPage from './pages/CommunityPage';
+import Top100 from './pages/Top100';
 const Comics = lazy(() => import('./pages/Comics'));
 import Profile from './pages/Profile';
 import ScrollTopButton from './components/ScrollTopButton';
@@ -66,6 +67,7 @@ const Shell = () => {
           <Route path="/timeline" element={<Timeline />} />
           <Route path="/road-to" element={<RoadTo />} />
           <Route path="/community" element={<CommunityPage />} />
+          <Route path="/community/top-100/:kind" element={<Top100 />} />
           <Route path="/fumetti" element={<Suspense fallback={<SlowLoader />}><Comics /></Suspense>} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/privacy" element={<Privacy />} />

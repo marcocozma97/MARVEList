@@ -8,6 +8,7 @@ import { availableFrom, episodeAirDate, formatDay, isUpcoming, todayIso } from '
 import TopList, { TopPoster as Poster } from '../components/TopList';
 import SlowLoader from '../components/SlowLoader';
 import { showFullTitle } from '../utils/fullTitle';
+import { TOP100_TITLES, top100Items, type Top100Kind } from '../utils/top100';
 
 const MAX_RELEASES = 12;
 const RECENT_TITLE_DAYS = 30;   // film e serie usciti nell'ultimo mese
@@ -89,7 +90,7 @@ const ReleaseRow = ({ items, empty }: { items: Release[]; empty: string }) => (
 const CommunityPage = () => {
   const isAuthenticated = useSelector((state: RootState) => state.auth.isAuthenticated);
   const [media, setMedia] = useState<MediaItem[]>([]);
-  const [rankings, setRankings] = useState<Rankings>({ topWatched: [], topRated: [], updatedAt: null });
+  const [rankings, setRankings] = useState<Rankings>({ topWatched: [], topRated: [], top100: [], updatedAt: null });
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -97,7 +98,7 @@ const CommunityPage = () => {
     let active = true;
     Promise.all([
       mediaService.getAllMedia(),
-      communityService.getRankings().catch((): Rankings => ({ topWatched: [], topRated: [], updatedAt: null })),
+      communityService.getRankings().catch((): Rankings => ({ topWatched: [], topRated: [], top100: [], updatedAt: null })),
     ]).then(([all, ranks]) => {
       if (!active) return;
       setMedia(all);
@@ -133,6 +134,17 @@ const CommunityPage = () => {
     { key: 'rated-films', title: 'Top 10 film più votati', hint: ratedHint, items: ofType(ratedItems, 'FILM'), empty: 'Ancora nessun film con almeno 5 voti: vota con gli scudi i film che hai visto!' },
     { key: 'rated-series', title: 'Top 10 serie TV più votate', hint: ratedHint, items: ofType(ratedItems, 'SERIE_TV'), empty: 'Ancora nessuna serie con almeno 5 voti: vota con gli scudi le serie che hai visto!' },
   ];
+  // Top 100: qui solo i primi 10, poi la card "Continua a vedere" apre la classifica intera
+  const TOP100_SECTIONS = (['films', 'series'] as Top100Kind[]).map(kind => {
+    const all = top100Items(rankings, byId, kind);
+    return {
+      key: `top100-${kind}`,
+      title: TOP100_TITLES[kind],
+      all,
+      empty: kind === 'films' ? 'Ancora nessun film votato: vota con gli scudi i film che hai visto!' : 'Ancora nessuna serie votata: vota con gli scudi le serie che hai visto!',
+      to: `/community/top-100/${kind}`,
+    };
+  });
 
   return (
     <div className="container page community-page">
@@ -164,6 +176,15 @@ const CommunityPage = () => {
             <span className="section-hint">{hint}</span>
           </div>
           <TopList items={items} label={title} empty={empty} />
+        </section>
+      ))}
+      {TOP100_SECTIONS.map(({ key, title, all, empty, to }) => (
+        <section key={key} className="profile-section">
+          <div className="section-heading">
+            <h2 className="section-title">{title}</h2>
+            <span className="section-hint">Tutti i voti degli utenti, dal primo al centesimo posto</span>
+          </div>
+          <TopList items={all.slice(0, 10)} label={title} empty={empty} more={{ to, label: all.length > 10 ? `Tutti i ${all.length} posti` : 'Classifica completa' }} />
         </section>
       ))}
     </div>

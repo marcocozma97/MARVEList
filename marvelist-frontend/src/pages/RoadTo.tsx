@@ -214,10 +214,13 @@ const RoadCard = ({ road, count, seen, selected, dimmed, onSelect }: {
         <span className="road-card-footer">
           <span className="road-card-kicker">Road to</span>
           <span className="road-card-title">{road.title.replace(/^Road to /, '')}</span>
-          <span className="road-card-meta">{count} titoli · {percent}% visto</span>
-          {countdown && !countdown.done && (
-            <span className="road-card-countdown">⏳ {countdown.days} {countdown.days === 1 ? 'giorno' : 'giorni'} a Secret Wars</span>
-          )}
+          {/* I giorni mancanti stanno a destra, sulla stessa riga: i testi restano alla stessa altezza in tutte le card */}
+          <span className="road-card-meta-row">
+            <span className="road-card-meta">{count} titoli · {percent}% visto</span>
+            {countdown && !countdown.done && (
+              <span className="road-card-countdown" title={`Mancano ${countdown.days} giorni a ${road.countdown!.label}`}>⏳ {countdown.days}<span className="road-card-countdown-long"> {countdown.days === 1 ? 'giorno' : 'giorni'}</span><span className="road-card-countdown-short" aria-hidden="true">g</span></span>
+            )}
+          </span>
           <span className="road-card-progress"><span style={{ width: `${percent}%` }} /></span>
         </span>
       </span>

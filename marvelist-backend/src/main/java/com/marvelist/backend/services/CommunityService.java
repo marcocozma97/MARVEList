@@ -13,9 +13,12 @@ import org.springframework.transaction.annotation.Transactional;
 import java.time.Duration;
 import java.time.Instant;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 // Voto MARVEList (media dei voti di tutti gli utenti) e classifiche della pagina Community
 @Service
@@ -25,10 +28,12 @@ public class CommunityService {
     static final int TOP_SIZE = 10;
     static final Duration WEEK = Duration.ofDays(7);
     static final long MIN_VOTES = 5; // voti minimi per entrare nella Top 10 più votati
+    static final int TOP_100 = 100;
 
     private final UserProgressRepository progressRepository;
     private final EpisodeRatingRepository episodeRatingRepository;
     private final WatchEventRepository watchEventRepository;
+    private final TmdbService tmdbService;
 
     public record Rating(Double average, long count) {}
 
@@ -39,9 +44,10 @@ public class CommunityService {
     public record TopRated(Long mediaId, double average, long count, String type) {}
 
     // Classifiche ricalcolate ogni 24 ore: tutti vedono la stessa versione fino al prossimo aggiornamento
-    public record Rankings(List<TopWatched> topWatched, List<TopRated> topRated, Instant updatedAt) {}
+    // top100: Top 100 film e Top 100 serie TV Marvel con tutti i voti degli utenti (anche un solo voto)
+    public record Rankings(List<TopWatched> topWatched, List<TopRated> topRated, List<TopRated> top100, Instant updatedAt) {}
 
-    private volatile Rankings rankings = new Rankings(List.of(), List.of(), null);
+    private volatile Rankings rankings = new Rankings(List.of(), List.of(), List.of(), null);
 
     @Transactional(readOnly = true)
     public MediaRatings ratings(Long mediaId) {
@@ -72,7 +78,7 @@ public class CommunityService {
     @EventListener(ApplicationReadyEvent.class)
     public void refreshRankings() {
         try {
-            rankings = new Rankings(topWatchedThisWeek(), topRated(), Instant.now());
+            rankings = new Rankings(topWatchedThisWeek(), topRated(), top100(), Instant.now());
         } catch (RuntimeException e) {
             // Database momentaneamente irraggiungibile: resta la classifica precedente
             System.err.println("Aggiornamento delle classifiche della Community fallito: " + e.getMessage());
@@ -107,6 +113,53 @@ public class CommunityService {
                         .thenComparing(Comparator.comparingLong(TopRated::count).reversed()))
                 .limit(TOP_SIZE)
                 .toList();
+    }
+
+    // Top 100: voto MARVEList dal più alto, poi più votanti; se voto e votanti sono identici decide il voto TMDB
+    List<TopRated> top100() {
+        List<Object[]> rows = progressRepository.ratedTitles(1);
+        Map<Long, Long> tmdbIds = new HashMap<>();
+        List<TopRated> all = rows.stream().map(r -> {
+            Long mediaId = (Long) r[0];
+            if (r[4] != null) tmdbIds.put(mediaId, (Long) r[4]);
+            return new TopRated(mediaId, round(r[1]), ((Number) r[2]).longValue(), (String) r[3]);
+        }).toList();
+        Map<String, Double> tmdbVotes = new HashMap<>();
+        Function<TopRated, Double> tmdbVoteOf = t -> {
+            Long tmdbId = tmdbIds.get(t.mediaId());
+            if (tmdbId == null) return 0.0;
+            String kind = "FILM".equals(t.type()) ? "movie" : "tv";
+            return tmdbVotes.computeIfAbsent(kind + "/" + tmdbId, k -> tmdbVote(tmdbId, kind));
+        };
+        return java.util.stream.Stream.of("FILM", "SERIE_TV")
+                .flatMap(type -> sortTop100(all.stream().filter(t -> type.equals(t.type())).toList(), tmdbVoteOf).stream())
+                .toList();
+    }
+
+    // Il voto TMDB serve solo per gli ex aequo: viene chiesto a TMDB solo per quei titoli
+    static List<TopRated> sortTop100(List<TopRated> titles, Function<TopRated, Double> tmdbVoteOf) {
+        Map<String, Long> sameScore = titles.stream()
+                .collect(Collectors.groupingBy(t -> t.average() + "|" + t.count(), Collectors.counting()));
+        Map<Long, Double> tieBreak = new HashMap<>();
+        titles.stream()
+                .filter(t -> sameScore.get(t.average() + "|" + t.count()) > 1)
+                .forEach(t -> tieBreak.put(t.mediaId(), tmdbVoteOf.apply(t)));
+        return titles.stream()
+                .sorted(Comparator.comparingDouble(TopRated::average).reversed()
+                        .thenComparing(Comparator.comparingLong(TopRated::count).reversed())
+                        .thenComparing(Comparator.comparingDouble((TopRated t) -> tieBreak.getOrDefault(t.mediaId(), 0.0)).reversed())
+                        .thenComparing(TopRated::mediaId))
+                .limit(TOP_100)
+                .toList();
+    }
+
+    private double tmdbVote(Long tmdbId, String kind) {
+        try {
+            Object vote = tmdbService.getMediaDetails(tmdbId, kind).get("vote_average");
+            return vote instanceof Number n ? n.doubleValue() : 0.0;
+        } catch (RuntimeException e) {
+            return 0.0;
+        }
     }
 
     // Una cifra decimale, come il voto TMDB

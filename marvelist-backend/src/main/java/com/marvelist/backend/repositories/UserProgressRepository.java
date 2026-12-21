@@ -22,9 +22,9 @@ public interface UserProgressRepository extends JpaRepository<UserProgress, Long
     @Query("select avg(p.rating), count(p.rating) from UserProgress p where p.media.id = :mediaId and p.rating is not null")
     List<Object[]> averageRating(@Param("mediaId") Long mediaId);
 
-    // Titoli con almeno minVotes voti: [mediaId, media, numero di voti] (l'ordine lo decide CommunityService)
-    @Query("select p.media.id, avg(p.rating), count(p.rating), p.media.type from UserProgress p "
+    // Titoli con almeno minVotes voti: [mediaId, media, numero di voti, tipo, id TMDB] (l'ordine lo decide CommunityService)
+    @Query("select p.media.id, avg(p.rating), count(p.rating), p.media.type, p.media.tmdbId from UserProgress p "
             + "where p.rating is not null and p.media.sortOrder is not null "
-            + "group by p.media.id, p.media.type having count(p.rating) >= :minVotes")
+            + "group by p.media.id, p.media.type, p.media.tmdbId having count(p.rating) >= :minVotes")
     List<Object[]> ratedTitles(@Param("minVotes") long minVotes);
 }
