@@ -44,8 +44,8 @@ public class CommunityService {
     public record TopRated(Long mediaId, double average, long count, String type) {}
 
     // Classifiche ricalcolate ogni 24 ore: tutti vedono la stessa versione fino al prossimo aggiornamento
-    // top100: Top 100 film e Top 100 serie TV Marvel con tutti i voti degli utenti (anche un solo voto)
-    public record Rankings(List<TopWatched> topWatched, List<TopRated> topRated, List<TopRated> top100, Instant updatedAt) {}
+    // top100: Top 100 film e Top 100 serie TV Marvel a fasce di votanti (vedi top100)
+    public record Rankings(List<TopWatched> topWatched, List<TopRated> topRated, List<Top100Entry> top100, Instant updatedAt) {}
 
     private volatile Rankings rankings = new Rankings(List.of(), List.of(), List.of(), null);
 
@@ -115,17 +115,26 @@ public class CommunityService {
                 .toList();
     }
 
-    // Top 100: voto MARVEList dal più alto, poi più votanti; se voto e votanti sono identici decide il voto TMDB
-    List<TopRated> top100() {
-        List<Object[]> rows = progressRepository.ratedTitles(1);
+    // Top 100 a fasce di votanti: prima tutti i titoli con almeno 100 voti, poi quelli tra 90 e 99, poi tra 80 e 89 e così via
+    // fino a chi ne ha meno di 10. Dentro ogni fascia vince il voto medio più alto, poi chi ha più votanti e, a parità di
+    // entrambi, il voto TMDB. Così un solo 10 resta sotto a qualsiasi titolo con molti più voti, anche se votato 4
+    public record Top100Entry(Long mediaId, double average, long count, String type) {}
+
+    static final long TOP_100_FULL_TIER = 100;
+
+    static long voteTier(long count) {
+        return count >= TOP_100_FULL_TIER ? TOP_100_FULL_TIER : count / 10 * 10;
+    }
+
+    List<Top100Entry> top100() {
         Map<Long, Long> tmdbIds = new HashMap<>();
-        List<TopRated> all = rows.stream().map(r -> {
+        List<Top100Entry> all = progressRepository.ratedTitles(1).stream().map(r -> {
             Long mediaId = (Long) r[0];
             if (r[4] != null) tmdbIds.put(mediaId, (Long) r[4]);
-            return new TopRated(mediaId, round(r[1]), ((Number) r[2]).longValue(), (String) r[3]);
+            return new Top100Entry(mediaId, round(((Number) r[1]).doubleValue()), ((Number) r[2]).longValue(), (String) r[3]);
         }).toList();
         Map<String, Double> tmdbVotes = new HashMap<>();
-        Function<TopRated, Double> tmdbVoteOf = t -> {
+        Function<Top100Entry, Double> tmdbVoteOf = t -> {
             Long tmdbId = tmdbIds.get(t.mediaId());
             if (tmdbId == null) return 0.0;
             String kind = "FILM".equals(t.type()) ? "movie" : "tv";
@@ -136,19 +145,18 @@ public class CommunityService {
                 .toList();
     }
 
-    // Il voto TMDB serve solo per gli ex aequo: viene chiesto a TMDB solo per quei titoli
-    static List<TopRated> sortTop100(List<TopRated> titles, Function<TopRated, Double> tmdbVoteOf) {
-        Map<String, Long> sameScore = titles.stream()
-                .collect(Collectors.groupingBy(t -> t.average() + "|" + t.count(), Collectors.counting()));
+    static List<Top100Entry> sortTop100(List<Top100Entry> titles, Function<Top100Entry, Double> tmdbVoteOf) {
+        Function<Top100Entry, String> tieKey = t -> voteTier(t.count()) + "|" + t.average() + "|" + t.count();
+        Map<String, Long> sameVote = titles.stream().collect(Collectors.groupingBy(tieKey, Collectors.counting()));
         Map<Long, Double> tieBreak = new HashMap<>();
-        titles.stream()
-                .filter(t -> sameScore.get(t.average() + "|" + t.count()) > 1)
-                .forEach(t -> tieBreak.put(t.mediaId(), tmdbVoteOf.apply(t)));
+        titles.stream().filter(t -> sameVote.get(tieKey.apply(t)) > 1).forEach(t -> tieBreak.put(t.mediaId(), tmdbVoteOf.apply(t)));
+
         return titles.stream()
-                .sorted(Comparator.comparingDouble(TopRated::average).reversed()
-                        .thenComparing(Comparator.comparingLong(TopRated::count).reversed())
-                        .thenComparing(Comparator.comparingDouble((TopRated t) -> tieBreak.getOrDefault(t.mediaId(), 0.0)).reversed())
-                        .thenComparing(TopRated::mediaId))
+                .sorted(Comparator.comparingLong((Top100Entry t) -> voteTier(t.count())).reversed()
+                        .thenComparing(Comparator.comparingDouble(Top100Entry::average).reversed())
+                        .thenComparing(Comparator.comparingLong(Top100Entry::count).reversed())
+                        .thenComparing(Comparator.comparingDouble((Top100Entry t) -> tieBreak.getOrDefault(t.mediaId(), 0.0)).reversed())
+                        .thenComparing(Top100Entry::mediaId))
                 .limit(TOP_100)
                 .toList();
     }

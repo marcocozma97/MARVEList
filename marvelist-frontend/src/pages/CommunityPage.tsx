@@ -182,7 +182,7 @@ const CommunityPage = () => {
         <section key={key} className="profile-section">
           <div className="section-heading">
             <h2 className="section-title">{title}</h2>
-            <span className="section-hint">Tutti i voti degli utenti, dal primo al centesimo posto</span>
+            <span className="section-hint">Prima chi ha più votanti, poi il voto più alto</span>
           </div>
           <TopList items={all.slice(0, 10)} label={title} empty={empty} more={{ to, label: all.length > 10 ? `Tutti i ${all.length} posti` : 'Classifica completa' }} />
         </section>
