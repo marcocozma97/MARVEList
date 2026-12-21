@@ -821,7 +821,8 @@
     "tags": [
       "marvel-fan"
     ],
-    "tmdbId": 9738
+    "tmdbId": 9738,
+    "doomsday": true
   },
   {
     "id": "f0_28",
@@ -944,7 +945,8 @@
     "phase": 0,
     "type": "movie",
     "tags": [],
-    "tmdbId": 1979
+    "tmdbId": 1979,
+    "doomsday": true
   },
   {
     "id": "f0_24",
@@ -1501,7 +1503,8 @@
       "spiderverse",
       "marvel-fan"
     ],
-    "tmdbId": 102382
+    "tmdbId": 102382,
+    "doomsday": true
   },
   {
     "id": "f2_12",
@@ -3501,7 +3504,8 @@
       "marvel-fan"
     ],
     "tmdbId": 1003596,
-    "inArrivo": true
+    "inArrivo": true,
+    "doomsday": true
   },
   {
     "id": "f6_13",

@@ -48,7 +48,7 @@ public class Media {
 
     private LocalDate releaseDate; // Data di uscita (da TMDB) dei titoli in arrivo: serve alle maratone
 
-    private Boolean doomsday; // Fa parte della "Road to Doomsday"
+    private Boolean doomsday; // Fa parte della "Road to Secret Wars" (era la "Road to Doomsday")
 
     private String tags; // Tag del JSON separati da virgola (es. "mcu,spiderverse")
 

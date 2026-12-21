@@ -162,13 +162,13 @@ Mentre compilo il form, il backend calcola un'**anteprima del piano**. Se non c'
 
 Tre percorsi pronti, ognuno guidato da un personaggio con le sue animazioni e il suo colore:
 
-- **Road to Doomsday** (Doctor Doom): tutto quello che serve prima di *Avengers: Doomsday*. Un selettore permette di passare da **Tutto** agli **Essenziali**, i 15 titoli indispensabili (da *X-Men* a *I Fantastici Quattro: Gli Inizi*);
+- **Road to Secret Wars** (Doctor Doom, prima Road to Doomsday): tutto quello che serve prima di *Avengers: Secret Wars*, con il conto alla rovescia fino al 17 dicembre 2027. Un selettore permette di passare da **Tutto** agli **Essenziali**, i 24 titoli indispensabili (da *X-Men* ad *Avengers: Doomsday*, con tutti i film di Spider-Man dal 2002);
 - **Road to Endgame** (Thanos): la saga dell'Infinito;
 - **Road to Spiderverse** (Spider-Man): tutte le versioni dell'Uomo Ragno, in tre livelli. **MCU** (il punto di partenza: la trilogia di Raimi, i due *The Amazing Spider-Man* e lo Spider-Man dell'MCU fino a *Brand New Day*), **New MCU** (in più l'universo Sony, lo Spider-Verse animato, le serie e i titoli in arrivo) e **Tutto**.
 
 Selezionando una card compaiono gli accordion del percorso, con le stesse funzioni della Timeline.
 
-![Lista della Road to Doomsday](docs/screenshots/road-to-list.png)
+![Lista della Road to Secret Wars](docs/screenshots/road-to-list.png)
 
 ### News: il Daily Bugle
 

@@ -71,6 +71,19 @@ public class NotificationService {
         System.out.println("--- ANNUNCIO DELL'APP INSTALLABILE INVIATO A " + created.size() + " UTENTI ---");
     }
 
+    // Annuncio della Road to Secret Wars (prima Road to Doomsday): una sola volta, come quello dell'app
+    @EventListener(ApplicationReadyEvent.class)
+    @Transactional
+    public void announceRoadSecretWarsOnce() {
+        if (notificationRepository.existsByType(ROAD_SECRET_WARS)) return;
+        List<Notification> created = userRepository.findAll().stream()
+                .filter(User::isEnabled)
+                .map(user -> system(user, ROAD_SECRET_WARS, null, null))
+                .toList();
+        notificationRepository.saveAll(created);
+        System.out.println("--- ANNUNCIO DELLA ROAD TO SECRET WARS INVIATO A " + created.size() + " UTENTI ---");
+    }
+
     @Transactional
     public void notifyJairvisOffline(Collection<String> emails) {
         Instant since = Instant.now().minus(Duration.ofHours(24));

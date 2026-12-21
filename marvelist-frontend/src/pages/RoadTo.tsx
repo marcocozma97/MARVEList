@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useWatchState } from '../hooks/useWatchState';
 import type { MediaItem } from '../services/mediaService';
 import { groupByPhase } from '../utils/ordering';
@@ -7,7 +7,7 @@ import doomImg from '../assets/roadto/doom.png';
 import thanosImg from '../assets/roadto/thano.png';
 import spidermanImg from '../assets/roadto/spiderman.png';
 
-type RoadId = 'doomsday' | 'endgame' | 'spiderverse';
+type RoadId = 'secretwars' | 'endgame' | 'spiderverse';
 
 interface Road {
   id: RoadId;
@@ -20,6 +20,7 @@ interface Road {
   // Versioni del percorso tra cui scegliere sopra agli accordion (la prima della lista non è per forza quella iniziale)
   scopes?: RoadScope[];
   defaultScope?: string;
+  countdown?: { to: Date; label: string }; // conto alla rovescia verso l'evento finale
 }
 
 interface RoadScope {
@@ -29,14 +30,19 @@ interface RoadScope {
   pick?: (list: MediaItem[]) => MediaItem[]; // senza pick: tutti i titoli del percorso
 }
 
-// Road to Doomsday "Essenziali": solo i titoli indispensabili, riconosciuti dall'id TMDB
+// Road to Secret Wars "Essenziali": solo i titoli indispensabili, riconosciuti dall'id TMDB
 // (X-Men, X2, Il primo vendicatore, The Avengers, Infinity War, Endgame, Loki 1 e 2, Shang-Chi,
-// No Way Home, Multiverso della Follia, Wakanda Forever, Deadpool & Wolverine, Brave New World,
-// Thunderbolts*, I Fantastici Quattro: Gli Inizi)
-const DOOMSDAY_ESSENTIALS = new Set([
+// Multiverso della Follia, Wakanda Forever, Deadpool & Wolverine, Brave New World,
+// Thunderbolts*, I Fantastici Quattro: Gli Inizi, Avengers: Doomsday e tutti i film di Spider-Man dal 2002:
+// Spider-Man 1, 2 e 3, The Amazing Spider-Man 1 e 2, Homecoming, Far from Home, No Way Home, Brand New Day)
+const SECRET_WARS_ESSENTIALS = new Set([
   36657, 36658, 1771, 24428, 299536, 299534, 84958, 566525,
-  634649, 453395, 505642, 533535, 822119, 986056, 617126,
+  453395, 505642, 533535, 822119, 986056, 617126, 1003596,
+  557, 558, 559, 1930, 102382, 315635, 429617, 634649, 969681,
 ]);
+
+// Uscita di Avengers: Secret Wars
+const SECRET_WARS_DATE = new Date(2027, 11, 17);
 
 // Road to Spiderverse, riconosciuti dall'id TMDB.
 // MCU: la trilogia di Raimi, i due The Amazing Spider-Man, Homecoming, Far from Home, No Way Home e Brand New Day
@@ -53,13 +59,14 @@ const hasTag = (media: MediaItem, tag: string) => (media.tags ?? '').split(',').
 
 const ROADS: Road[] = [
   {
-    id: 'doomsday',
-    title: 'Road to Doomsday',
+    id: 'secretwars',
+    title: 'Road to Secret Wars',
     hero: 'Doctor Doom',
-    tagline: 'Tutto quello che serve prima di Avengers: Doomsday',
+    tagline: 'Tutto quello che serve prima di Avengers: Secret Wars',
     image: doomImg,
-    theme: { accent: '#22c55e', accentText: '#86efac', accentRgb: '34, 197, 94', glow: '#052e16' },
-    // Solo i titoli segnati "doomsday" nel marvel_data.json: la preparazione al film
+    theme: { accent: '#f97316', accentText: '#fdba74', accentRgb: '249, 115, 22', glow: '#991b1b' },
+    countdown: { to: SECRET_WARS_DATE, label: 'Avengers: Secret Wars' },
+    // I titoli segnati "doomsday" nel marvel_data.json (il segno è rimasto quello della vecchia Road to Doomsday)
     pick: list => list.filter(m => m.doomsday === true),
     scopes: [
       { id: 'all', label: 'Tutto' },
@@ -67,7 +74,7 @@ const ROADS: Road[] = [
         id: 'essential',
         label: 'Essenziali',
         tagline: 'Solo i titoli indispensabili per arrivare pronto al film',
-        pick: list => list.filter(m => DOOMSDAY_ESSENTIALS.has(m.tmdbId)),
+        pick: list => list.filter(m => SECRET_WARS_ESSENTIALS.has(m.tmdbId)),
       },
     ],
     defaultScope: 'all',
@@ -114,6 +121,50 @@ const ROADS: Road[] = [
   },
 ];
 
+// Tempo che manca a una data, aggiornato ogni secondo
+const useCountdown = (to: Date | undefined) => {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    if (!to) return;
+    const timer = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(timer);
+  }, [to]);
+  if (!to) return null;
+  const left = Math.max(0, to.getTime() - now);
+  return {
+    done: left === 0,
+    days: Math.floor(left / 86400000),
+    hours: Math.floor(left / 3600000) % 24,
+    minutes: Math.floor(left / 60000) % 60,
+    seconds: Math.floor(left / 1000) % 60,
+  };
+};
+
+const Countdown = ({ to, label }: { to: Date; label: string }) => {
+  const left = useCountdown(to)!;
+  const day = to.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+  if (left.done) return <p className="road-countdown is-done"><strong>{label}</strong> è uscito: lo scontro finale è iniziato!</p>;
+  const parts = [
+    { value: left.days, unit: left.days === 1 ? 'giorno' : 'giorni' },
+    { value: left.hours, unit: 'ore' },
+    { value: left.minutes, unit: 'min' },
+    { value: left.seconds, unit: 'sec' },
+  ];
+  return (
+    <div className="road-countdown" role="timer" aria-label={`Mancano ${left.days} giorni all'uscita di ${label}, il ${day}`}>
+      <span className="road-countdown-label">Countdown a <strong>{label}</strong> · {day}</span>
+      <span className="road-countdown-parts" aria-hidden="true">
+        {parts.map(p => (
+          <span key={p.unit} className="road-countdown-part">
+            <span className="road-countdown-value">{String(p.value).padStart(2, '0')}</span>
+            <span className="road-countdown-unit">{p.unit}</span>
+          </span>
+        ))}
+      </span>
+    </div>
+  );
+};
+
 // Card "selezione personaggio": inclinazione 3D che segue il puntatore
 const RoadCard = ({ road, count, seen, selected, dimmed, onSelect }: {
   road: Road; count: number; seen: number; selected: boolean; dimmed: boolean; onSelect: () => void;
@@ -139,6 +190,7 @@ const RoadCard = ({ road, count, seen, selected, dimmed, onSelect }: {
   };
 
   const percent = count ? Math.round((seen / count) * 100) : 0;
+  const countdown = useCountdown(road.countdown?.to);
 
   return (
     <button
@@ -163,6 +215,9 @@ const RoadCard = ({ road, count, seen, selected, dimmed, onSelect }: {
           <span className="road-card-kicker">Road to</span>
           <span className="road-card-title">{road.title.replace(/^Road to /, '')}</span>
           <span className="road-card-meta">{count} titoli · {percent}% visto</span>
+          {countdown && !countdown.done && (
+            <span className="road-card-countdown">⏳ {countdown.days} {countdown.days === 1 ? 'giorno' : 'giorni'} a Secret Wars</span>
+          )}
           <span className="road-card-progress"><span style={{ width: `${percent}%` }} /></span>
         </span>
       </span>
@@ -200,7 +255,7 @@ const RoadTo = () => {
   const activeScope = scopeLists?.find(sc => sc.id === scope) ?? null;
   const shownList = selected ? (activeScope ? activeScope.items : lists[selected.id]) : [];
   const scopeIndex = scopeLists ? Math.max(0, scopeLists.findIndex(sc => sc.id === scope)) : 0;
-  // Un backend non aggiornato non invia i segni "doomsday" e i tag del JSON
+  // Un backend non aggiornato non invia i segni "doomsday" (Road to Secret Wars) e i tag del JSON
   const missingRoadData = !isLoading && mediaList.length > 0 && mediaList.every(m => m.doomsday == null && m.tags == null);
 
   return (
@@ -214,7 +269,7 @@ const RoadTo = () => {
         {error && <div className="alert-marvel">{error}</div>}
         {missingRoadData && (
           <div className="alert-marvel" role="status">
-            Il server non sta inviando i dati delle Road To (segni "doomsday" e tag "spiderverse"): riavvia il backend per caricarli.
+            Il server non sta inviando i dati delle Road To (Secret Wars e Spiderverse): riavvia il backend per caricarli.
           </div>
         )}
         <div className="road-select" role="group" aria-label="Scegli una Road To">
@@ -247,6 +302,7 @@ const RoadTo = () => {
               <div className="road-list-heading">
                 <h2>{selected.title}</h2>
                 <p>{activeScope?.tagline ?? selected.tagline}</p>
+                {selected.countdown && <Countdown to={selected.countdown.to} label={selected.countdown.label} />}
               </div>
               {scopeLists && (
                 <div

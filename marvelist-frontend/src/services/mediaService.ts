@@ -23,7 +23,7 @@ export interface MediaItem {
   runtime: number | null;  // solo FILM, in minuti
   upcoming: boolean | null; // "In arrivo" nel JSON (inArrivo = true)
   releaseDate: string | null; // data di uscita dei titoli in arrivo (da TMDB), yyyy-mm-dd
-  doomsday: boolean | null; // fa parte della Road to Doomsday
+  doomsday: boolean | null; // fa parte della Road to Secret Wars (era la Road to Doomsday)
   tags: string | null;      // tag del JSON separati da virgola
   episodeAirDates?: string | null;
 }
