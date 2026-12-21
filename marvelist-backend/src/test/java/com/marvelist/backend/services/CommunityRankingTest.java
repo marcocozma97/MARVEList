@@ -78,6 +78,13 @@ class CommunityRankingTest {
     }
 
     @Test
+    void top100PochiVotiSottoLaMediaNonSalgonoSopraTitoliVotatiDaTanti() {
+        var ranking = rank(List.of(votes(1L, 7.5, 172), votes(2L, 6.1, 15),
+                votes(3L, 8.6, 300), votes(4L, 8.6, 300), votes(5L, 8.6, 300)));
+        assertEquals(List.of(3L, 4L, 5L, 1L, 2L), ids(ranking));
+    }
+
+    @Test
     void top100RestanoICento() {
         var many = LongStream.rangeClosed(1, 130).mapToObj(i -> votes(i, 1 + i * 0.05, 40)).toList();
         assertEquals(100, rank(many).size());

@@ -119,6 +119,7 @@ public class CommunityService {
     // Top 100 con la media ponderata di IMDb: score = (v/(v+m))·R + (m/(v+m))·C, dove R è il voto medio del titolo,
     // v i suoi votanti e C il voto medio di tutti i voti della categoria (film o serie TV). Con pochi voti lo score resta
     // vicino a C, con tanti voti si avvicina al voto reale: un 8,7 con 87 voti passa sopra un 5,8 con 109.
+    // Chi ha un voto sotto C non viene alzato (vedi score).
     // m parte da marvelist.top100.min-votes (50) e sale con la mediana dei votanti dei titoli in classifica, così se gli
     // utenti crescono molto la classifica resta equilibrata senza toccare la configurazione.
     // Chi ha al massimo marvelist.top100.low-votes voti (9) va comunque dopo tutti gli altri.
@@ -162,8 +163,11 @@ public class CommunityService {
         return Math.max(minVotes, median);
     }
 
+    // Il voto viene tirato verso C solo se è più alto di C: pochi voti possono far scendere un titolo, mai farlo salire.
+    // Senza questo, con C alto un 6,1 con 15 voti finirebbe sopra un 7,5 con 172 voti
     static double score(RawVotes t, double m, double c) {
-        return (t.count() / (t.count() + m)) * t.average() + (m / (t.count() + m)) * c;
+        double prior = Math.min(t.average(), c);
+        return (t.count() / (t.count() + m)) * t.average() + (m / (t.count() + m)) * prior;
     }
 
     static List<Top100Entry> sortTop100(List<RawVotes> titles, long minVotes, long lowVotes, Function<RawVotes, Double> tmdbVoteOf) {
