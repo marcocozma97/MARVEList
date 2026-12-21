@@ -30,32 +30,48 @@ class CommunityRankingTest {
         assertEquals(15L, ranking.get(0).mediaId());
     }
 
-    private static CommunityService.Top100Entry votes(long id, double average, long count) {
-        return new CommunityService.Top100Entry(id, average, count, "FILM");
+    private static CommunityService.RawVotes votes(long id, double average, long count) {
+        return new CommunityService.RawVotes(id, average, count, "FILM");
     }
 
     private static List<Long> ids(List<CommunityService.Top100Entry> ranking) {
         return ranking.stream().map(CommunityService.Top100Entry::mediaId).toList();
     }
 
-    @Test
-    void top100PrimaChiHaAlmenoCentoVotiPoiLeDecineSuccessive() {
-        var ranking = CommunityService.sortTop100(List.of(votes(1L, 10, 1), votes(2L, 4, 300), votes(3L, 9.9, 95),
-                votes(4L, 9.5, 92), votes(5L, 10, 4), votes(6L, 9.9, 35), votes(7L, 8, 8)), t -> 0.0);
-        assertEquals(List.of(2L, 3L, 4L, 6L, 5L, 1L, 7L), ids(ranking));
+    private static List<CommunityService.Top100Entry> rank(List<CommunityService.RawVotes> titles) {
+        return CommunityService.sortTop100(titles, 50, 30, t -> 0.0);
     }
 
     @Test
-    void top100NellaStessaFasciaAParitaDiVotoPassaChiHaPiuVotanti() {
-        var ranking = CommunityService.sortTop100(List.of(votes(1L, 9, 91), votes(2L, 9, 98), votes(3L, 8, 99)), t -> 0.0);
-        assertEquals(List.of(2L, 1L, 3L), ids(ranking));
+    void top100UnOttoSetteConPocoMenoDiCentoVotiSuperaUnCinqueOtto() {
+        var ranking = rank(List.of(votes(1L, 5.8, 109), votes(2L, 8.7, 87), votes(3L, 7, 60)));
+        assertEquals(List.of(2L, 3L, 1L), ids(ranking));
     }
 
     @Test
-    void top100AParitaDiVotoEVotantiDecideIlVotoTmdb() {
+    void top100FinoATrentaVotiSiVaDopoTuttiGliAltri() {
+        var ranking = rank(List.of(votes(1L, 10, 1), votes(2L, 10, 30), votes(3L, 4, 300), votes(4L, 9.9, 31)));
+        assertEquals(List.of(4L, 3L, 2L, 1L), ids(ranking));
+    }
+
+    @Test
+    void top100MostraIlVotoRealeNonLoScore() {
+        var ranking = rank(List.of(votes(1L, 8.66, 87), votes(2L, 5.8, 109)));
+        assertEquals(8.7, ranking.get(0).average());
+        assertEquals(87, ranking.get(0).count());
+    }
+
+    @Test
+    void top100IlPesoSaleConIVotanti() {
+        assertEquals(50, CommunityService.weightVotes(List.of(votes(1L, 8, 40), votes(2L, 8, 45), votes(3L, 8, 10)), 50, 30));
+        assertEquals(1000, CommunityService.weightVotes(List.of(votes(1L, 8, 500), votes(2L, 8, 1000), votes(3L, 8, 4000)), 50, 30));
+    }
+
+    @Test
+    void top100AParitaDiScorePassaChiHaPiuVotantiPoiTmdb() {
         Map<Long, Double> tmdb = Map.of(1L, 6.9, 2L, 7.8);
         var asked = new java.util.ArrayList<Long>();
-        var ranking = CommunityService.sortTop100(List.of(votes(1L, 8, 10), votes(2L, 8, 10), votes(3L, 6, 10)),
+        var ranking = CommunityService.sortTop100(List.of(votes(1L, 8, 40), votes(2L, 8, 40), votes(3L, 6, 40)), 50, 30,
                 t -> { asked.add(t.mediaId()); return tmdb.get(t.mediaId()); });
         assertEquals(List.of(2L, 1L, 3L), ids(ranking));
         assertEquals(List.of(1L, 2L), asked.stream().sorted().toList());
@@ -63,7 +79,7 @@ class CommunityRankingTest {
 
     @Test
     void top100RestanoICento() {
-        var many = LongStream.rangeClosed(1, 130).mapToObj(i -> votes(i, 1 + i * 0.05, 6)).toList();
-        assertEquals(100, CommunityService.sortTop100(many, t -> 0.0).size());
+        var many = LongStream.rangeClosed(1, 130).mapToObj(i -> votes(i, 1 + i * 0.05, 40)).toList();
+        assertEquals(100, rank(many).size());
     }
 }

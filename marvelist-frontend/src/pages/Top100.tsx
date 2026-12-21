@@ -46,7 +46,7 @@ const Top100 = () => {
       <Link to="/community" className="back-link">← Community</Link>
       <h1 className="page-title">{title}</h1>
       <p className="rankings-updated">
-        Aggiornata ogni giorno. Prima i titoli con almeno 100 voti, poi quelli tra 90 e 99, tra 80 e 89 e così via: dentro ogni fascia passa sopra il voto più alto, a parità chi ha più votanti e poi il voto TMDB.
+        Aggiornata ogni giorno con una media ponderata, come su IMDb: conta il voto ma anche quanti lo hanno dato, così pochi voti altissimi non scavalcano titoli votati da tanti. I titoli con 30 voti o meno vengono dopo tutti gli altri. Accanto a ogni titolo vedi il suo voto reale.
       </p>
 
       {items.length > 1 && (
