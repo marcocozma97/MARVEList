@@ -46,7 +46,7 @@ const Top100 = () => {
       <Link to="/community" className="back-link">← Community</Link>
       <h1 className="page-title">{title}</h1>
       <p className="rankings-updated">
-        Aggiornata ogni giorno con una media ponderata, come su IMDb: conta il voto ma anche quanti lo hanno dato, così pochi voti altissimi non scavalcano titoli votati da tanti. I titoli con 15 voti o meno vengono dopo tutti gli altri. Accanto a ogni titolo vedi il suo voto reale.
+        Aggiornata ogni giorno con una media ponderata, come su IMDb: conta il voto ma anche quanti lo hanno dato, così pochi voti altissimi non scavalcano titoli votati da tanti. I titoli con 9 voti o meno vengono dopo tutti gli altri. Accanto a ogni titolo vedi il suo voto reale.
       </p>
 
       {items.length > 1 && (

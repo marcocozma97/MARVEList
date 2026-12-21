@@ -121,7 +121,7 @@ public class CommunityService {
     // vicino a C, con tanti voti si avvicina al voto reale: un 8,7 con 87 voti passa sopra un 5,8 con 109.
     // m parte da marvelist.top100.min-votes (50) e sale con la mediana dei votanti dei titoli in classifica, così se gli
     // utenti crescono molto la classifica resta equilibrata senza toccare la configurazione.
-    // Chi ha al massimo marvelist.top100.low-votes voti (15) va comunque dopo tutti gli altri.
+    // Chi ha al massimo marvelist.top100.low-votes voti (9) va comunque dopo tutti gli altri.
     // A parità di score passa chi ha più votanti, poi il voto TMDB. All'utente si mostra sempre il voto reale R
     public record Top100Entry(Long mediaId, double average, long count, String type) {}
 
@@ -130,8 +130,8 @@ public class CommunityService {
     @Value("${marvelist.top100.min-votes:50}")
     private long top100MinVotes = 50;
 
-    @Value("${marvelist.top100.low-votes:15}")
-    private long top100LowVotes = 15;
+    @Value("${marvelist.top100.low-votes:9}")
+    private long top100LowVotes = 9;
 
     List<Top100Entry> top100() {
         Map<Long, Long> tmdbIds = new HashMap<>();

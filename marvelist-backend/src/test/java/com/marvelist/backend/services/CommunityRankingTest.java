@@ -39,7 +39,7 @@ class CommunityRankingTest {
     }
 
     private static List<CommunityService.Top100Entry> rank(List<CommunityService.RawVotes> titles) {
-        return CommunityService.sortTop100(titles, 50, 15, t -> 0.0);
+        return CommunityService.sortTop100(titles, 50, 9, t -> 0.0);
     }
 
     @Test
@@ -49,8 +49,8 @@ class CommunityRankingTest {
     }
 
     @Test
-    void top100FinoAQuindiciVotiSiVaDopoTuttiGliAltri() {
-        var ranking = rank(List.of(votes(1L, 10, 1), votes(2L, 10, 15), votes(3L, 4, 300), votes(4L, 9.9, 16)));
+    void top100FinoANoveVotiSiVaDopoTuttiGliAltri() {
+        var ranking = rank(List.of(votes(1L, 10, 1), votes(2L, 10, 9), votes(3L, 4, 300), votes(4L, 9.9, 10)));
         assertEquals(List.of(4L, 3L, 2L, 1L), ids(ranking));
     }
 
@@ -63,15 +63,15 @@ class CommunityRankingTest {
 
     @Test
     void top100IlPesoSaleConIVotanti() {
-        assertEquals(50, CommunityService.weightVotes(List.of(votes(1L, 8, 40), votes(2L, 8, 45), votes(3L, 8, 10)), 50, 15));
-        assertEquals(1000, CommunityService.weightVotes(List.of(votes(1L, 8, 500), votes(2L, 8, 1000), votes(3L, 8, 4000)), 50, 15));
+        assertEquals(50, CommunityService.weightVotes(List.of(votes(1L, 8, 40), votes(2L, 8, 45), votes(3L, 8, 5)), 50, 9));
+        assertEquals(1000, CommunityService.weightVotes(List.of(votes(1L, 8, 500), votes(2L, 8, 1000), votes(3L, 8, 4000)), 50, 9));
     }
 
     @Test
     void top100AParitaDiScorePassaChiHaPiuVotantiPoiTmdb() {
         Map<Long, Double> tmdb = Map.of(1L, 6.9, 2L, 7.8);
         var asked = new java.util.ArrayList<Long>();
-        var ranking = CommunityService.sortTop100(List.of(votes(1L, 8, 40), votes(2L, 8, 40), votes(3L, 6, 40)), 50, 15,
+        var ranking = CommunityService.sortTop100(List.of(votes(1L, 8, 40), votes(2L, 8, 40), votes(3L, 6, 40)), 50, 9,
                 t -> { asked.add(t.mediaId()); return tmdb.get(t.mediaId()); });
         assertEquals(List.of(2L, 1L, 3L), ids(ranking));
         assertEquals(List.of(1L, 2L), asked.stream().sorted().toList());
