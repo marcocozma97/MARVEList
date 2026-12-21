@@ -13,6 +13,9 @@ import MediaCard from '../components/MediaCard';
 import Avatar from '../components/Avatar';
 import RankBadge from '../components/RankBadge';
 import { computeRank } from '../utils/rank';
+import { matchesVisionOrder, VISION_ORDER_LABELS, type VisionOrder } from '../utils/ordering';
+import { isUpcoming } from '../utils/upcoming';
+import { usePageState } from '../hooks/usePageMemory';
 import { speakWatchTime, splitWatchTime } from '../utils/watchTime';
 import { AVATARS, AVATAR_GROUPS } from '../utils/avatars';
 import PeopleModal, { type PeopleTab } from '../components/PeopleModal';
@@ -35,6 +38,8 @@ const Profile = () => {
   const [allMedia, setAllMedia] = useState<MediaItem[]>([]);
   const [progressById, setProgressById] = useState<Record<number, MediaProgress>>({});
   const [marathons, setMarathons] = useState<MarathonSummary[]>([]);
+  // Filtro del rapporto missioni: Marvel GOD comprende tutto ed è la scelta di partenza
+  const [statsLevel, setStatsLevel] = usePageState<VisionOrder>('profile_stats_level', 'GOD');
   const [topTens, setTopTens] = useState<TopTens | null>(null);
   const [topTenConfirm, setTopTenConfirm] = useState<TopTenKind | null>(null);
   const [isLoading, setIsLoading] = useState(true);
@@ -127,13 +132,19 @@ const Profile = () => {
 
   // Film e serie "visti" = solo quelli completati: film visto per intero, serie/stagione con tutti gli episodi.
   // I titoli iniziati (minuti o episodi parziali) non contano qui, ma contano nelle ore di visione.
-  const seenMedia = allMedia.filter(m => seenIds.includes(m.id));
+  // Tutti i numeri seguono il filtro (MCU, Marvel Fan o Marvel GOD = tutto); i totali contano solo i titoli già usciti
+  const levelMedia = allMedia.filter(m => matchesVisionOrder(m, statsLevel));
+  const levelIds = new Set(levelMedia.map(m => m.id));
+  const seenMedia = levelMedia.filter(m => seenIds.includes(m.id));
   const moviesSeen = seenMedia.filter(m => m.type === 'FILM').length;
   const seriesSeen = seenMedia.filter(m => m.type === 'SERIE_TV').length;
+  const releasedMedia = levelMedia.filter(m => !isUpcoming(m) || seenIds.includes(m.id));
+  const moviesTotal = releasedMedia.filter(m => m.type === 'FILM').length;
+  const seriesTotal = releasedMedia.filter(m => m.type === 'SERIE_TV').length;
 
   // Ore di visione: tutto quello che hai guardato, anche a metà —
   // durata dei film completi (o i minuti segnati) + ogni episodio visto (~45 min l'uno)
-  const minutesWatched = allMedia.reduce((total, media) => {
+  const minutesWatched = levelMedia.reduce((total, media) => {
     const p = progressById[media.id];
     const seen = seenIds.includes(media.id);
     // Le visioni in più contano: un film visto due volte vale il doppio, così ogni episodio rivisto
@@ -145,7 +156,7 @@ const Profile = () => {
   }, 0);
   const watchedParts = splitWatchTime(minutesWatched); // mesi, giorni, ore, minuti
 
-  const ratingValues = Object.values(progressById).map(p => p.rating).filter((r): r is number => r != null);
+  const ratingValues = Object.values(progressById).filter(p => levelIds.has(p.mediaId)).map(p => p.rating).filter((r): r is number => r != null);
   const averageRating = ratingValues.length ? (ratingValues.reduce((a, b) => a + b, 0) / ratingValues.length).toFixed(1).replace('.', ',') : '–';
 
   // Grado: dipende da quanto MCU, MARVEL FAN e MARVEL GOD (già usciti) hai completato
@@ -257,9 +268,31 @@ const Profile = () => {
         )}
       </section>
 
-      <section className="stats-grid" aria-label="Rapporto missioni">
-        <div className="stat-tile"><span className="stat-value text-accent">{moviesSeen}</span><span className="stat-label">Film visti per intero</span></div>
-        <div className="stat-tile"><span className="stat-value text-gold">{seriesSeen}</span><span className="stat-label">Serie e stagioni complete</span></div>
+      <div className="stats-filter">
+        <div className="segmented" role="radiogroup" aria-label="Conteggi da mostrare">
+          {(['MCU', 'FAN', 'GOD'] as VisionOrder[]).map(level => (
+            <button
+              key={level}
+              type="button"
+              role="radio"
+              aria-checked={statsLevel === level}
+              className={`segmented-option ${statsLevel === level ? 'active' : ''}`}
+              onClick={() => setStatsLevel(level)}
+            >{VISION_ORDER_LABELS[level]}</button>
+          ))}
+        </div>
+        <span className="stats-filter-note">{statsLevel === 'GOD' ? 'Tutto il mondo Marvel' : statsLevel === 'FAN' ? 'MCU e titoli Marvel Fan' : 'Solo il Marvel Cinematic Universe'}</span>
+      </div>
+
+      <section className="stats-grid" aria-label={`Rapporto missioni: ${VISION_ORDER_LABELS[statsLevel]}`}>
+        <div className="stat-tile">
+          <span className="stat-value text-accent" aria-label={`${moviesSeen} su ${moviesTotal}`}>{moviesSeen}<small className="stat-total" aria-hidden="true">/{moviesTotal}</small></span>
+          <span className="stat-label">Film visti per intero</span>
+        </div>
+        <div className="stat-tile">
+          <span className="stat-value text-gold" aria-label={`${seriesSeen} su ${seriesTotal}`}>{seriesSeen}<small className="stat-total" aria-hidden="true">/{seriesTotal}</small></span>
+          <span className="stat-label">Serie e stagioni complete</span>
+        </div>
         <div className="stat-tile"><span className="stat-value stat-time text-info-soft" style={{ '--parts': watchedParts.length } as React.CSSProperties} aria-label={speakWatchTime(minutesWatched)}>
             {watchedParts.map(p => <span key={p.unit} aria-hidden="true">{p.value}<small>{p.unit}</small></span>)}
           </span><span className="stat-label">Ore di visione</span></div>
