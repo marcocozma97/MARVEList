@@ -45,7 +45,7 @@ public class CommunityService {
     public record TopRated(Long mediaId, double average, long count, String type) {}
 
     // Classifiche ricalcolate ogni 24 ore: tutti vedono la stessa versione fino al prossimo aggiornamento
-    // top100: Top 100 film e Top 100 serie TV Marvel con la media ponderata di IMDb (vedi top100)
+    // top100: Top 100 film e Top 100 serie TV Marvel ordinate per voto e numero di votanti (vedi top100)
     public record Rankings(List<TopWatched> topWatched, List<TopRated> topRated, List<Top100Entry> top100, Instant updatedAt) {}
 
     private volatile Rankings rankings = new Rankings(List.of(), List.of(), List.of(), null);
@@ -116,20 +116,16 @@ public class CommunityService {
                 .toList();
     }
 
-    // Top 100 con la media ponderata di IMDb: score = (v/(v+m))·R + (m/(v+m))·C, dove R è il voto medio del titolo,
-    // v i suoi votanti e C il voto medio di tutti i voti della categoria (film o serie TV). Con pochi voti lo score resta
-    // vicino a C, con tanti voti si avvicina al voto reale: un 8,7 con 87 voti passa sopra un 5,8 con 109.
-    // Chi ha un voto sotto C non viene alzato (vedi score).
-    // m parte da marvelist.top100.min-votes (50) e sale con la mediana dei votanti dei titoli in classifica, così se gli
-    // utenti crescono molto la classifica resta equilibrata senza toccare la configurazione.
-    // Chi ha al massimo marvelist.top100.low-votes voti (9) va comunque dopo tutti gli altri.
-    // A parità di score passa chi ha più votanti, poi il voto TMDB. All'utente si mostra sempre il voto reale R
+    // Top 100: score = voto + 0,2 × log₂(voti), cioè ogni volta che i voti raddoppiano il titolo guadagna 0,2.
+    // Un 8,7 con 230 voti passa sopra un 8,8 con 144, ma i voti non crescono senza fine: un 6,0 con 2.000 voti resta
+    // sotto un 9,0 con 500. Chi ha al massimo marvelist.top100.low-votes voti (9) va comunque dopo tutti gli altri.
+    // A parità di score passa chi ha più votanti, poi il voto TMDB. All'utente si mostra sempre il voto reale
     public record Top100Entry(Long mediaId, double average, long count, String type) {}
 
     record RawVotes(Long mediaId, double average, long count, String type) {}
 
-    @Value("${marvelist.top100.min-votes:50}")
-    private long top100MinVotes = 50;
+    @Value("${marvelist.top100.doubling-bonus:0.2}")
+    private double top100DoublingBonus = 0.2;
 
     @Value("${marvelist.top100.low-votes:9}")
     private long top100LowVotes = 9;
@@ -150,31 +146,16 @@ public class CommunityService {
         };
         return java.util.stream.Stream.of("FILM", "SERIE_TV")
                 .flatMap(type -> sortTop100(all.stream().filter(t -> type.equals(t.type())).toList(),
-                        top100MinVotes, top100LowVotes, tmdbVoteOf).stream())
+                        top100DoublingBonus, top100LowVotes, tmdbVoteOf).stream())
                 .toList();
     }
 
-    // m effettivo: almeno minVotes, oppure la mediana dei votanti dei titoli sopra la soglia dei pochi voti
-    static double weightVotes(List<RawVotes> titles, long minVotes, long lowVotes) {
-        long[] counts = titles.stream().mapToLong(RawVotes::count).filter(c -> c > lowVotes).sorted().toArray();
-        if (counts.length == 0) return minVotes;
-        int mid = counts.length / 2;
-        double median = counts.length % 2 == 1 ? counts[mid] : (counts[mid - 1] + counts[mid]) / 2.0;
-        return Math.max(minVotes, median);
+    static double score(RawVotes t, double doublingBonus) {
+        return t.average() + doublingBonus * Math.log(t.count()) / Math.log(2);
     }
 
-    // Il voto viene tirato verso C solo se è più alto di C: pochi voti possono far scendere un titolo, mai farlo salire.
-    // Senza questo, con C alto un 6,1 con 15 voti finirebbe sopra un 7,5 con 172 voti
-    static double score(RawVotes t, double m, double c) {
-        double prior = Math.min(t.average(), c);
-        return (t.count() / (t.count() + m)) * t.average() + (m / (t.count() + m)) * prior;
-    }
-
-    static List<Top100Entry> sortTop100(List<RawVotes> titles, long minVotes, long lowVotes, Function<RawVotes, Double> tmdbVoteOf) {
-        if (titles.isEmpty()) return List.of();
-        double c = titles.stream().mapToDouble(t -> t.average() * t.count()).sum() / titles.stream().mapToLong(RawVotes::count).sum();
-        double m = weightVotes(titles, minVotes, lowVotes);
-        Map<Long, Long> scores = titles.stream().collect(Collectors.toMap(RawVotes::mediaId, t -> Math.round(score(t, m, c) * 10000)));
+    static List<Top100Entry> sortTop100(List<RawVotes> titles, double doublingBonus, long lowVotes, Function<RawVotes, Double> tmdbVoteOf) {
+        Map<Long, Long> scores = titles.stream().collect(Collectors.toMap(RawVotes::mediaId, t -> Math.round(score(t, doublingBonus) * 10000)));
         Function<RawVotes, Boolean> low = t -> t.count() <= lowVotes;
 
         Function<RawVotes, String> tieKey = t -> low.apply(t) + "|" + scores.get(t.mediaId()) + "|" + t.count();

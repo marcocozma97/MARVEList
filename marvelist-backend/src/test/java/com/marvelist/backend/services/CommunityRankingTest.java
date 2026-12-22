@@ -39,13 +39,16 @@ class CommunityRankingTest {
     }
 
     private static List<CommunityService.Top100Entry> rank(List<CommunityService.RawVotes> titles) {
-        return CommunityService.sortTop100(titles, 50, 9, t -> 0.0);
+        return CommunityService.sortTop100(titles, 0.2, 9, t -> 0.0);
     }
 
     @Test
-    void top100UnOttoSetteConPocoMenoDiCentoVotiSuperaUnCinqueOtto() {
-        var ranking = rank(List.of(votes(1L, 5.8, 109), votes(2L, 8.7, 87), votes(3L, 7, 60)));
-        assertEquals(List.of(2L, 3L, 1L), ids(ranking));
+    void top100OgniRaddoppioDeiVotiVale02() {
+        assertEquals(List.of(2L, 1L), ids(rank(List.of(votes(1L, 8.8, 144), votes(2L, 8.7, 230)))));
+        assertEquals(List.of(1L, 2L), ids(rank(List.of(votes(1L, 7.5, 172), votes(2L, 6.1, 15)))));
+        assertEquals(List.of(2L, 1L), ids(rank(List.of(votes(1L, 6.0, 2000), votes(2L, 9.0, 500)))));
+        assertEquals(List.of(2L, 1L), ids(rank(List.of(votes(1L, 8.0, 400), votes(2L, 9.0, 100)))));
+        assertEquals(List.of(2L, 1L), ids(rank(List.of(votes(1L, 5.8, 109), votes(2L, 8.7, 87)))));
     }
 
     @Test
@@ -62,26 +65,13 @@ class CommunityRankingTest {
     }
 
     @Test
-    void top100IlPesoSaleConIVotanti() {
-        assertEquals(50, CommunityService.weightVotes(List.of(votes(1L, 8, 40), votes(2L, 8, 45), votes(3L, 8, 5)), 50, 9));
-        assertEquals(1000, CommunityService.weightVotes(List.of(votes(1L, 8, 500), votes(2L, 8, 1000), votes(3L, 8, 4000)), 50, 9));
-    }
-
-    @Test
     void top100AParitaDiScorePassaChiHaPiuVotantiPoiTmdb() {
         Map<Long, Double> tmdb = Map.of(1L, 6.9, 2L, 7.8);
         var asked = new java.util.ArrayList<Long>();
-        var ranking = CommunityService.sortTop100(List.of(votes(1L, 8, 40), votes(2L, 8, 40), votes(3L, 6, 40)), 50, 9,
+        var ranking = CommunityService.sortTop100(List.of(votes(1L, 8, 40), votes(2L, 8, 40), votes(3L, 6, 40)), 0.2, 9,
                 t -> { asked.add(t.mediaId()); return tmdb.get(t.mediaId()); });
         assertEquals(List.of(2L, 1L, 3L), ids(ranking));
         assertEquals(List.of(1L, 2L), asked.stream().sorted().toList());
-    }
-
-    @Test
-    void top100PochiVotiSottoLaMediaNonSalgonoSopraTitoliVotatiDaTanti() {
-        var ranking = rank(List.of(votes(1L, 7.5, 172), votes(2L, 6.1, 15),
-                votes(3L, 8.6, 300), votes(4L, 8.6, 300), votes(5L, 8.6, 300)));
-        assertEquals(List.of(3L, 4L, 5L, 1L, 2L), ids(ranking));
     }
 
     @Test
