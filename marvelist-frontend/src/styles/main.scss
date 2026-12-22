@@ -6538,9 +6538,108 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 .notif-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
 .notif-empty-icon { font-size: 2rem; }
 
+// Utenti online: pallino verde con il numero sotto, accanto alla campanella; spiegazione in un fumetto
+.online-users { position: relative; display: inline-flex; flex-shrink: 0; }
+.online-users-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #d8d8d8;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  &:hover, &[aria-expanded="true"] { color: #fff; background: rgba(255, 255, 255, 0.06); }
+  &:focus-visible { outline: 2px solid #4ade80; outline-offset: 2px; }
+}
+.online-users-dot {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.75);
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #22c55e;
+    animation: online-pulse 2.4s ease-out infinite;
+  }
+}
+@keyframes online-pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  70%, 100% { transform: scale(2.4); opacity: 0; }
+}
+.online-users-count { font-size: 0.72rem; font-weight: 800; line-height: 1; letter-spacing: 0.2px; font-variant-numeric: tabular-nums; }
+.online-users-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 60;
+  width: max-content;
+  max-width: min(260px, calc(100vw - 32px));
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: rgba(16, 16, 16, 0.97);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+  cursor: default;
+  animation: panel-in 0.2s var(--ease-spring);
+  // "Ponte" invisibile: spostando il mouse dal pallino al fumetto non si chiude
+  &::before { content: ''; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+}
+.online-users-popover-title { color: #fff; font-weight: 700; font-size: 0.92rem; }
+.online-users-popover-text { color: var(--text-muted); font-size: 0.8rem; line-height: 1.4; }
+.online-users.is-quick { margin-right: -4px; }
+
+.online-now {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: -14px 0 26px;
+  padding: 6px 14px 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  background: rgba(34, 197, 94, 0.08);
+  color: #e6e6e6;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .online-users-dot::after { animation: none; display: none; }
+}
+
 @media (max-width: 991.98px) {
   .site-nav-quick { display: flex; }
   .site-nav-bell.is-in-menu { display: none; }
+  .online-users.is-in-menu { display: none; }
+}
+
+@media (max-width: 400px) {
+  .site-nav-quick { gap: 6px; }
+  .online-users-btn { min-width: 36px; }
+}
+
+// Su telefono il fumetto si aggancia al bordo destro dello schermo, sotto la barra, così non esce mai dai lati
+@media (max-width: 575.98px) {
+  .online-users.is-quick { position: static; }
+  .online-users.is-quick .online-users-popover { top: calc(100% + 8px); right: 12px; max-width: calc(100vw - 24px); }
+  .online-users.is-quick .online-users-popover::before { display: none; }
 }
 
 @media (max-width: 575.98px) {

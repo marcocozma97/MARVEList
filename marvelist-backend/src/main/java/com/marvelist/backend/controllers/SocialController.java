@@ -6,6 +6,7 @@ import com.marvelist.backend.dto.SocialDtos.PublicProfile;
 import com.marvelist.backend.dto.SocialDtos.UnreadCount;
 import com.marvelist.backend.dto.SocialDtos.UserCard;
 import com.marvelist.backend.services.NotificationService;
+import com.marvelist.backend.services.PresenceService;
 import com.marvelist.backend.services.SocialService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -21,6 +22,7 @@ public class SocialController {
 
     private final SocialService socialService;
     private final NotificationService notificationService;
+    private final PresenceService presenceService;
 
     @GetMapping("/users/search")
     public ResponseEntity<List<UserCard>> search(@RequestParam(defaultValue = "") String q, Authentication auth) {
@@ -59,7 +61,8 @@ public class SocialController {
 
     @GetMapping("/notifications/unread-count")
     public ResponseEntity<UnreadCount> unreadCount(Authentication auth) {
-        return ResponseEntity.ok(new UnreadCount(notificationService.unreadCount(auth.getName())));
+        presenceService.touch(auth.getName());
+        return ResponseEntity.ok(new UnreadCount(notificationService.unreadCount(auth.getName()), presenceService.onlineCount()));
     }
 
     @PostMapping("/notifications/read")

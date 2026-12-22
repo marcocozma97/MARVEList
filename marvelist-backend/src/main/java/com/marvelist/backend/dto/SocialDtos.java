@@ -22,5 +22,6 @@ public final class SocialDtos {
                                        String snippet, String mediaPoster, LocalDate releaseDate,
                                        boolean read, Instant createdAt) {}
 
-    public record UnreadCount(long count) {}
+    // online: utenti con il sito aperto in questo momento, compreso chi chiede
+    public record UnreadCount(long count, long online) {}
 }

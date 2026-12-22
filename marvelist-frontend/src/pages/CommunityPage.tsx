@@ -9,6 +9,7 @@ import TopList, { TopPoster as Poster } from '../components/TopList';
 import SlowLoader from '../components/SlowLoader';
 import { showFullTitle } from '../utils/fullTitle';
 import { TOP100_TITLES, top100Items, type Top100Kind } from '../utils/top100';
+import { onlineText, useOnlineUsers } from '../utils/onlineUsers';
 
 const MAX_RELEASES = 12;
 const RECENT_TITLE_DAYS = 30;   // film e serie usciti nell'ultimo mese
@@ -89,6 +90,7 @@ const ReleaseRow = ({ items, empty }: { items: Release[]; empty: string }) => (
 
 const CommunityPage = () => {
   const isAuthenticated = useSelector((state: RootState) => state.auth.isAuthenticated);
+  const online = useOnlineUsers();
   const [media, setMedia] = useState<MediaItem[]>([]);
   const [rankings, setRankings] = useState<Rankings>({ topWatched: [], topRated: [], top100: [], updatedAt: null });
   const [isLoading, setIsLoading] = useState(true);
@@ -149,6 +151,12 @@ const CommunityPage = () => {
   return (
     <div className="container page community-page">
       <h1 className="page-title">Community</h1>
+      {online !== null && (
+        <p className="online-now">
+          <span className="online-users-dot" aria-hidden="true" />
+          {onlineText(online)}{online > 1 ? ', te compreso' : ''}
+        </p>
+      )}
 
       <section className="profile-section">
         <div className="section-heading">

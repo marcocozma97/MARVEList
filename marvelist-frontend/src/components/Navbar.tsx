@@ -9,6 +9,8 @@ import { NOTIFICATIONS_READ_EVENT, notificationService } from '../services/notif
 import { HIDDEN_NAVBAR_PATHS } from '../utils/navigation';
 import Avatar from './Avatar';
 import Brand from './Brand';
+import OnlineUsers from './OnlineUsers';
+import { setOnlineUsers } from '../utils/onlineUsers';
 import { canSeeComics } from '../utils/comicsAccess';
 
 const Navbar = () => {
@@ -27,15 +29,28 @@ const Navbar = () => {
   }, [isAuthenticated, profile, dispatch]);
 
   useEffect(() => {
+    if (!isAuthenticated) setOnlineUsers(null);
+  }, [isAuthenticated]);
+
+  useEffect(() => {
     if (!isAuthenticated) return;
-    const refresh = () => notificationService.unreadCount().then(setUnread).catch(() => {});
+    // Ogni controllo delle notifiche dice anche al server "sono qui": con la scheda nascosta non si controlla,
+    // così online conta solo chi ha il sito davanti; tornando sulla scheda si aggiorna subito
+    const refresh = () => {
+      if (document.hidden) return;
+      notificationService.unreadCount()
+        .then(({ count, online }) => { setUnread(count); setOnlineUsers(online); })
+        .catch(() => {});
+    };
     refresh();
     const timer = window.setInterval(refresh, 60000);
     const onRead = () => setUnread(0);
     window.addEventListener(NOTIFICATIONS_READ_EVENT, onRead);
+    document.addEventListener('visibilitychange', refresh);
     return () => {
       window.clearInterval(timer);
       window.removeEventListener(NOTIFICATIONS_READ_EVENT, onRead);
+      document.removeEventListener('visibilitychange', refresh);
     };
   }, [isAuthenticated, location.pathname]);
 
@@ -87,6 +102,7 @@ const Navbar = () => {
         </Link>
 
         <div className="site-nav-quick">
+          {isAuthenticated && <OnlineUsers className="is-quick" />}
           {isAuthenticated && bell('is-quick')}
           {/* Cerchio del profilo tra campanella e hamburger: si apre il profilo senza passare dal menu */}
           {isAuthenticated && (
@@ -125,6 +141,7 @@ const Navbar = () => {
 
           {isAuthenticated ? (
             <div className="site-nav-user">
+              <OnlineUsers className="is-in-menu" />
               {bell('is-in-menu')}
               {/* Avatar e scritta "Profilo" sono un unico link: qualsiasi punto si tocchi porta al profilo */}
               <Link

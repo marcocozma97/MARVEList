@@ -24,7 +24,7 @@ export interface NotificationItem {
 export const notificationService = {
   list: async (): Promise<NotificationItem[]> => (await api.get('/notifications')).data,
 
-  unreadCount: async (): Promise<number> => (await api.get('/notifications/unread-count')).data.count,
+  unreadCount: async (): Promise<{ count: number; online: number }> => (await api.get('/notifications/unread-count')).data,
 
   markAllRead: async (): Promise<void> => {
     await api.post('/notifications/read');
