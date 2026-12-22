@@ -39,7 +39,7 @@ const Navbar = () => {
     const refresh = () => {
       if (document.hidden) return;
       notificationService.unreadCount()
-        .then(({ count, online }) => { setUnread(count); setOnlineUsers(online); })
+        .then(({ count, online }) => { setUnread(count); setOnlineUsers(typeof online === 'number' ? online : null); })
         .catch(() => {});
     };
     refresh();
