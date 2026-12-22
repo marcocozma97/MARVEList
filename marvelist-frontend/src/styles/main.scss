@@ -6542,13 +6542,12 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 .online-users { position: relative; display: inline-flex; flex-shrink: 0; }
 .online-users-btn {
   display: inline-flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 6px;
   min-width: 44px;
   height: 44px;
-  padding: 0 4px;
+  padding: 0 6px;
   border: 0;
   border-radius: var(--radius-sm);
   background: transparent;
@@ -6580,7 +6579,7 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
   0% { transform: scale(1); opacity: 0.7; }
   70%, 100% { transform: scale(2.4); opacity: 0; }
 }
-.online-users-count { font-size: 0.72rem; font-weight: 800; line-height: 1; letter-spacing: 0.2px; font-variant-numeric: tabular-nums; }
+.online-users-count { font-size: 0.82rem; font-weight: 800; line-height: 1; letter-spacing: 0.2px; font-variant-numeric: tabular-nums; }
 .online-users-popover {
   position: absolute;
   top: calc(100% + 10px);
@@ -6632,7 +6631,7 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 
 @media (max-width: 400px) {
   .site-nav-quick { gap: 6px; }
-  .online-users-btn { min-width: 36px; }
+  .online-users-btn { min-width: 36px; padding: 0 4px; gap: 5px; }
 }
 
 // Su telefono il fumetto si aggancia al bordo destro dello schermo, sotto la barra, così non esce mai dai lati
