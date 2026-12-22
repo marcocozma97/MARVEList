@@ -17,5 +17,6 @@ public enum NotificationType {
     TOP_TEN_SPLIT,
     APP_AVAILABLE, // Annuncio: MARVEList si può installare come app dal telefono
     ROAD_SECRET_WARS, // Annuncio: la Road to Doomsday è diventata Road to Secret Wars
-    TOP_100_FEATURE // Annuncio: nella Community ci sono la Top 100 film e la Top 100 serie TV Marvel
+    TOP_100_FEATURE, // Annuncio: nella Community ci sono la Top 100 film e la Top 100 serie TV Marvel
+    ONLINE_FEATURE // Annuncio: in alto e in Community si vede quanti utenti sono online
 }

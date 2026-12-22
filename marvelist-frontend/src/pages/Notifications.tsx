@@ -9,7 +9,7 @@ import Avatar from '../components/Avatar';
 import doomImg from '../assets/roadto/doom-secret-wars.png';
 
 const ICONS: Record<NotificationType, string> = {
-  FOLLOW: '＋', LIKE: '♥', REPLY: '↩', NEW_MEDIA: '★', RELEASE_30: '⏳', RELEASE_7: '⏳', RELEASE_1: '⏳', RELEASED: '▶', EPISODE_OUT: '▶', NICKNAME: '✎', JAIRVIS_OFFLINE: '⚡', APP_AVAILABLE: '↓', TOP_TEN_FEATURE: '🏆', TOP_TEN: '🏆', TOP_TEN_SPLIT: '🏆', ROAD_SECRET_WARS: '⚔', TOP_100_FEATURE: '🏆'
+  FOLLOW: '＋', LIKE: '♥', REPLY: '↩', NEW_MEDIA: '★', RELEASE_30: '⏳', RELEASE_7: '⏳', RELEASE_1: '⏳', RELEASED: '▶', EPISODE_OUT: '▶', NICKNAME: '✎', JAIRVIS_OFFLINE: '⚡', APP_AVAILABLE: '↓', TOP_TEN_FEATURE: '🏆', TOP_TEN: '🏆', TOP_TEN_SPLIT: '🏆', ROAD_SECRET_WARS: '⚔', TOP_100_FEATURE: '🏆', ONLINE_FEATURE: '●'
 };
 
 const MEDIA_TYPES: NotificationType[] = ['NEW_MEDIA', 'RELEASE_30', 'RELEASE_7', 'RELEASE_1', 'RELEASED', 'EPISODE_OUT'];
@@ -21,7 +21,7 @@ const target = (n: NotificationItem) => {
   if (n.type === 'JAIRVIS_OFFLINE') return '/jairvis';
   if (n.type === 'APP_AVAILABLE') return '/'; // nella home c'è la guida all'installazione
   if (n.type === 'ROAD_SECRET_WARS') return '/road-to';
-  if (n.type === 'TOP_100_FEATURE') return '/community';
+  if (n.type === 'TOP_100_FEATURE' || n.type === 'ONLINE_FEATURE') return '/community';
   if (n.type === 'FOLLOW' || n.mediaId === null) return `/users/${n.actorId}`;
   return n.episode ? `/media/${n.mediaId}/episodes/${n.episode}` : `/media/${n.mediaId}`;
 };
@@ -51,6 +51,7 @@ const message = (n: NotificationItem) => {
     case 'TOP_TEN_FEATURE': return <>Novità: nel tuo profilo c'è <strong>la tua Top 10</strong>, con i titoli a cui hai dato il voto più alto. Vai a controllare che sia giusta: se accanto al titolo vedi la coppa 🏆, toccala e scegli l'ordine dei titoli con lo stesso voto.</>;
     case 'TOP_TEN': return <>Nella tua <strong>Top 10</strong> ci sono titoli con lo stesso voto: tocca la coppa 🏆 nel profilo e conferma quale preferisci.</>;
     case 'TOP_TEN_SPLIT': return <>Novità: la tua Top 10 ora è divisa in due, <strong>la tua Top 10 Film</strong> e <strong>la tua Top 10 Serie TV</strong>. Le trovi nel profilo, con i voti che hai già dato. Se qualcosa non ti è chiaro, consulta la sezione <strong>FAQ</strong>.</>;
+    case 'ONLINE_FEATURE': return <>MARVEList non è solo un'app per nerd e appassionati: è una <strong>community</strong>. Ed è bello vedere quante persone la usano, interagiscono e la fanno crescere ogni giorno. Da oggi, in alto accanto alla campanella e nella pagina Community, trovi il <strong>pallino verde</strong> che ti dice quanti Marvel fan sono online in questo momento.</>;
     case 'TOP_100_FEATURE': return <>Novità nella Community: arrivano la <strong>Top 100 film Marvel</strong> e la <strong>Top 100 serie TV Marvel</strong>, la classifica completa con i voti di tutti gli utenti, aggiornata ogni giorno. Vota con gli scudi i titoli che hai visto e scopri chi sale in cima!</>;
     case 'ROAD_SECRET_WARS': return <>Novità nelle Road To: la Road to Doomsday si è trasformata in <strong>Road to SECRET WARS</strong>! Nuovi titoli, nuovi colori e il conto alla rovescia fino al 17 dicembre 2027. Preparati: ci vediamo su <strong>Battleworld</strong> per lo scontro finale.</>;
     case 'JAIRVIS_OFFLINE': return <>Allarme dal laboratorio Stark: il reattore di <strong>J.A.I.R.V.I.S.</strong> ha esaurito l'energia. I fondi per l'IA sono finiti e DUM-E e U lo hanno messo in manutenzione.</>;
@@ -128,7 +129,7 @@ const Notifications = () => {
                     ) : (
                       <Avatar avatarId={n.actorAvatar} name={n.actorName} size={44} />
                     )}
-                    <span className={`notif-type notif-type-${n.type === 'EPISODE_OUT' ? 'released' : n.type === 'JAIRVIS_OFFLINE' ? 'jairvis' : n.type === 'APP_AVAILABLE' ? 'app' : n.type === 'ROAD_SECRET_WARS' ? 'road' : n.type.startsWith('TOP_TEN') || n.type === 'TOP_100_FEATURE' ? 'cup' : n.type.toLowerCase().replace(/_\d+$/, '')}`} aria-hidden="true">{ICONS[n.type]}</span>
+                    <span className={`notif-type notif-type-${n.type === 'EPISODE_OUT' ? 'released' : n.type === 'JAIRVIS_OFFLINE' ? 'jairvis' : n.type === 'APP_AVAILABLE' ? 'app' : n.type === 'ROAD_SECRET_WARS' ? 'road' : n.type === 'ONLINE_FEATURE' ? 'online' : n.type.startsWith('TOP_TEN') || n.type === 'TOP_100_FEATURE' ? 'cup' : n.type.toLowerCase().replace(/_\d+$/, '')}`} aria-hidden="true">{ICONS[n.type]}</span>
                   </span>
                   <span className="notif-body">
                     <span className="notif-text">{message(n)}</span>
