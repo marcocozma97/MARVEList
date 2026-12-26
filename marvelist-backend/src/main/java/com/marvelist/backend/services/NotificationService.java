@@ -108,6 +108,18 @@ public class NotificationService {
         System.out.println("--- ANNUNCIO DEGLI UTENTI ONLINE INVIATO A " + created.size() + " UTENTI ---");
     }
 
+    @EventListener(ApplicationReadyEvent.class)
+    @Transactional
+    public void announceRoadDefendersOnce() {
+        if (notificationRepository.existsByType(ROAD_DEFENDERS)) return;
+        List<Notification> created = userRepository.findAll().stream()
+                .filter(User::isEnabled)
+                .map(user -> system(user, ROAD_DEFENDERS, null, null))
+                .toList();
+        notificationRepository.saveAll(created);
+        System.out.println("--- ANNUNCIO DELLA ROAD TO DEFENDERS INVIATO A " + created.size() + " UTENTI ---");
+    }
+
     @Transactional
     public void notifyJairvisOffline(Collection<String> emails) {
         Instant since = Instant.now().minus(Duration.ofHours(24));

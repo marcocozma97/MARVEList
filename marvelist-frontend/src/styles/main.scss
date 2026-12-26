@@ -7095,6 +7095,7 @@ a.cm-author { color: #fff; text-decoration: none; &:hover { text-decoration: und
 .notif-app { object-fit: cover; border-radius: 10px; }
 .notif-type-road { background: linear-gradient(135deg, #ffc23d, #f25a14 45%, #b3200a); color: #fff; }
 .notif-road { object-fit: cover; object-position: center 12%; border-radius: 10px; background: radial-gradient(circle at 50% 40%, rgba(242, 90, 20, 0.6), #3a0904); }
+.notif-road-defenders { object-position: center 4%; background: radial-gradient(circle at 50% 40%, rgba(211, 19, 47, 0.6), #2a0409); }
 
 // Informativa sulla privacy
 .privacy-page {
