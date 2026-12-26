@@ -57,7 +57,7 @@ Per il mio progetto Capstone ho quindi deciso di costruire l'app che avrei volut
 | **Community** | In fondo a ogni scheda (film, stagione, episodio) i commenti dei fan, con GIF di KLIPY ed etichetta *Spoiler*. I commenti degli altri restano dietro un avviso spoiler finché non confermo di aver visto il titolo |
 | **Profilo** | Statistiche (film, serie, ore di visione, voto medio), grado da *Recluta S.H.I.E.L.D.* a *GOD OF MARVEL*, nickname e avatar, "Continua a guardare", preferiti |
 | **Maratone** | Scelgo titoli, date e ritmo (film a settimana, episodi al giorno) e l'app genera il calendario giorno per giorno |
-| **Road To** | Percorsi pronti per prepararsi ai grandi eventi: *Doomsday*, *Endgame*, *Spiderverse* |
+| **Road To** | Percorsi pronti per prepararsi ai grandi eventi: *Secret Wars*, *Endgame*, *Spiderverse*, *Defenders* |
 | **News** | Le notizie Marvel degli ultimi 14 giorni in stile *Daily Bugle*, con collegamento alle schede del catalogo |
 | **J.A.I.R.V.I.S.** | Chat con un'IA esperta di MCU, fumetti e serie, che conosce anche il funzionamento dell'app |
 | **FAQ** | 25 domande e risposte con ricerca e filtri, presentate dall'Osservatore |
@@ -160,11 +160,12 @@ Mentre compilo il form, il backend calcola un'**anteprima del piano**. Se non c'
 
 ![Road To](docs/screenshots/road-to.png)
 
-Tre percorsi pronti, ognuno guidato da un personaggio con le sue animazioni e il suo colore:
+Quattro percorsi pronti, ognuno guidato da un personaggio con le sue animazioni e il suo colore:
 
-- **Road to Secret Wars** (Doctor Doom, prima Road to Doomsday): tutto quello che serve prima di *Avengers: Secret Wars*, con il conto alla rovescia fino al 17 dicembre 2027. Un selettore permette di passare da **Tutto** agli **Essenziali**, i 24 titoli indispensabili (da *X-Men* ad *Avengers: Doomsday*, con tutti i film di Spider-Man dal 2002);
+- **Road to Secret Wars** (Doctor Doom, prima Road to Doomsday): tutto quello che serve prima di *Avengers: Secret Wars*, con il conto alla rovescia fino al 17 dicembre 2027. Un selettore permette di passare da **Tutto** agli **Essenziali**, i 24 titoli indispensabili (da *X-Men* ad *Avengers: Doomsday*, con tutti i film di Spider-Man dal 2002). In **Tutto** ci sono anche tutti i film degli X-Men e di Wolverine, Venom, lo Spider-Verse animato, *Blade*, *Ghost Rider*, le serie di Daredevil, Jessica Jones e The Punisher, *Hawkeye*, *Echo*, *Ironheart*, *Agatha All Along* e *VisionQuest*;
 - **Road to Endgame** (Thanos): la saga dell'Infinito;
-- **Road to Spiderverse** (Spider-Man): tutte le versioni dell'Uomo Ragno, in tre livelli. **MCU** (il punto di partenza: la trilogia di Raimi, i due *The Amazing Spider-Man* e lo Spider-Man dell'MCU fino a *Brand New Day*), **New MCU** (in più l'universo Sony, lo Spider-Verse animato, le serie e i titoli in arrivo) e **Tutto**.
+- **Road to Spiderverse** (Spider-Man): tutte le versioni dell'Uomo Ragno, in tre livelli. **MCU** (il punto di partenza: la trilogia di Raimi, i due *The Amazing Spider-Man* e lo Spider-Man dell'MCU fino a *Brand New Day*), **New MCU** (in più l'universo Sony, lo Spider-Verse animato, le serie e i titoli in arrivo) e **Tutto**;
+- **Road to Defenders** (Daredevil): le serie Netflix di Daredevil, Jessica Jones, Luke Cage, Iron Fist, The Defenders e The Punisher, *Daredevil: Born Again*, *She-Hulk*, *Hawkeye*, *Echo*, *No Way Home* e *Brand New Day*. Gli **Essenziali** tengono solo le serie dei Defenders e *Born Again*, senza le stagioni che si possono saltare.
 
 Selezionando una card compaiono gli accordion del percorso, con le stesse funzioni della Timeline.
 

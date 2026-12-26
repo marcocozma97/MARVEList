@@ -649,7 +649,8 @@
     "tags": [
       "marvel-fan"
     ],
-    "tmdbId": 36647
+    "tmdbId": 36647,
+    "doomsday": true
   },
   {
     "id": "f0_2",
@@ -923,7 +924,8 @@
     "tags": [
       "marvel-fan"
     ],
-    "tmdbId": 1250
+    "tmdbId": 1250,
+    "doomsday": true
   },
   {
     "id": "f0_22",
@@ -1062,7 +1064,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 2080
+    "tmdbId": 2080,
+    "doomsday": true
   },
   {
     "id": "f1_7",
@@ -1161,7 +1164,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 49538
+    "tmdbId": 49538,
+    "doomsday": true
   },
   {
     "id": "f1_11",
@@ -1388,7 +1392,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 76170
+    "tmdbId": 76170,
+    "doomsday": true
   },
   {
     "id": "f2_6",
@@ -1516,7 +1521,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 127585
+    "tmdbId": 127585,
+    "doomsday": true
   },
   {
     "id": "f2_13",
@@ -1603,7 +1609,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 61889
+    "tmdbId": 61889,
+    "doomsday": true
   },
   {
     "id": "f2_20",
@@ -1681,7 +1688,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 38472
+    "tmdbId": 38472,
+    "doomsday": true
   },
   {
     "id": "f2_34",
@@ -1741,7 +1749,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 61889
+    "tmdbId": 61889,
+    "doomsday": true
   },
   {
     "id": "f3_1",
@@ -1769,7 +1778,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 246655
+    "tmdbId": 246655,
+    "doomsday": true
   },
   {
     "id": "f3_3",
@@ -1913,7 +1923,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 263115
+    "tmdbId": 263115,
+    "doomsday": true
   },
   {
     "id": "f3_12",
@@ -2036,7 +2047,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 67178
+    "tmdbId": 67178,
+    "doomsday": true
   },
   {
     "id": "f3_21",
@@ -2147,7 +2159,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 38472
+    "tmdbId": 38472,
+    "doomsday": true
   },
   {
     "id": "f3_26",
@@ -2263,7 +2276,8 @@
       "spiderverse",
       "marvel-fan"
     ],
-    "tmdbId": 335983
+    "tmdbId": 335983,
+    "doomsday": true
   },
   {
     "id": "f3_35",
@@ -2276,7 +2290,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 61889
+    "tmdbId": 61889,
+    "doomsday": true
   },
   {
     "id": "f3_36",
@@ -2289,7 +2304,8 @@
       "spiderverse",
       "marvel-fan"
     ],
-    "tmdbId": 324857
+    "tmdbId": 324857,
+    "doomsday": true
   },
   {
     "id": "f3_37",
@@ -2348,7 +2364,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 67178
+    "tmdbId": 67178,
+    "doomsday": true
   },
   {
     "id": "f3_39",
@@ -2427,7 +2444,8 @@
       "xmen",
       "marvel-fan"
     ],
-    "tmdbId": 320288
+    "tmdbId": 320288,
+    "doomsday": true
   },
   {
     "id": "f3_45",
@@ -2440,7 +2458,8 @@
       "defenders",
       "marvel-fan"
     ],
-    "tmdbId": 38472
+    "tmdbId": 38472,
+    "doomsday": true
   },
   {
     "id": "f3_46",
@@ -2735,7 +2754,8 @@
       "spiderverse",
       "marvel-fan"
     ],
-    "tmdbId": 580489
+    "tmdbId": 580489,
+    "doomsday": true
   },
   {
     "id": "f4_6",
@@ -2777,7 +2797,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 88329
+    "tmdbId": 88329,
+    "doomsday": true
   },
   {
     "id": "f4_9",
@@ -2987,7 +3008,8 @@
       "spiderverse",
       "marvel-fan"
     ],
-    "tmdbId": 569094
+    "tmdbId": 569094,
+    "doomsday": true
   },
   {
     "id": "f5_4",
@@ -3113,7 +3135,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 122226
+    "tmdbId": 122226,
+    "doomsday": true
   },
   {
     "id": "f5_10",
@@ -3182,7 +3205,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 138501
+    "tmdbId": 138501,
+    "doomsday": true
   },
   {
     "id": "f5_15",
@@ -3194,7 +3218,8 @@
       "spiderverse",
       "marvel-fan"
     ],
-    "tmdbId": 912649
+    "tmdbId": 912649,
+    "doomsday": true
   },
   {
     "id": "f5_16",
@@ -3270,7 +3295,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 202555
+    "tmdbId": 202555,
+    "doomsday": true
   },
   {
     "id": "f5_21",
@@ -3300,7 +3326,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 114471
+    "tmdbId": 114471,
+    "doomsday": true
   },
   {
     "id": "f6_1",
@@ -3402,7 +3429,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 202555
+    "tmdbId": 202555,
+    "doomsday": true
   },
   {
     "id": "f6_6",
@@ -3489,7 +3517,8 @@
       "mcu",
       "marvel-fan"
     ],
-    "tmdbId": 213375
+    "tmdbId": 213375,
+    "doomsday": true
   },
   {
     "id": "f6_12",
@@ -3540,6 +3569,7 @@
       "marvel-fan"
     ],
     "tmdbId": 202555,
+    "doomsday": true,
     "inArrivo": true
   },
   {

@@ -5120,8 +5120,8 @@ $jv-blue: #38bdf8;
 
 .road-select {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 26px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
   perspective: 1400px;
   padding: 10px 0 40px;
 }
@@ -5311,6 +5311,20 @@ $secret-wars-gradient: linear-gradient(90deg, #7a1306, #d42a0a 35%, #f25a14 65%,
   .road-card-progress span { background: $secret-wars-gradient; box-shadow: 0 0 10px rgba(242, 90, 20, 0.8); }
 }
 
+// Road to Defenders: il rosso di Daredevil, con i colori dei quattro Defenders nella barra di avanzamento
+.road-defenders {
+  .road-card-bg {
+    background:
+      radial-gradient(circle at 50% 34%, rgba(211, 19, 47, 0.55), transparent 54%),
+      radial-gradient(circle at 50% 100%, #5a0a16, transparent 70%),
+      linear-gradient(180deg, #1a0306, #050101);
+  }
+  .road-card-progress span {
+    background: linear-gradient(90deg, #d3132f, #8b3fd1 38%, #f5c518 68%, #2fb36b);
+    box-shadow: 0 0 10px rgba(211, 19, 47, 0.7);
+  }
+}
+
 // Conto alla rovescia nell'intestazione del percorso
 .road-countdown {
   display: flex;
@@ -5430,6 +5444,11 @@ $secret-wars-gradient: linear-gradient(90deg, #7a1306, #d42a0a 35%, #f25a14 65%,
 @media (max-width: 575.98px) {
   .road-list-header { padding: 16px; }
   .road-scope { flex-basis: 100%; }
+}
+
+// Tablet e desktop piccoli: quattro card in due righe da due, così restano grandi e leggibili
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .road-select { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin: 0 auto; gap: 26px; }
 }
 
 @media (max-width: 767.98px) {

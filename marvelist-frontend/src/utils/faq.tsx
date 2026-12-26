@@ -137,7 +137,7 @@ export const FAQ_SECTIONS: FaqSection[] = [
       item('Da dove arrivano le notizie del Daily Bugle?',
         <>Le <Link to="/news">News</Link> raccolgono gli articoli italiani sul mondo Marvel degli ultimi 14 giorni, tramite Google News. Ogni titolo apre l'articolo sul sito della testata; se la notizia parla di un film o di una serie del catalogo trovi anche il link alla sua scheda.</>),
       item('Cosa sono le Road To?',
-        <>Percorsi pronti per prepararsi ai grandi eventi: <strong>Road to Secret Wars</strong> (Doctor Doom), <strong>Road to Endgame</strong> (Thanos) e <strong>Road to Spiderverse</strong> (Spider-Man). Scegli un personaggio e sotto compaiono i titoli divisi per fase.</>),
+        <>Percorsi pronti per prepararsi ai grandi eventi: <strong>Road to Secret Wars</strong> (Doctor Doom), <strong>Road to Endgame</strong> (Thanos), <strong>Road to Spiderverse</strong> (Spider-Man) e <strong>Road to Defenders</strong> (Daredevil). Scegli un personaggio e sotto compaiono i titoli divisi per fase.</>),
       item('Chi è J.A.I.R.V.I.S.?',
         <>È la tua Intelligenza Artificiale personale. Puoi chiedergli curiosità sui fumetti, spiegazioni sulle scene post-credit o consigli su cosa guardare stasera! Lo trovi nel menu in alto dopo l'accesso, oppure in fondo a questa pagina.</>),
       item('Quante domande posso fare a J.A.I.R.V.I.S.?',

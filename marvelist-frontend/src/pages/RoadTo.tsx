@@ -6,15 +6,16 @@ import PhaseList from '../components/PhaseList';
 import doomImg from '../assets/roadto/doom-secret-wars.png';
 import thanosImg from '../assets/roadto/thano.png';
 import spidermanImg from '../assets/roadto/spiderman.png';
+import daredevilImg from '../assets/roadto/daredevil.png';
 
-type RoadId = 'secretwars' | 'endgame' | 'spiderverse';
+type RoadId = 'secretwars' | 'endgame' | 'spiderverse' | 'defenders';
 
 interface Road {
   id: RoadId;
   title: string;
   hero: string;
   tagline: string;
-  image: string; // personaggio su sfondo trasparente
+  image?: string; // personaggio su sfondo trasparente (senza immagine resta il nome del personaggio sullo sfondo)
   theme: { accent: string; accentText: string; accentRgb: string; glow: string };
   pick: (list: MediaItem[]) => MediaItem[];
   // Versioni del percorso tra cui scegliere sopra agli accordion (la prima della lista non è per forza quella iniziale)
@@ -53,6 +54,20 @@ const SPIDER_MCU = new Set([557, 558, 559, 1930, 102382, 315635, 429617, 634649,
 const SPIDER_NEW_MCU = new Set([
   ...SPIDER_MCU,
   335983, 324857, 580489, 526896, 569094, 634492, 912649, 539972, 138503, 220102, 911916,
+]);
+
+// Road to Defenders, riconosciuti dall'id TMDB: le serie Netflix (Daredevil, Jessica Jones, Luke Cage, Iron Fist,
+// The Defenders, The Punisher), Daredevil: Born Again, She-Hulk, Hawkeye, Echo, No Way Home e Brand New Day
+const DEFENDERS = new Set([
+  61889, 38472, 62126, 62127, 62285, 67178, 202555,
+  92783, 88329, 122226,
+  634649, 969681,
+]);
+// Essenziali: solo le serie dei Defenders e Born Again, senza i film, She-Hulk, Hawkeye, Echo
+// e le stagioni che si possono saltare (le stagioni di una serie hanno lo stesso id TMDB: si riconoscono dal titolo)
+const DEFENDERS_ESSENTIALS = new Set([61889, 38472, 62126, 62127, 62285, 67178, 202555]);
+const DEFENDERS_SKIPPABLE_SEASONS = new Set([
+  'The Punisher Season 2', 'Jessica Jones Season 3', 'Luke Cage Season 2', 'Iron Fist Season 2',
 ]);
 
 const hasTag = (media: MediaItem, tag: string) => (media.tags ?? '').split(',').includes(tag);
@@ -118,6 +133,25 @@ const ROADS: Road[] = [
       { id: 'all', label: 'Tutto' },
     ],
     defaultScope: 'mcu',
+  },
+  {
+    id: 'defenders',
+    title: 'Road to Defenders',
+    hero: 'Daredevil',
+    image: daredevilImg,
+    tagline: 'Le strade di New York: i Defenders di Netflix, Born Again e i loro incroci con l\'MCU',
+    theme: { accent: '#d3132f', accentText: '#ff9aa6', accentRgb: '211, 19, 47', glow: '#3d0610' },
+    pick: list => list.filter(m => DEFENDERS.has(m.tmdbId)),
+    scopes: [
+      { id: 'all', label: 'Tutto' },
+      {
+        id: 'essential',
+        label: 'Essenziali',
+        tagline: 'Solo le serie dei Defenders e Born Again, senza le stagioni che puoi saltare',
+        pick: list => list.filter(m => DEFENDERS_ESSENTIALS.has(m.tmdbId) && !DEFENDERS_SKIPPABLE_SEASONS.has(m.title)),
+      },
+    ],
+    defaultScope: 'all',
   },
 ];
 
@@ -208,7 +242,7 @@ const RoadCard = ({ road, count, seen, selected, dimmed, onSelect }: {
         <span className="road-card-particles" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
         <span className="road-card-hero-name" aria-hidden="true">{road.hero}</span>
         <span className="road-card-art">
-          <img src={road.image} alt={road.hero} className="road-card-img" draggable={false} />
+          {road.image && <img src={road.image} alt={road.hero} className="road-card-img" draggable={false} />}
         </span>
         <span className="road-card-shine" aria-hidden="true" />
         <span className="road-card-footer">
